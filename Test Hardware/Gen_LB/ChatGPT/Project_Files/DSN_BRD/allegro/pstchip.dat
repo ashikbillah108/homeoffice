@@ -1,29 +1,5 @@
 FILE_TYPE=LIBRARY_PARTS;
-{ Using PSTWRITER 16.6.0 d001Nov-08-2026 at 17:03:21}
-primitive 'REF-CODE-PCB_PCB_CODE_REF-CODE-';
-  pin
-    '1':
-      PIN_NUMBER='(1)';
-      PINUSE='UNSPEC';
-  end_pin;
-  body
-    PART_NAME='REF-CODE-PCB';
-    JEDEC_TYPE='PCB_CODE';
-    VALUE='REF-CODE-PCB';
-  end_body;
-end_primitive;
-primitive 'REF-CODE-CHIP_CHIP_CODE_REF-COD';
-  pin
-    '1':
-      PIN_NUMBER='(1)';
-      PINUSE='UNSPEC';
-  end_pin;
-  body
-    PART_NAME='REF-CODE-CHIP';
-    JEDEC_TYPE='CHIP_CODE';
-    VALUE='REF-CODE-CHIP';
-  end_body;
-end_primitive;
+{ Using PSTWRITER 16.6.0 d001Nov-30-2026 at 17:14:13}
 primitive '0.1U-25-X-S6_C0603_0.1U-25-X-S6';
   pin
     '1':
@@ -263,8 +239,8 @@ primitive 'V93K_CSDPS_DPS32_PG_VG93K_PF_DP';
   end_pin;
   body
     PART_NAME='V93K_CSDPS_DPS32';
-    JEDEC_TYPE='PG_VG93K_PF_DPS32_G2D310';
-    VALUE='V93K_CSDPS_DPS32';
+    JEDEC_TYPE='pg_vg93k_pf_dps128_g8d225';
+    VALUE='V93K_CSDPS_DPS128';
   end_body;
 end_primitive;
 primitive 'V93K_CSDPS_DPS32_PG_VG93K_PF__1';
@@ -476,8 +452,647 @@ primitive 'V93K_CSDPS_DPS32_PG_VG93K_PF__1';
   end_pin;
   body
     PART_NAME='V93K_CSDPS_DPS32';
+    JEDEC_TYPE='pg_vg93k_pf_dps128_g8d229';
+    VALUE='V93K_CSDPS_DPS128';
+  end_body;
+end_primitive;
+primitive 'V93K_CSDPS_DPS32_PG_VG93K_PF__2';
+  pin
+    'D1':
+      PIN_NUMBER='(D1)';
+      PINUSE='UNSPEC';
+    'D2':
+      PIN_NUMBER='(D2)';
+      PINUSE='UNSPEC';
+    'D3':
+      PIN_NUMBER='(D3)';
+      PINUSE='UNSPEC';
+    'D4':
+      PIN_NUMBER='(D4)';
+      PINUSE='UNSPEC';
+    'D5':
+      PIN_NUMBER='(D5)';
+      PINUSE='UNSPEC';
+    'D6':
+      PIN_NUMBER='(D6)';
+      PINUSE='UNSPEC';
+    'D7':
+      PIN_NUMBER='(D7)';
+      PINUSE='UNSPEC';
+    'D8':
+      PIN_NUMBER='(D8)';
+      PINUSE='UNSPEC';
+    'D9':
+      PIN_NUMBER='(D9)';
+      PINUSE='UNSPEC';
+    'D10':
+      PIN_NUMBER='(D10)';
+      PINUSE='UNSPEC';
+    'D11':
+      PIN_NUMBER='(D11)';
+      PINUSE='UNSPEC';
+    'D12':
+      PIN_NUMBER='(D12)';
+      PINUSE='UNSPEC';
+    'D13':
+      PIN_NUMBER='(D13)';
+      PINUSE='UNSPEC';
+    'D14':
+      PIN_NUMBER='(D14)';
+      PINUSE='UNSPEC';
+    'D15':
+      PIN_NUMBER='(D15)';
+      PINUSE='UNSPEC';
+    'D16':
+      PIN_NUMBER='(D16)';
+      PINUSE='UNSPEC';
+    'D17':
+      PIN_NUMBER='(D17)';
+      PINUSE='UNSPEC';
+    'C1':
+      PIN_NUMBER='(C1)';
+      PINUSE='UNSPEC';
+    'C2':
+      PIN_NUMBER='(C2)';
+      PINUSE='UNSPEC';
+    'C3':
+      PIN_NUMBER='(C3)';
+      PINUSE='UNSPEC';
+    'C4':
+      PIN_NUMBER='(C4)';
+      PINUSE='UNSPEC';
+    'C5':
+      PIN_NUMBER='(C5)';
+      PINUSE='UNSPEC';
+    'C6':
+      PIN_NUMBER='(C6)';
+      PINUSE='UNSPEC';
+    'C7':
+      PIN_NUMBER='(C7)';
+      PINUSE='UNSPEC';
+    'C8':
+      PIN_NUMBER='(C8)';
+      PINUSE='UNSPEC';
+    'C9':
+      PIN_NUMBER='(C9)';
+      PINUSE='UNSPEC';
+    'C10':
+      PIN_NUMBER='(C10)';
+      PINUSE='UNSPEC';
+    'C11':
+      PIN_NUMBER='(C11)';
+      PINUSE='UNSPEC';
+    'C12':
+      PIN_NUMBER='(C12)';
+      PINUSE='UNSPEC';
+    'C13':
+      PIN_NUMBER='(C13)';
+      PINUSE='UNSPEC';
+    'C14':
+      PIN_NUMBER='(C14)';
+      PINUSE='UNSPEC';
+    'C15':
+      PIN_NUMBER='(C15)';
+      PINUSE='UNSPEC';
+    'C16':
+      PIN_NUMBER='(C16)';
+      PINUSE='UNSPEC';
+    'C17':
+      PIN_NUMBER='(C17)';
+      PINUSE='UNSPEC';
+    'B1':
+      PIN_NUMBER='(B1)';
+      PINUSE='UNSPEC';
+    'B2':
+      PIN_NUMBER='(B2)';
+      PINUSE='UNSPEC';
+    'B3':
+      PIN_NUMBER='(B3)';
+      PINUSE='UNSPEC';
+    'B4':
+      PIN_NUMBER='(B4)';
+      PINUSE='UNSPEC';
+    'B5':
+      PIN_NUMBER='(B5)';
+      PINUSE='UNSPEC';
+    'B6':
+      PIN_NUMBER='(B6)';
+      PINUSE='UNSPEC';
+    'B7':
+      PIN_NUMBER='(B7)';
+      PINUSE='UNSPEC';
+    'B8':
+      PIN_NUMBER='(B8)';
+      PINUSE='UNSPEC';
+    'B9':
+      PIN_NUMBER='(B9)';
+      PINUSE='UNSPEC';
+    'B10':
+      PIN_NUMBER='(B10)';
+      PINUSE='UNSPEC';
+    'B11':
+      PIN_NUMBER='(B11)';
+      PINUSE='UNSPEC';
+    'B12':
+      PIN_NUMBER='(B12)';
+      PINUSE='UNSPEC';
+    'B13':
+      PIN_NUMBER='(B13)';
+      PINUSE='UNSPEC';
+    'B14':
+      PIN_NUMBER='(B14)';
+      PINUSE='UNSPEC';
+    'B15':
+      PIN_NUMBER='(B15)';
+      PINUSE='UNSPEC';
+    'B16':
+      PIN_NUMBER='(B16)';
+      PINUSE='UNSPEC';
+    'B17':
+      PIN_NUMBER='(B17)';
+      PINUSE='UNSPEC';
+    'A1':
+      PIN_NUMBER='(A1)';
+      PINUSE='UNSPEC';
+    'A2':
+      PIN_NUMBER='(A2)';
+      PINUSE='UNSPEC';
+    'A3':
+      PIN_NUMBER='(A3)';
+      PINUSE='UNSPEC';
+    'A4':
+      PIN_NUMBER='(A4)';
+      PINUSE='UNSPEC';
+    'A5':
+      PIN_NUMBER='(A5)';
+      PINUSE='UNSPEC';
+    'A6':
+      PIN_NUMBER='(A6)';
+      PINUSE='UNSPEC';
+    'A7':
+      PIN_NUMBER='(A7)';
+      PINUSE='UNSPEC';
+    'A8':
+      PIN_NUMBER='(A8)';
+      PINUSE='UNSPEC';
+    'A9':
+      PIN_NUMBER='(A9)';
+      PINUSE='UNSPEC';
+    'A10':
+      PIN_NUMBER='(A10)';
+      PINUSE='UNSPEC';
+    'A11':
+      PIN_NUMBER='(A11)';
+      PINUSE='UNSPEC';
+    'A12':
+      PIN_NUMBER='(A12)';
+      PINUSE='UNSPEC';
+    'A13':
+      PIN_NUMBER='(A13)';
+      PINUSE='UNSPEC';
+    'A14':
+      PIN_NUMBER='(A14)';
+      PINUSE='UNSPEC';
+    'A15':
+      PIN_NUMBER='(A15)';
+      PINUSE='UNSPEC';
+    'A16':
+      PIN_NUMBER='(A16)';
+      PINUSE='UNSPEC';
+    'A17':
+      PIN_NUMBER='(A17)';
+      PINUSE='UNSPEC';
+  end_pin;
+  body
+    PART_NAME='V93K_CSDPS_DPS32';
+    JEDEC_TYPE='PG_VG93K_PF_DPS32_G2D310';
+    VALUE='V93K_CSDPS_DPS32';
+  end_body;
+end_primitive;
+primitive 'V93K_CSDPS_DPS32_PG_VG93K_PF__3';
+  pin
+    'D1':
+      PIN_NUMBER='(D1)';
+      PINUSE='UNSPEC';
+    'D2':
+      PIN_NUMBER='(D2)';
+      PINUSE='UNSPEC';
+    'D3':
+      PIN_NUMBER='(D3)';
+      PINUSE='UNSPEC';
+    'D4':
+      PIN_NUMBER='(D4)';
+      PINUSE='UNSPEC';
+    'D5':
+      PIN_NUMBER='(D5)';
+      PINUSE='UNSPEC';
+    'D6':
+      PIN_NUMBER='(D6)';
+      PINUSE='UNSPEC';
+    'D7':
+      PIN_NUMBER='(D7)';
+      PINUSE='UNSPEC';
+    'D8':
+      PIN_NUMBER='(D8)';
+      PINUSE='UNSPEC';
+    'D9':
+      PIN_NUMBER='(D9)';
+      PINUSE='UNSPEC';
+    'D10':
+      PIN_NUMBER='(D10)';
+      PINUSE='UNSPEC';
+    'D11':
+      PIN_NUMBER='(D11)';
+      PINUSE='UNSPEC';
+    'D12':
+      PIN_NUMBER='(D12)';
+      PINUSE='UNSPEC';
+    'D13':
+      PIN_NUMBER='(D13)';
+      PINUSE='UNSPEC';
+    'D14':
+      PIN_NUMBER='(D14)';
+      PINUSE='UNSPEC';
+    'D15':
+      PIN_NUMBER='(D15)';
+      PINUSE='UNSPEC';
+    'D16':
+      PIN_NUMBER='(D16)';
+      PINUSE='UNSPEC';
+    'D17':
+      PIN_NUMBER='(D17)';
+      PINUSE='UNSPEC';
+    'C1':
+      PIN_NUMBER='(C1)';
+      PINUSE='UNSPEC';
+    'C2':
+      PIN_NUMBER='(C2)';
+      PINUSE='UNSPEC';
+    'C3':
+      PIN_NUMBER='(C3)';
+      PINUSE='UNSPEC';
+    'C4':
+      PIN_NUMBER='(C4)';
+      PINUSE='UNSPEC';
+    'C5':
+      PIN_NUMBER='(C5)';
+      PINUSE='UNSPEC';
+    'C6':
+      PIN_NUMBER='(C6)';
+      PINUSE='UNSPEC';
+    'C7':
+      PIN_NUMBER='(C7)';
+      PINUSE='UNSPEC';
+    'C8':
+      PIN_NUMBER='(C8)';
+      PINUSE='UNSPEC';
+    'C9':
+      PIN_NUMBER='(C9)';
+      PINUSE='UNSPEC';
+    'C10':
+      PIN_NUMBER='(C10)';
+      PINUSE='UNSPEC';
+    'C11':
+      PIN_NUMBER='(C11)';
+      PINUSE='UNSPEC';
+    'C12':
+      PIN_NUMBER='(C12)';
+      PINUSE='UNSPEC';
+    'C13':
+      PIN_NUMBER='(C13)';
+      PINUSE='UNSPEC';
+    'C14':
+      PIN_NUMBER='(C14)';
+      PINUSE='UNSPEC';
+    'C15':
+      PIN_NUMBER='(C15)';
+      PINUSE='UNSPEC';
+    'C16':
+      PIN_NUMBER='(C16)';
+      PINUSE='UNSPEC';
+    'C17':
+      PIN_NUMBER='(C17)';
+      PINUSE='UNSPEC';
+    'B1':
+      PIN_NUMBER='(B1)';
+      PINUSE='UNSPEC';
+    'B2':
+      PIN_NUMBER='(B2)';
+      PINUSE='UNSPEC';
+    'B3':
+      PIN_NUMBER='(B3)';
+      PINUSE='UNSPEC';
+    'B4':
+      PIN_NUMBER='(B4)';
+      PINUSE='UNSPEC';
+    'B5':
+      PIN_NUMBER='(B5)';
+      PINUSE='UNSPEC';
+    'B6':
+      PIN_NUMBER='(B6)';
+      PINUSE='UNSPEC';
+    'B7':
+      PIN_NUMBER='(B7)';
+      PINUSE='UNSPEC';
+    'B8':
+      PIN_NUMBER='(B8)';
+      PINUSE='UNSPEC';
+    'B9':
+      PIN_NUMBER='(B9)';
+      PINUSE='UNSPEC';
+    'B10':
+      PIN_NUMBER='(B10)';
+      PINUSE='UNSPEC';
+    'B11':
+      PIN_NUMBER='(B11)';
+      PINUSE='UNSPEC';
+    'B12':
+      PIN_NUMBER='(B12)';
+      PINUSE='UNSPEC';
+    'B13':
+      PIN_NUMBER='(B13)';
+      PINUSE='UNSPEC';
+    'B14':
+      PIN_NUMBER='(B14)';
+      PINUSE='UNSPEC';
+    'B15':
+      PIN_NUMBER='(B15)';
+      PINUSE='UNSPEC';
+    'B16':
+      PIN_NUMBER='(B16)';
+      PINUSE='UNSPEC';
+    'B17':
+      PIN_NUMBER='(B17)';
+      PINUSE='UNSPEC';
+    'A1':
+      PIN_NUMBER='(A1)';
+      PINUSE='UNSPEC';
+    'A2':
+      PIN_NUMBER='(A2)';
+      PINUSE='UNSPEC';
+    'A3':
+      PIN_NUMBER='(A3)';
+      PINUSE='UNSPEC';
+    'A4':
+      PIN_NUMBER='(A4)';
+      PINUSE='UNSPEC';
+    'A5':
+      PIN_NUMBER='(A5)';
+      PINUSE='UNSPEC';
+    'A6':
+      PIN_NUMBER='(A6)';
+      PINUSE='UNSPEC';
+    'A7':
+      PIN_NUMBER='(A7)';
+      PINUSE='UNSPEC';
+    'A8':
+      PIN_NUMBER='(A8)';
+      PINUSE='UNSPEC';
+    'A9':
+      PIN_NUMBER='(A9)';
+      PINUSE='UNSPEC';
+    'A10':
+      PIN_NUMBER='(A10)';
+      PINUSE='UNSPEC';
+    'A11':
+      PIN_NUMBER='(A11)';
+      PINUSE='UNSPEC';
+    'A12':
+      PIN_NUMBER='(A12)';
+      PINUSE='UNSPEC';
+    'A13':
+      PIN_NUMBER='(A13)';
+      PINUSE='UNSPEC';
+    'A14':
+      PIN_NUMBER='(A14)';
+      PINUSE='UNSPEC';
+    'A15':
+      PIN_NUMBER='(A15)';
+      PINUSE='UNSPEC';
+    'A16':
+      PIN_NUMBER='(A16)';
+      PINUSE='UNSPEC';
+    'A17':
+      PIN_NUMBER='(A17)';
+      PINUSE='UNSPEC';
+  end_pin;
+  body
+    PART_NAME='V93K_CSDPS_DPS32';
     JEDEC_TYPE='PG_VG93K_PF_DPS32_G2D314';
     VALUE='V93K_CSDPS_DPS32';
+  end_body;
+end_primitive;
+primitive 'V93K_CSDPS_DPS32_PG_VG93K_PF__4';
+  pin
+    'D1':
+      PIN_NUMBER='(D1)';
+      PINUSE='UNSPEC';
+    'D2':
+      PIN_NUMBER='(D2)';
+      PINUSE='UNSPEC';
+    'D3':
+      PIN_NUMBER='(D3)';
+      PINUSE='UNSPEC';
+    'D4':
+      PIN_NUMBER='(D4)';
+      PINUSE='UNSPEC';
+    'D5':
+      PIN_NUMBER='(D5)';
+      PINUSE='UNSPEC';
+    'D6':
+      PIN_NUMBER='(D6)';
+      PINUSE='UNSPEC';
+    'D7':
+      PIN_NUMBER='(D7)';
+      PINUSE='UNSPEC';
+    'D8':
+      PIN_NUMBER='(D8)';
+      PINUSE='UNSPEC';
+    'D9':
+      PIN_NUMBER='(D9)';
+      PINUSE='UNSPEC';
+    'D10':
+      PIN_NUMBER='(D10)';
+      PINUSE='UNSPEC';
+    'D11':
+      PIN_NUMBER='(D11)';
+      PINUSE='UNSPEC';
+    'D12':
+      PIN_NUMBER='(D12)';
+      PINUSE='UNSPEC';
+    'D13':
+      PIN_NUMBER='(D13)';
+      PINUSE='UNSPEC';
+    'D14':
+      PIN_NUMBER='(D14)';
+      PINUSE='UNSPEC';
+    'D15':
+      PIN_NUMBER='(D15)';
+      PINUSE='UNSPEC';
+    'D16':
+      PIN_NUMBER='(D16)';
+      PINUSE='UNSPEC';
+    'D17':
+      PIN_NUMBER='(D17)';
+      PINUSE='UNSPEC';
+    'C1':
+      PIN_NUMBER='(C1)';
+      PINUSE='UNSPEC';
+    'C2':
+      PIN_NUMBER='(C2)';
+      PINUSE='UNSPEC';
+    'C3':
+      PIN_NUMBER='(C3)';
+      PINUSE='UNSPEC';
+    'C4':
+      PIN_NUMBER='(C4)';
+      PINUSE='UNSPEC';
+    'C5':
+      PIN_NUMBER='(C5)';
+      PINUSE='UNSPEC';
+    'C6':
+      PIN_NUMBER='(C6)';
+      PINUSE='UNSPEC';
+    'C7':
+      PIN_NUMBER='(C7)';
+      PINUSE='UNSPEC';
+    'C8':
+      PIN_NUMBER='(C8)';
+      PINUSE='UNSPEC';
+    'C9':
+      PIN_NUMBER='(C9)';
+      PINUSE='UNSPEC';
+    'C10':
+      PIN_NUMBER='(C10)';
+      PINUSE='UNSPEC';
+    'C11':
+      PIN_NUMBER='(C11)';
+      PINUSE='UNSPEC';
+    'C12':
+      PIN_NUMBER='(C12)';
+      PINUSE='UNSPEC';
+    'C13':
+      PIN_NUMBER='(C13)';
+      PINUSE='UNSPEC';
+    'C14':
+      PIN_NUMBER='(C14)';
+      PINUSE='UNSPEC';
+    'C15':
+      PIN_NUMBER='(C15)';
+      PINUSE='UNSPEC';
+    'C16':
+      PIN_NUMBER='(C16)';
+      PINUSE='UNSPEC';
+    'C17':
+      PIN_NUMBER='(C17)';
+      PINUSE='UNSPEC';
+    'B1':
+      PIN_NUMBER='(B1)';
+      PINUSE='UNSPEC';
+    'B2':
+      PIN_NUMBER='(B2)';
+      PINUSE='UNSPEC';
+    'B3':
+      PIN_NUMBER='(B3)';
+      PINUSE='UNSPEC';
+    'B4':
+      PIN_NUMBER='(B4)';
+      PINUSE='UNSPEC';
+    'B5':
+      PIN_NUMBER='(B5)';
+      PINUSE='UNSPEC';
+    'B6':
+      PIN_NUMBER='(B6)';
+      PINUSE='UNSPEC';
+    'B7':
+      PIN_NUMBER='(B7)';
+      PINUSE='UNSPEC';
+    'B8':
+      PIN_NUMBER='(B8)';
+      PINUSE='UNSPEC';
+    'B9':
+      PIN_NUMBER='(B9)';
+      PINUSE='UNSPEC';
+    'B10':
+      PIN_NUMBER='(B10)';
+      PINUSE='UNSPEC';
+    'B11':
+      PIN_NUMBER='(B11)';
+      PINUSE='UNSPEC';
+    'B12':
+      PIN_NUMBER='(B12)';
+      PINUSE='UNSPEC';
+    'B13':
+      PIN_NUMBER='(B13)';
+      PINUSE='UNSPEC';
+    'B14':
+      PIN_NUMBER='(B14)';
+      PINUSE='UNSPEC';
+    'B15':
+      PIN_NUMBER='(B15)';
+      PINUSE='UNSPEC';
+    'B16':
+      PIN_NUMBER='(B16)';
+      PINUSE='UNSPEC';
+    'B17':
+      PIN_NUMBER='(B17)';
+      PINUSE='UNSPEC';
+    'A1':
+      PIN_NUMBER='(A1)';
+      PINUSE='UNSPEC';
+    'A2':
+      PIN_NUMBER='(A2)';
+      PINUSE='UNSPEC';
+    'A3':
+      PIN_NUMBER='(A3)';
+      PINUSE='UNSPEC';
+    'A4':
+      PIN_NUMBER='(A4)';
+      PINUSE='UNSPEC';
+    'A5':
+      PIN_NUMBER='(A5)';
+      PINUSE='UNSPEC';
+    'A6':
+      PIN_NUMBER='(A6)';
+      PINUSE='UNSPEC';
+    'A7':
+      PIN_NUMBER='(A7)';
+      PINUSE='UNSPEC';
+    'A8':
+      PIN_NUMBER='(A8)';
+      PINUSE='UNSPEC';
+    'A9':
+      PIN_NUMBER='(A9)';
+      PINUSE='UNSPEC';
+    'A10':
+      PIN_NUMBER='(A10)';
+      PINUSE='UNSPEC';
+    'A11':
+      PIN_NUMBER='(A11)';
+      PINUSE='UNSPEC';
+    'A12':
+      PIN_NUMBER='(A12)';
+      PINUSE='UNSPEC';
+    'A13':
+      PIN_NUMBER='(A13)';
+      PINUSE='UNSPEC';
+    'A14':
+      PIN_NUMBER='(A14)';
+      PINUSE='UNSPEC';
+    'A15':
+      PIN_NUMBER='(A15)';
+      PINUSE='UNSPEC';
+    'A16':
+      PIN_NUMBER='(A16)';
+      PINUSE='UNSPEC';
+    'A17':
+      PIN_NUMBER='(A17)';
+      PINUSE='UNSPEC';
+  end_pin;
+  body
+    PART_NAME='V93K_CSDPS_DPS32';
+    JEDEC_TYPE='pg_vg93k_pf_dps128_g8d425';
+    VALUE='V93K_CSDPS_DPS128';
   end_body;
 end_primitive;
 primitive 'V93K_CSDPS_A_PG_VG93K_PF_DPS32_';
@@ -693,7 +1308,7 @@ primitive 'V93K_CSDPS_A_PG_VG93K_PF_DPS32_';
     VALUE='V93K_CSDPS';
   end_body;
 end_primitive;
-primitive 'V93K_CSDPS_DPS32_PG_VG93K_PF__2';
+primitive 'V93K_CSDPS_DPS32_PG_VG93K_PF__5';
   pin
     'D1':
       PIN_NUMBER='(D1)';
@@ -906,7 +1521,220 @@ primitive 'V93K_CSDPS_DPS32_PG_VG93K_PF__2';
     VALUE='V93K_CSDPS_DPS32';
   end_body;
 end_primitive;
-primitive 'V93K_CSDPS_DPS32_PG_VG93K_PF__3';
+primitive 'V93K_CSDPS_DPS32_PG_VG93K_PF__6';
+  pin
+    'D1':
+      PIN_NUMBER='(D1)';
+      PINUSE='UNSPEC';
+    'D2':
+      PIN_NUMBER='(D2)';
+      PINUSE='UNSPEC';
+    'D3':
+      PIN_NUMBER='(D3)';
+      PINUSE='UNSPEC';
+    'D4':
+      PIN_NUMBER='(D4)';
+      PINUSE='UNSPEC';
+    'D5':
+      PIN_NUMBER='(D5)';
+      PINUSE='UNSPEC';
+    'D6':
+      PIN_NUMBER='(D6)';
+      PINUSE='UNSPEC';
+    'D7':
+      PIN_NUMBER='(D7)';
+      PINUSE='UNSPEC';
+    'D8':
+      PIN_NUMBER='(D8)';
+      PINUSE='UNSPEC';
+    'D9':
+      PIN_NUMBER='(D9)';
+      PINUSE='UNSPEC';
+    'D10':
+      PIN_NUMBER='(D10)';
+      PINUSE='UNSPEC';
+    'D11':
+      PIN_NUMBER='(D11)';
+      PINUSE='UNSPEC';
+    'D12':
+      PIN_NUMBER='(D12)';
+      PINUSE='UNSPEC';
+    'D13':
+      PIN_NUMBER='(D13)';
+      PINUSE='UNSPEC';
+    'D14':
+      PIN_NUMBER='(D14)';
+      PINUSE='UNSPEC';
+    'D15':
+      PIN_NUMBER='(D15)';
+      PINUSE='UNSPEC';
+    'D16':
+      PIN_NUMBER='(D16)';
+      PINUSE='UNSPEC';
+    'D17':
+      PIN_NUMBER='(D17)';
+      PINUSE='UNSPEC';
+    'C1':
+      PIN_NUMBER='(C1)';
+      PINUSE='UNSPEC';
+    'C2':
+      PIN_NUMBER='(C2)';
+      PINUSE='UNSPEC';
+    'C3':
+      PIN_NUMBER='(C3)';
+      PINUSE='UNSPEC';
+    'C4':
+      PIN_NUMBER='(C4)';
+      PINUSE='UNSPEC';
+    'C5':
+      PIN_NUMBER='(C5)';
+      PINUSE='UNSPEC';
+    'C6':
+      PIN_NUMBER='(C6)';
+      PINUSE='UNSPEC';
+    'C7':
+      PIN_NUMBER='(C7)';
+      PINUSE='UNSPEC';
+    'C8':
+      PIN_NUMBER='(C8)';
+      PINUSE='UNSPEC';
+    'C9':
+      PIN_NUMBER='(C9)';
+      PINUSE='UNSPEC';
+    'C10':
+      PIN_NUMBER='(C10)';
+      PINUSE='UNSPEC';
+    'C11':
+      PIN_NUMBER='(C11)';
+      PINUSE='UNSPEC';
+    'C12':
+      PIN_NUMBER='(C12)';
+      PINUSE='UNSPEC';
+    'C13':
+      PIN_NUMBER='(C13)';
+      PINUSE='UNSPEC';
+    'C14':
+      PIN_NUMBER='(C14)';
+      PINUSE='UNSPEC';
+    'C15':
+      PIN_NUMBER='(C15)';
+      PINUSE='UNSPEC';
+    'C16':
+      PIN_NUMBER='(C16)';
+      PINUSE='UNSPEC';
+    'C17':
+      PIN_NUMBER='(C17)';
+      PINUSE='UNSPEC';
+    'B1':
+      PIN_NUMBER='(B1)';
+      PINUSE='UNSPEC';
+    'B2':
+      PIN_NUMBER='(B2)';
+      PINUSE='UNSPEC';
+    'B3':
+      PIN_NUMBER='(B3)';
+      PINUSE='UNSPEC';
+    'B4':
+      PIN_NUMBER='(B4)';
+      PINUSE='UNSPEC';
+    'B5':
+      PIN_NUMBER='(B5)';
+      PINUSE='UNSPEC';
+    'B6':
+      PIN_NUMBER='(B6)';
+      PINUSE='UNSPEC';
+    'B7':
+      PIN_NUMBER='(B7)';
+      PINUSE='UNSPEC';
+    'B8':
+      PIN_NUMBER='(B8)';
+      PINUSE='UNSPEC';
+    'B9':
+      PIN_NUMBER='(B9)';
+      PINUSE='UNSPEC';
+    'B10':
+      PIN_NUMBER='(B10)';
+      PINUSE='UNSPEC';
+    'B11':
+      PIN_NUMBER='(B11)';
+      PINUSE='UNSPEC';
+    'B12':
+      PIN_NUMBER='(B12)';
+      PINUSE='UNSPEC';
+    'B13':
+      PIN_NUMBER='(B13)';
+      PINUSE='UNSPEC';
+    'B14':
+      PIN_NUMBER='(B14)';
+      PINUSE='UNSPEC';
+    'B15':
+      PIN_NUMBER='(B15)';
+      PINUSE='UNSPEC';
+    'B16':
+      PIN_NUMBER='(B16)';
+      PINUSE='UNSPEC';
+    'B17':
+      PIN_NUMBER='(B17)';
+      PINUSE='UNSPEC';
+    'A1':
+      PIN_NUMBER='(A1)';
+      PINUSE='UNSPEC';
+    'A2':
+      PIN_NUMBER='(A2)';
+      PINUSE='UNSPEC';
+    'A3':
+      PIN_NUMBER='(A3)';
+      PINUSE='UNSPEC';
+    'A4':
+      PIN_NUMBER='(A4)';
+      PINUSE='UNSPEC';
+    'A5':
+      PIN_NUMBER='(A5)';
+      PINUSE='UNSPEC';
+    'A6':
+      PIN_NUMBER='(A6)';
+      PINUSE='UNSPEC';
+    'A7':
+      PIN_NUMBER='(A7)';
+      PINUSE='UNSPEC';
+    'A8':
+      PIN_NUMBER='(A8)';
+      PINUSE='UNSPEC';
+    'A9':
+      PIN_NUMBER='(A9)';
+      PINUSE='UNSPEC';
+    'A10':
+      PIN_NUMBER='(A10)';
+      PINUSE='UNSPEC';
+    'A11':
+      PIN_NUMBER='(A11)';
+      PINUSE='UNSPEC';
+    'A12':
+      PIN_NUMBER='(A12)';
+      PINUSE='UNSPEC';
+    'A13':
+      PIN_NUMBER='(A13)';
+      PINUSE='UNSPEC';
+    'A14':
+      PIN_NUMBER='(A14)';
+      PINUSE='UNSPEC';
+    'A15':
+      PIN_NUMBER='(A15)';
+      PINUSE='UNSPEC';
+    'A16':
+      PIN_NUMBER='(A16)';
+      PINUSE='UNSPEC';
+    'A17':
+      PIN_NUMBER='(A17)';
+      PINUSE='UNSPEC';
+  end_pin;
+  body
+    PART_NAME='V93K_CSDPS_DPS32';
+    JEDEC_TYPE='pg_vg93k_pf_dps128_g8d429';
+    VALUE='V93K_CSDPS_DPS128';
+  end_body;
+end_primitive;
+primitive 'V93K_CSDPS_DPS32_PG_VG93K_PF__7';
   pin
     'D1':
       PIN_NUMBER='(D1)';
@@ -4059,103 +4887,143 @@ primitive 'V93K_CH_PG_VG93K_F_G2D116_V93K_';
     VALUE='V93K_CH';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HSM_G';
+primitive 'V93K_CH_PG_VG93K_F_G1D117_V93K_';
   pin
-    'D2':
-      PIN_NUMBER='(D2)';
+    '01':
+      PIN_NUMBER='(01)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '02':
+      PIN_NUMBER='(02)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '03':
+      PIN_NUMBER='(03)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '04':
+      PIN_NUMBER='(04)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '05':
+      PIN_NUMBER='(05)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '06':
+      PIN_NUMBER='(06)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '07':
+      PIN_NUMBER='(07)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '08':
+      PIN_NUMBER='(08)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '09':
+      PIN_NUMBER='(09)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '10':
+      PIN_NUMBER='(10)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '11':
+      PIN_NUMBER='(11)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '12':
+      PIN_NUMBER='(12)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '13':
+      PIN_NUMBER='(13)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '14':
+      PIN_NUMBER='(14)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '15':
+      PIN_NUMBER='(15)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '16':
+      PIN_NUMBER='(16)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '17':
+      PIN_NUMBER='(17)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    'A1':
+      PIN_NUMBER='(A1)';
       PINUSE='UNSPEC';
-    'D3':
-      PIN_NUMBER='(D3)';
+    'A2':
+      PIN_NUMBER='(A2)';
       PINUSE='UNSPEC';
-    'D4':
-      PIN_NUMBER='(D4)';
+    'A3':
+      PIN_NUMBER='(A3)';
       PINUSE='UNSPEC';
-    'D5':
-      PIN_NUMBER='(D5)';
+    'A4':
+      PIN_NUMBER='(A4)';
       PINUSE='UNSPEC';
-    'D6':
-      PIN_NUMBER='(D6)';
+    'A5':
+      PIN_NUMBER='(A5)';
       PINUSE='UNSPEC';
-    'D7':
-      PIN_NUMBER='(D7)';
+    'A6':
+      PIN_NUMBER='(A6)';
       PINUSE='UNSPEC';
-    'D8':
-      PIN_NUMBER='(D8)';
+    'A7':
+      PIN_NUMBER='(A7)';
       PINUSE='UNSPEC';
-    'D9':
-      PIN_NUMBER='(D9)';
+    'A8':
+      PIN_NUMBER='(A8)';
       PINUSE='UNSPEC';
-    'D10':
-      PIN_NUMBER='(D10)';
+    'A9':
+      PIN_NUMBER='(A9)';
       PINUSE='UNSPEC';
-    'D11':
-      PIN_NUMBER='(D11)';
+    'A10':
+      PIN_NUMBER='(A10)';
       PINUSE='UNSPEC';
-    'D12':
-      PIN_NUMBER='(D12)';
+    'A11':
+      PIN_NUMBER='(A11)';
       PINUSE='UNSPEC';
-    'D13':
-      PIN_NUMBER='(D13)';
+    'A12':
+      PIN_NUMBER='(A12)';
       PINUSE='UNSPEC';
-    'D14':
-      PIN_NUMBER='(D14)';
+    'A13':
+      PIN_NUMBER='(A13)';
       PINUSE='UNSPEC';
-    'D15':
-      PIN_NUMBER='(D15)';
+    'A14':
+      PIN_NUMBER='(A14)';
       PINUSE='UNSPEC';
-    'D16':
-      PIN_NUMBER='(D16)';
+    'A15':
+      PIN_NUMBER='(A15)';
       PINUSE='UNSPEC';
-    'C1':
-      PIN_NUMBER='(C1)';
+    'A16':
+      PIN_NUMBER='(A16)';
       PINUSE='UNSPEC';
-    'C2':
-      PIN_NUMBER='(C2)';
-      PINUSE='UNSPEC';
-    'C3':
-      PIN_NUMBER='(C3)';
-      PINUSE='UNSPEC';
-    'C4':
-      PIN_NUMBER='(C4)';
-      PINUSE='UNSPEC';
-    'C5':
-      PIN_NUMBER='(C5)';
-      PINUSE='UNSPEC';
-    'C6':
-      PIN_NUMBER='(C6)';
-      PINUSE='UNSPEC';
-    'C7':
-      PIN_NUMBER='(C7)';
-      PINUSE='UNSPEC';
-    'C8':
-      PIN_NUMBER='(C8)';
-      PINUSE='UNSPEC';
-    'C9':
-      PIN_NUMBER='(C9)';
-      PINUSE='UNSPEC';
-    'C10':
-      PIN_NUMBER='(C10)';
-      PINUSE='UNSPEC';
-    'C11':
-      PIN_NUMBER='(C11)';
-      PINUSE='UNSPEC';
-    'C12':
-      PIN_NUMBER='(C12)';
-      PINUSE='UNSPEC';
-    'C13':
-      PIN_NUMBER='(C13)';
-      PINUSE='UNSPEC';
-    'C14':
-      PIN_NUMBER='(C14)';
-      PINUSE='UNSPEC';
-    'C15':
-      PIN_NUMBER='(C15)';
-      PINUSE='UNSPEC';
-    'C16':
-      PIN_NUMBER='(C16)';
-      PINUSE='UNSPEC';
-    'C17':
-      PIN_NUMBER='(C17)';
+    'A17':
+      PIN_NUMBER='(A17)';
       PINUSE='UNSPEC';
     'B1':
       PIN_NUMBER='(B1)';
@@ -4208,161 +5076,150 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HSM_G';
     'B17':
       PIN_NUMBER='(B17)';
       PINUSE='UNSPEC';
-    'A1':
-      PIN_NUMBER='(A1)';
-      PINUSE='UNSPEC';
-    'A2':
-      PIN_NUMBER='(A2)';
-      PINUSE='UNSPEC';
-    'A3':
-      PIN_NUMBER='(A3)';
-      PINUSE='UNSPEC';
-    'A4':
-      PIN_NUMBER='(A4)';
-      PINUSE='UNSPEC';
-    'A5':
-      PIN_NUMBER='(A5)';
-      PINUSE='UNSPEC';
-    'A6':
-      PIN_NUMBER='(A6)';
-      PINUSE='UNSPEC';
-    'A7':
-      PIN_NUMBER='(A7)';
-      PINUSE='UNSPEC';
-    'A8':
-      PIN_NUMBER='(A8)';
-      PINUSE='UNSPEC';
-    'A9':
-      PIN_NUMBER='(A9)';
-      PINUSE='UNSPEC';
-    'A10':
-      PIN_NUMBER='(A10)';
-      PINUSE='UNSPEC';
-    'A11':
-      PIN_NUMBER='(A11)';
-      PINUSE='UNSPEC';
-    'A12':
-      PIN_NUMBER='(A12)';
-      PINUSE='UNSPEC';
-    'A13':
-      PIN_NUMBER='(A13)';
-      PINUSE='UNSPEC';
-    'A14':
-      PIN_NUMBER='(A14)';
-      PINUSE='UNSPEC';
-    'A15':
-      PIN_NUMBER='(A15)';
-      PINUSE='UNSPEC';
-    'A16':
-      PIN_NUMBER='(A16)';
-      PINUSE='UNSPEC';
-    'A17':
-      PIN_NUMBER='(A17)';
-      PINUSE='UNSPEC';
   end_pin;
   body
-    PART_NAME='V93K_PS1600_HD';
-    JEDEC_TYPE='PG_VG93K_F_HSM_G3D117_517_ND';
-    VALUE='V93K_PS1600 HD';
+    PART_NAME='V93K_CH';
+    JEDEC_TYPE='pg_vg93k_f_g1d117';
+    VALUE='V93K_CH';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HSM_1';
+primitive 'V93K_CH_PG_VG93K_F_G1D118_V93K_';
   pin
-    'D2':
-      PIN_NUMBER='(D2)';
+    '01':
+      PIN_NUMBER='(01)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '02':
+      PIN_NUMBER='(02)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '03':
+      PIN_NUMBER='(03)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '04':
+      PIN_NUMBER='(04)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '05':
+      PIN_NUMBER='(05)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '06':
+      PIN_NUMBER='(06)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '07':
+      PIN_NUMBER='(07)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '08':
+      PIN_NUMBER='(08)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '09':
+      PIN_NUMBER='(09)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '10':
+      PIN_NUMBER='(10)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '11':
+      PIN_NUMBER='(11)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '12':
+      PIN_NUMBER='(12)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '13':
+      PIN_NUMBER='(13)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '14':
+      PIN_NUMBER='(14)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '15':
+      PIN_NUMBER='(15)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '16':
+      PIN_NUMBER='(16)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '17':
+      PIN_NUMBER='(17)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    'A1':
+      PIN_NUMBER='(A1)';
       PINUSE='UNSPEC';
-    'D3':
-      PIN_NUMBER='(D3)';
+    'A2':
+      PIN_NUMBER='(A2)';
       PINUSE='UNSPEC';
-    'D4':
-      PIN_NUMBER='(D4)';
+    'A3':
+      PIN_NUMBER='(A3)';
       PINUSE='UNSPEC';
-    'D5':
-      PIN_NUMBER='(D5)';
+    'A4':
+      PIN_NUMBER='(A4)';
       PINUSE='UNSPEC';
-    'D6':
-      PIN_NUMBER='(D6)';
+    'A5':
+      PIN_NUMBER='(A5)';
       PINUSE='UNSPEC';
-    'D7':
-      PIN_NUMBER='(D7)';
+    'A6':
+      PIN_NUMBER='(A6)';
       PINUSE='UNSPEC';
-    'D8':
-      PIN_NUMBER='(D8)';
+    'A7':
+      PIN_NUMBER='(A7)';
       PINUSE='UNSPEC';
-    'D9':
-      PIN_NUMBER='(D9)';
+    'A8':
+      PIN_NUMBER='(A8)';
       PINUSE='UNSPEC';
-    'D10':
-      PIN_NUMBER='(D10)';
+    'A9':
+      PIN_NUMBER='(A9)';
       PINUSE='UNSPEC';
-    'D11':
-      PIN_NUMBER='(D11)';
+    'A10':
+      PIN_NUMBER='(A10)';
       PINUSE='UNSPEC';
-    'D12':
-      PIN_NUMBER='(D12)';
+    'A11':
+      PIN_NUMBER='(A11)';
       PINUSE='UNSPEC';
-    'D13':
-      PIN_NUMBER='(D13)';
+    'A12':
+      PIN_NUMBER='(A12)';
       PINUSE='UNSPEC';
-    'D14':
-      PIN_NUMBER='(D14)';
+    'A13':
+      PIN_NUMBER='(A13)';
       PINUSE='UNSPEC';
-    'D15':
-      PIN_NUMBER='(D15)';
+    'A14':
+      PIN_NUMBER='(A14)';
       PINUSE='UNSPEC';
-    'D16':
-      PIN_NUMBER='(D16)';
+    'A15':
+      PIN_NUMBER='(A15)';
       PINUSE='UNSPEC';
-    'C1':
-      PIN_NUMBER='(C1)';
+    'A16':
+      PIN_NUMBER='(A16)';
       PINUSE='UNSPEC';
-    'C2':
-      PIN_NUMBER='(C2)';
-      PINUSE='UNSPEC';
-    'C3':
-      PIN_NUMBER='(C3)';
-      PINUSE='UNSPEC';
-    'C4':
-      PIN_NUMBER='(C4)';
-      PINUSE='UNSPEC';
-    'C5':
-      PIN_NUMBER='(C5)';
-      PINUSE='UNSPEC';
-    'C6':
-      PIN_NUMBER='(C6)';
-      PINUSE='UNSPEC';
-    'C7':
-      PIN_NUMBER='(C7)';
-      PINUSE='UNSPEC';
-    'C8':
-      PIN_NUMBER='(C8)';
-      PINUSE='UNSPEC';
-    'C9':
-      PIN_NUMBER='(C9)';
-      PINUSE='UNSPEC';
-    'C10':
-      PIN_NUMBER='(C10)';
-      PINUSE='UNSPEC';
-    'C11':
-      PIN_NUMBER='(C11)';
-      PINUSE='UNSPEC';
-    'C12':
-      PIN_NUMBER='(C12)';
-      PINUSE='UNSPEC';
-    'C13':
-      PIN_NUMBER='(C13)';
-      PINUSE='UNSPEC';
-    'C14':
-      PIN_NUMBER='(C14)';
-      PINUSE='UNSPEC';
-    'C15':
-      PIN_NUMBER='(C15)';
-      PINUSE='UNSPEC';
-    'C16':
-      PIN_NUMBER='(C16)';
-      PINUSE='UNSPEC';
-    'C17':
-      PIN_NUMBER='(C17)';
+    'A17':
+      PIN_NUMBER='(A17)';
       PINUSE='UNSPEC';
     'B1':
       PIN_NUMBER='(B1)';
@@ -4415,62 +5272,11 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HSM_1';
     'B17':
       PIN_NUMBER='(B17)';
       PINUSE='UNSPEC';
-    'A1':
-      PIN_NUMBER='(A1)';
-      PINUSE='UNSPEC';
-    'A2':
-      PIN_NUMBER='(A2)';
-      PINUSE='UNSPEC';
-    'A3':
-      PIN_NUMBER='(A3)';
-      PINUSE='UNSPEC';
-    'A4':
-      PIN_NUMBER='(A4)';
-      PINUSE='UNSPEC';
-    'A5':
-      PIN_NUMBER='(A5)';
-      PINUSE='UNSPEC';
-    'A6':
-      PIN_NUMBER='(A6)';
-      PINUSE='UNSPEC';
-    'A7':
-      PIN_NUMBER='(A7)';
-      PINUSE='UNSPEC';
-    'A8':
-      PIN_NUMBER='(A8)';
-      PINUSE='UNSPEC';
-    'A9':
-      PIN_NUMBER='(A9)';
-      PINUSE='UNSPEC';
-    'A10':
-      PIN_NUMBER='(A10)';
-      PINUSE='UNSPEC';
-    'A11':
-      PIN_NUMBER='(A11)';
-      PINUSE='UNSPEC';
-    'A12':
-      PIN_NUMBER='(A12)';
-      PINUSE='UNSPEC';
-    'A13':
-      PIN_NUMBER='(A13)';
-      PINUSE='UNSPEC';
-    'A14':
-      PIN_NUMBER='(A14)';
-      PINUSE='UNSPEC';
-    'A15':
-      PIN_NUMBER='(A15)';
-      PINUSE='UNSPEC';
-    'A16':
-      PIN_NUMBER='(A16)';
-      PINUSE='UNSPEC';
-    'A17':
-      PIN_NUMBER='(A17)';
-      PINUSE='UNSPEC';
   end_pin;
   body
-    PART_NAME='V93K_PS1600_HD';
-    JEDEC_TYPE='PG_VG93K_F_HSM_G3D118_518_ND';
-    VALUE='V93K_PS1600 HD';
+    PART_NAME='V93K_CH';
+    JEDEC_TYPE='pg_vg93k_f_g1d118';
+    VALUE='V93K_CH';
   end_body;
 end_primitive;
 primitive 'V93K_CH_PG_VG93K_F_G3D119_V93K_';
@@ -4865,103 +5671,143 @@ primitive 'V93K_CH_PG_VG93K_F_G3D120_V93K_';
     VALUE='V93K_CH';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HSM_2';
+primitive 'V93K_CH_PG_VG93K_F_G1D121_V93K_';
   pin
-    'D2':
-      PIN_NUMBER='(D2)';
+    '01':
+      PIN_NUMBER='(01)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '02':
+      PIN_NUMBER='(02)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '03':
+      PIN_NUMBER='(03)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '04':
+      PIN_NUMBER='(04)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '05':
+      PIN_NUMBER='(05)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '06':
+      PIN_NUMBER='(06)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '07':
+      PIN_NUMBER='(07)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '08':
+      PIN_NUMBER='(08)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '09':
+      PIN_NUMBER='(09)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '10':
+      PIN_NUMBER='(10)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '11':
+      PIN_NUMBER='(11)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '12':
+      PIN_NUMBER='(12)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '13':
+      PIN_NUMBER='(13)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '14':
+      PIN_NUMBER='(14)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '15':
+      PIN_NUMBER='(15)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '16':
+      PIN_NUMBER='(16)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '17':
+      PIN_NUMBER='(17)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    'A1':
+      PIN_NUMBER='(A1)';
       PINUSE='UNSPEC';
-    'D3':
-      PIN_NUMBER='(D3)';
+    'A2':
+      PIN_NUMBER='(A2)';
       PINUSE='UNSPEC';
-    'D4':
-      PIN_NUMBER='(D4)';
+    'A3':
+      PIN_NUMBER='(A3)';
       PINUSE='UNSPEC';
-    'D5':
-      PIN_NUMBER='(D5)';
+    'A4':
+      PIN_NUMBER='(A4)';
       PINUSE='UNSPEC';
-    'D6':
-      PIN_NUMBER='(D6)';
+    'A5':
+      PIN_NUMBER='(A5)';
       PINUSE='UNSPEC';
-    'D7':
-      PIN_NUMBER='(D7)';
+    'A6':
+      PIN_NUMBER='(A6)';
       PINUSE='UNSPEC';
-    'D8':
-      PIN_NUMBER='(D8)';
+    'A7':
+      PIN_NUMBER='(A7)';
       PINUSE='UNSPEC';
-    'D9':
-      PIN_NUMBER='(D9)';
+    'A8':
+      PIN_NUMBER='(A8)';
       PINUSE='UNSPEC';
-    'D10':
-      PIN_NUMBER='(D10)';
+    'A9':
+      PIN_NUMBER='(A9)';
       PINUSE='UNSPEC';
-    'D11':
-      PIN_NUMBER='(D11)';
+    'A10':
+      PIN_NUMBER='(A10)';
       PINUSE='UNSPEC';
-    'D12':
-      PIN_NUMBER='(D12)';
+    'A11':
+      PIN_NUMBER='(A11)';
       PINUSE='UNSPEC';
-    'D13':
-      PIN_NUMBER='(D13)';
+    'A12':
+      PIN_NUMBER='(A12)';
       PINUSE='UNSPEC';
-    'D14':
-      PIN_NUMBER='(D14)';
+    'A13':
+      PIN_NUMBER='(A13)';
       PINUSE='UNSPEC';
-    'D15':
-      PIN_NUMBER='(D15)';
+    'A14':
+      PIN_NUMBER='(A14)';
       PINUSE='UNSPEC';
-    'D16':
-      PIN_NUMBER='(D16)';
+    'A15':
+      PIN_NUMBER='(A15)';
       PINUSE='UNSPEC';
-    'C1':
-      PIN_NUMBER='(C1)';
+    'A16':
+      PIN_NUMBER='(A16)';
       PINUSE='UNSPEC';
-    'C2':
-      PIN_NUMBER='(C2)';
-      PINUSE='UNSPEC';
-    'C3':
-      PIN_NUMBER='(C3)';
-      PINUSE='UNSPEC';
-    'C4':
-      PIN_NUMBER='(C4)';
-      PINUSE='UNSPEC';
-    'C5':
-      PIN_NUMBER='(C5)';
-      PINUSE='UNSPEC';
-    'C6':
-      PIN_NUMBER='(C6)';
-      PINUSE='UNSPEC';
-    'C7':
-      PIN_NUMBER='(C7)';
-      PINUSE='UNSPEC';
-    'C8':
-      PIN_NUMBER='(C8)';
-      PINUSE='UNSPEC';
-    'C9':
-      PIN_NUMBER='(C9)';
-      PINUSE='UNSPEC';
-    'C10':
-      PIN_NUMBER='(C10)';
-      PINUSE='UNSPEC';
-    'C11':
-      PIN_NUMBER='(C11)';
-      PINUSE='UNSPEC';
-    'C12':
-      PIN_NUMBER='(C12)';
-      PINUSE='UNSPEC';
-    'C13':
-      PIN_NUMBER='(C13)';
-      PINUSE='UNSPEC';
-    'C14':
-      PIN_NUMBER='(C14)';
-      PINUSE='UNSPEC';
-    'C15':
-      PIN_NUMBER='(C15)';
-      PINUSE='UNSPEC';
-    'C16':
-      PIN_NUMBER='(C16)';
-      PINUSE='UNSPEC';
-    'C17':
-      PIN_NUMBER='(C17)';
+    'A17':
+      PIN_NUMBER='(A17)';
       PINUSE='UNSPEC';
     'B1':
       PIN_NUMBER='(B1)';
@@ -5014,161 +5860,150 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HSM_2';
     'B17':
       PIN_NUMBER='(B17)';
       PINUSE='UNSPEC';
-    'A1':
-      PIN_NUMBER='(A1)';
-      PINUSE='UNSPEC';
-    'A2':
-      PIN_NUMBER='(A2)';
-      PINUSE='UNSPEC';
-    'A3':
-      PIN_NUMBER='(A3)';
-      PINUSE='UNSPEC';
-    'A4':
-      PIN_NUMBER='(A4)';
-      PINUSE='UNSPEC';
-    'A5':
-      PIN_NUMBER='(A5)';
-      PINUSE='UNSPEC';
-    'A6':
-      PIN_NUMBER='(A6)';
-      PINUSE='UNSPEC';
-    'A7':
-      PIN_NUMBER='(A7)';
-      PINUSE='UNSPEC';
-    'A8':
-      PIN_NUMBER='(A8)';
-      PINUSE='UNSPEC';
-    'A9':
-      PIN_NUMBER='(A9)';
-      PINUSE='UNSPEC';
-    'A10':
-      PIN_NUMBER='(A10)';
-      PINUSE='UNSPEC';
-    'A11':
-      PIN_NUMBER='(A11)';
-      PINUSE='UNSPEC';
-    'A12':
-      PIN_NUMBER='(A12)';
-      PINUSE='UNSPEC';
-    'A13':
-      PIN_NUMBER='(A13)';
-      PINUSE='UNSPEC';
-    'A14':
-      PIN_NUMBER='(A14)';
-      PINUSE='UNSPEC';
-    'A15':
-      PIN_NUMBER='(A15)';
-      PINUSE='UNSPEC';
-    'A16':
-      PIN_NUMBER='(A16)';
-      PINUSE='UNSPEC';
-    'A17':
-      PIN_NUMBER='(A17)';
-      PINUSE='UNSPEC';
   end_pin;
   body
-    PART_NAME='V93K_PS1600_HD';
-    JEDEC_TYPE='PG_VG93K_F_HSM_G3D121_521_ND';
-    VALUE='V93K_PS1600 HD';
+    PART_NAME='V93K_CH';
+    JEDEC_TYPE='pg_vg93k_f_g1d121';
+    VALUE='V93K_CH';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HSM_3';
+primitive 'V93K_CH_PG_VG93K_F_G1D122_V93K_';
   pin
-    'D2':
-      PIN_NUMBER='(D2)';
+    '01':
+      PIN_NUMBER='(01)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '02':
+      PIN_NUMBER='(02)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '03':
+      PIN_NUMBER='(03)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '04':
+      PIN_NUMBER='(04)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '05':
+      PIN_NUMBER='(05)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '06':
+      PIN_NUMBER='(06)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '07':
+      PIN_NUMBER='(07)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '08':
+      PIN_NUMBER='(08)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '09':
+      PIN_NUMBER='(09)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '10':
+      PIN_NUMBER='(10)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '11':
+      PIN_NUMBER='(11)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '12':
+      PIN_NUMBER='(12)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '13':
+      PIN_NUMBER='(13)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '14':
+      PIN_NUMBER='(14)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '15':
+      PIN_NUMBER='(15)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '16':
+      PIN_NUMBER='(16)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    '17':
+      PIN_NUMBER='(17)';
+      INPUT_LOAD='(*)';
+      OUTPUT_LOAD='(*)';
+      BIDIRECTIONAL='TRUE';
+    'A1':
+      PIN_NUMBER='(A1)';
       PINUSE='UNSPEC';
-    'D3':
-      PIN_NUMBER='(D3)';
+    'A2':
+      PIN_NUMBER='(A2)';
       PINUSE='UNSPEC';
-    'D4':
-      PIN_NUMBER='(D4)';
+    'A3':
+      PIN_NUMBER='(A3)';
       PINUSE='UNSPEC';
-    'D5':
-      PIN_NUMBER='(D5)';
+    'A4':
+      PIN_NUMBER='(A4)';
       PINUSE='UNSPEC';
-    'D6':
-      PIN_NUMBER='(D6)';
+    'A5':
+      PIN_NUMBER='(A5)';
       PINUSE='UNSPEC';
-    'D7':
-      PIN_NUMBER='(D7)';
+    'A6':
+      PIN_NUMBER='(A6)';
       PINUSE='UNSPEC';
-    'D8':
-      PIN_NUMBER='(D8)';
+    'A7':
+      PIN_NUMBER='(A7)';
       PINUSE='UNSPEC';
-    'D9':
-      PIN_NUMBER='(D9)';
+    'A8':
+      PIN_NUMBER='(A8)';
       PINUSE='UNSPEC';
-    'D10':
-      PIN_NUMBER='(D10)';
+    'A9':
+      PIN_NUMBER='(A9)';
       PINUSE='UNSPEC';
-    'D11':
-      PIN_NUMBER='(D11)';
+    'A10':
+      PIN_NUMBER='(A10)';
       PINUSE='UNSPEC';
-    'D12':
-      PIN_NUMBER='(D12)';
+    'A11':
+      PIN_NUMBER='(A11)';
       PINUSE='UNSPEC';
-    'D13':
-      PIN_NUMBER='(D13)';
+    'A12':
+      PIN_NUMBER='(A12)';
       PINUSE='UNSPEC';
-    'D14':
-      PIN_NUMBER='(D14)';
+    'A13':
+      PIN_NUMBER='(A13)';
       PINUSE='UNSPEC';
-    'D15':
-      PIN_NUMBER='(D15)';
+    'A14':
+      PIN_NUMBER='(A14)';
       PINUSE='UNSPEC';
-    'D16':
-      PIN_NUMBER='(D16)';
+    'A15':
+      PIN_NUMBER='(A15)';
       PINUSE='UNSPEC';
-    'C1':
-      PIN_NUMBER='(C1)';
+    'A16':
+      PIN_NUMBER='(A16)';
       PINUSE='UNSPEC';
-    'C2':
-      PIN_NUMBER='(C2)';
-      PINUSE='UNSPEC';
-    'C3':
-      PIN_NUMBER='(C3)';
-      PINUSE='UNSPEC';
-    'C4':
-      PIN_NUMBER='(C4)';
-      PINUSE='UNSPEC';
-    'C5':
-      PIN_NUMBER='(C5)';
-      PINUSE='UNSPEC';
-    'C6':
-      PIN_NUMBER='(C6)';
-      PINUSE='UNSPEC';
-    'C7':
-      PIN_NUMBER='(C7)';
-      PINUSE='UNSPEC';
-    'C8':
-      PIN_NUMBER='(C8)';
-      PINUSE='UNSPEC';
-    'C9':
-      PIN_NUMBER='(C9)';
-      PINUSE='UNSPEC';
-    'C10':
-      PIN_NUMBER='(C10)';
-      PINUSE='UNSPEC';
-    'C11':
-      PIN_NUMBER='(C11)';
-      PINUSE='UNSPEC';
-    'C12':
-      PIN_NUMBER='(C12)';
-      PINUSE='UNSPEC';
-    'C13':
-      PIN_NUMBER='(C13)';
-      PINUSE='UNSPEC';
-    'C14':
-      PIN_NUMBER='(C14)';
-      PINUSE='UNSPEC';
-    'C15':
-      PIN_NUMBER='(C15)';
-      PINUSE='UNSPEC';
-    'C16':
-      PIN_NUMBER='(C16)';
-      PINUSE='UNSPEC';
-    'C17':
-      PIN_NUMBER='(C17)';
+    'A17':
+      PIN_NUMBER='(A17)';
       PINUSE='UNSPEC';
     'B1':
       PIN_NUMBER='(B1)';
@@ -5221,62 +6056,11 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HSM_3';
     'B17':
       PIN_NUMBER='(B17)';
       PINUSE='UNSPEC';
-    'A1':
-      PIN_NUMBER='(A1)';
-      PINUSE='UNSPEC';
-    'A2':
-      PIN_NUMBER='(A2)';
-      PINUSE='UNSPEC';
-    'A3':
-      PIN_NUMBER='(A3)';
-      PINUSE='UNSPEC';
-    'A4':
-      PIN_NUMBER='(A4)';
-      PINUSE='UNSPEC';
-    'A5':
-      PIN_NUMBER='(A5)';
-      PINUSE='UNSPEC';
-    'A6':
-      PIN_NUMBER='(A6)';
-      PINUSE='UNSPEC';
-    'A7':
-      PIN_NUMBER='(A7)';
-      PINUSE='UNSPEC';
-    'A8':
-      PIN_NUMBER='(A8)';
-      PINUSE='UNSPEC';
-    'A9':
-      PIN_NUMBER='(A9)';
-      PINUSE='UNSPEC';
-    'A10':
-      PIN_NUMBER='(A10)';
-      PINUSE='UNSPEC';
-    'A11':
-      PIN_NUMBER='(A11)';
-      PINUSE='UNSPEC';
-    'A12':
-      PIN_NUMBER='(A12)';
-      PINUSE='UNSPEC';
-    'A13':
-      PIN_NUMBER='(A13)';
-      PINUSE='UNSPEC';
-    'A14':
-      PIN_NUMBER='(A14)';
-      PINUSE='UNSPEC';
-    'A15':
-      PIN_NUMBER='(A15)';
-      PINUSE='UNSPEC';
-    'A16':
-      PIN_NUMBER='(A16)';
-      PINUSE='UNSPEC';
-    'A17':
-      PIN_NUMBER='(A17)';
-      PINUSE='UNSPEC';
   end_pin;
   body
-    PART_NAME='V93K_PS1600_HD';
-    JEDEC_TYPE='PG_VG93K_F_HSM_G3D122_522_ND';
-    VALUE='V93K_PS1600 HD';
+    PART_NAME='V93K_CH';
+    JEDEC_TYPE='pg_vg93k_f_g1d122';
+    VALUE='V93K_CH';
   end_body;
 end_primitive;
 primitive 'V93K_CH_PG_VG93K_F_G3D123_V93K_';
@@ -11943,203 +12727,7 @@ primitive 'V93K_CH_PG_VG93K_F_G7D224_V93K_';
     VALUE='V93K_CH';
   end_body;
 end_primitive;
-primitive 'V93K_CH_PG_VG93K_F_G8D225_ND_V9';
-  pin
-    '01':
-      PIN_NUMBER='(01)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '02':
-      PIN_NUMBER='(02)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '03':
-      PIN_NUMBER='(03)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '04':
-      PIN_NUMBER='(04)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '05':
-      PIN_NUMBER='(05)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '06':
-      PIN_NUMBER='(06)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '07':
-      PIN_NUMBER='(07)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '08':
-      PIN_NUMBER='(08)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '09':
-      PIN_NUMBER='(09)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '10':
-      PIN_NUMBER='(10)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '11':
-      PIN_NUMBER='(11)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '12':
-      PIN_NUMBER='(12)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '13':
-      PIN_NUMBER='(13)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '14':
-      PIN_NUMBER='(14)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '15':
-      PIN_NUMBER='(15)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '16':
-      PIN_NUMBER='(16)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '17':
-      PIN_NUMBER='(17)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    'A1':
-      PIN_NUMBER='(A1)';
-      PINUSE='UNSPEC';
-    'A2':
-      PIN_NUMBER='(A2)';
-      PINUSE='UNSPEC';
-    'A3':
-      PIN_NUMBER='(A3)';
-      PINUSE='UNSPEC';
-    'A4':
-      PIN_NUMBER='(A4)';
-      PINUSE='UNSPEC';
-    'A5':
-      PIN_NUMBER='(A5)';
-      PINUSE='UNSPEC';
-    'A6':
-      PIN_NUMBER='(A6)';
-      PINUSE='UNSPEC';
-    'A7':
-      PIN_NUMBER='(A7)';
-      PINUSE='UNSPEC';
-    'A8':
-      PIN_NUMBER='(A8)';
-      PINUSE='UNSPEC';
-    'A9':
-      PIN_NUMBER='(A9)';
-      PINUSE='UNSPEC';
-    'A10':
-      PIN_NUMBER='(A10)';
-      PINUSE='UNSPEC';
-    'A11':
-      PIN_NUMBER='(A11)';
-      PINUSE='UNSPEC';
-    'A12':
-      PIN_NUMBER='(A12)';
-      PINUSE='UNSPEC';
-    'A13':
-      PIN_NUMBER='(A13)';
-      PINUSE='UNSPEC';
-    'A14':
-      PIN_NUMBER='(A14)';
-      PINUSE='UNSPEC';
-    'A15':
-      PIN_NUMBER='(A15)';
-      PINUSE='UNSPEC';
-    'A16':
-      PIN_NUMBER='(A16)';
-      PINUSE='UNSPEC';
-    'A17':
-      PIN_NUMBER='(A17)';
-      PINUSE='UNSPEC';
-    'B1':
-      PIN_NUMBER='(B1)';
-      PINUSE='UNSPEC';
-    'B2':
-      PIN_NUMBER='(B2)';
-      PINUSE='UNSPEC';
-    'B3':
-      PIN_NUMBER='(B3)';
-      PINUSE='UNSPEC';
-    'B4':
-      PIN_NUMBER='(B4)';
-      PINUSE='UNSPEC';
-    'B5':
-      PIN_NUMBER='(B5)';
-      PINUSE='UNSPEC';
-    'B6':
-      PIN_NUMBER='(B6)';
-      PINUSE='UNSPEC';
-    'B7':
-      PIN_NUMBER='(B7)';
-      PINUSE='UNSPEC';
-    'B8':
-      PIN_NUMBER='(B8)';
-      PINUSE='UNSPEC';
-    'B9':
-      PIN_NUMBER='(B9)';
-      PINUSE='UNSPEC';
-    'B10':
-      PIN_NUMBER='(B10)';
-      PINUSE='UNSPEC';
-    'B11':
-      PIN_NUMBER='(B11)';
-      PINUSE='UNSPEC';
-    'B12':
-      PIN_NUMBER='(B12)';
-      PINUSE='UNSPEC';
-    'B13':
-      PIN_NUMBER='(B13)';
-      PINUSE='UNSPEC';
-    'B14':
-      PIN_NUMBER='(B14)';
-      PINUSE='UNSPEC';
-    'B15':
-      PIN_NUMBER='(B15)';
-      PINUSE='UNSPEC';
-    'B16':
-      PIN_NUMBER='(B16)';
-      PINUSE='UNSPEC';
-    'B17':
-      PIN_NUMBER='(B17)';
-      PINUSE='UNSPEC';
-  end_pin;
-  body
-    PART_NAME='V93K_CH';
-    JEDEC_TYPE='PG_VG93K_F_G8D225_ND';
-    VALUE='V93K_CH_ND';
-  end_body;
-end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HSM_4';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HSM_G';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -12346,7 +12934,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HSM_4';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HSM_5';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HSM_1';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -12749,203 +13337,7 @@ primitive 'V93K_CH_PG_VG93K_F_G8D228_ND_V9';
     VALUE='V93K_CH_ND';
   end_body;
 end_primitive;
-primitive 'V93K_CH_PG_VG93K_F_G8D229_ND_V9';
-  pin
-    '01':
-      PIN_NUMBER='(01)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '02':
-      PIN_NUMBER='(02)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '03':
-      PIN_NUMBER='(03)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '04':
-      PIN_NUMBER='(04)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '05':
-      PIN_NUMBER='(05)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '06':
-      PIN_NUMBER='(06)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '07':
-      PIN_NUMBER='(07)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '08':
-      PIN_NUMBER='(08)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '09':
-      PIN_NUMBER='(09)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '10':
-      PIN_NUMBER='(10)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '11':
-      PIN_NUMBER='(11)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '12':
-      PIN_NUMBER='(12)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '13':
-      PIN_NUMBER='(13)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '14':
-      PIN_NUMBER='(14)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '15':
-      PIN_NUMBER='(15)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '16':
-      PIN_NUMBER='(16)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '17':
-      PIN_NUMBER='(17)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    'A1':
-      PIN_NUMBER='(A1)';
-      PINUSE='UNSPEC';
-    'A2':
-      PIN_NUMBER='(A2)';
-      PINUSE='UNSPEC';
-    'A3':
-      PIN_NUMBER='(A3)';
-      PINUSE='UNSPEC';
-    'A4':
-      PIN_NUMBER='(A4)';
-      PINUSE='UNSPEC';
-    'A5':
-      PIN_NUMBER='(A5)';
-      PINUSE='UNSPEC';
-    'A6':
-      PIN_NUMBER='(A6)';
-      PINUSE='UNSPEC';
-    'A7':
-      PIN_NUMBER='(A7)';
-      PINUSE='UNSPEC';
-    'A8':
-      PIN_NUMBER='(A8)';
-      PINUSE='UNSPEC';
-    'A9':
-      PIN_NUMBER='(A9)';
-      PINUSE='UNSPEC';
-    'A10':
-      PIN_NUMBER='(A10)';
-      PINUSE='UNSPEC';
-    'A11':
-      PIN_NUMBER='(A11)';
-      PINUSE='UNSPEC';
-    'A12':
-      PIN_NUMBER='(A12)';
-      PINUSE='UNSPEC';
-    'A13':
-      PIN_NUMBER='(A13)';
-      PINUSE='UNSPEC';
-    'A14':
-      PIN_NUMBER='(A14)';
-      PINUSE='UNSPEC';
-    'A15':
-      PIN_NUMBER='(A15)';
-      PINUSE='UNSPEC';
-    'A16':
-      PIN_NUMBER='(A16)';
-      PINUSE='UNSPEC';
-    'A17':
-      PIN_NUMBER='(A17)';
-      PINUSE='UNSPEC';
-    'B1':
-      PIN_NUMBER='(B1)';
-      PINUSE='UNSPEC';
-    'B2':
-      PIN_NUMBER='(B2)';
-      PINUSE='UNSPEC';
-    'B3':
-      PIN_NUMBER='(B3)';
-      PINUSE='UNSPEC';
-    'B4':
-      PIN_NUMBER='(B4)';
-      PINUSE='UNSPEC';
-    'B5':
-      PIN_NUMBER='(B5)';
-      PINUSE='UNSPEC';
-    'B6':
-      PIN_NUMBER='(B6)';
-      PINUSE='UNSPEC';
-    'B7':
-      PIN_NUMBER='(B7)';
-      PINUSE='UNSPEC';
-    'B8':
-      PIN_NUMBER='(B8)';
-      PINUSE='UNSPEC';
-    'B9':
-      PIN_NUMBER='(B9)';
-      PINUSE='UNSPEC';
-    'B10':
-      PIN_NUMBER='(B10)';
-      PINUSE='UNSPEC';
-    'B11':
-      PIN_NUMBER='(B11)';
-      PINUSE='UNSPEC';
-    'B12':
-      PIN_NUMBER='(B12)';
-      PINUSE='UNSPEC';
-    'B13':
-      PIN_NUMBER='(B13)';
-      PINUSE='UNSPEC';
-    'B14':
-      PIN_NUMBER='(B14)';
-      PINUSE='UNSPEC';
-    'B15':
-      PIN_NUMBER='(B15)';
-      PINUSE='UNSPEC';
-    'B16':
-      PIN_NUMBER='(B16)';
-      PINUSE='UNSPEC';
-    'B17':
-      PIN_NUMBER='(B17)';
-      PINUSE='UNSPEC';
-  end_pin;
-  body
-    PART_NAME='V93K_CH';
-    JEDEC_TYPE='PG_VG93K_F_G8D229_ND';
-    VALUE='V93K_CH_ND';
-  end_body;
-end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HSM_6';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HSM_2';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -13936,7 +14328,7 @@ primitive 'V93K_CH_PG_VG93K_F_G1D302_V93K_';
     VALUE='V93K_CH';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HSM_7';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HSM_3';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -14143,7 +14535,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HSM_7';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HSM_8';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HSM_4';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -14742,7 +15134,7 @@ primitive 'V93K_CH_PG_VG93K_F_G1D306_V93K_';
     VALUE='V93K_CH';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HSM_9';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HSM_5';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -14949,7 +15341,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HSM_9';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_10';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HSM_6';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -15156,7 +15548,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_10';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_11';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HSM_7';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -15363,7 +15755,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_11';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_12';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HSM_8';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -15570,7 +15962,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_12';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_13';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HSM_9';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -15777,7 +16169,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_13';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_14';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_10';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -15984,7 +16376,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_14';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_15';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_11';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -16191,7 +16583,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_15';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_16';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_12';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -16790,7 +17182,7 @@ primitive 'V93K_CH_PG_VG93K_F_G3D318_V93K_';
     VALUE='V93K_CH';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_17';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_13';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -16997,7 +17389,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_17';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_18';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_14';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -17596,7 +17988,7 @@ primitive 'V93K_CH_PG_VG93K_F_G3D322_V93K_';
     VALUE='V93K_CH';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_19';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_15';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -17803,7 +18195,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_19';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_20';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_16';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -18010,7 +18402,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_20';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_21';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_17';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -18217,7 +18609,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_21';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_22';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_18';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -18424,7 +18816,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_22';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_23';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_19';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -18631,7 +19023,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_23';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_24';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_20';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -18838,7 +19230,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_24';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_25';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_21';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -19045,7 +19437,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_25';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_26';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_22';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -19252,7 +19644,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_26';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_27';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_23';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -19459,7 +19851,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_27';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_28';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_24';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -19666,7 +20058,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_28';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_29';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_25';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -19873,7 +20265,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_29';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_30';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_26';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -20080,7 +20472,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_30';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_31';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_27';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -20287,7 +20679,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_31';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_32';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_28';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -20494,7 +20886,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_32';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_33';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_29';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -20701,7 +21093,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_33';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_34';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_30';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -20908,7 +21300,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_34';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_35';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_31';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -21115,7 +21507,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_35';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_36';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_32';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -21322,7 +21714,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_36';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_37';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_33';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -21529,7 +21921,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_37';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_38';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_34';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -21736,7 +22128,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_38';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_39';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_35';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -21943,7 +22335,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_39';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_40';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_36';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -22150,7 +22542,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_40';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_41';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_37';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -22357,7 +22749,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_41';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_42';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_38';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -22564,7 +22956,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_42';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_43';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_39';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -22771,7 +23163,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_43';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_44';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_40';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -22978,7 +23370,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_44';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_45';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_41';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -23185,7 +23577,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_45';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_46';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_42';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -23392,7 +23784,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_46';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_47';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_43';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -23599,7 +23991,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_47';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_48';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_44';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -23806,7 +24198,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_48';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_49';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_45';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -24013,7 +24405,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_49';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_50';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_46';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -24220,7 +24612,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_50';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_51';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_47';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -24427,7 +24819,7 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_51';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_52';
+primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_48';
   pin
     'D2':
       PIN_NUMBER='(D2)';
@@ -24634,202 +25026,6 @@ primitive 'V93K_PS1600_HD_PG_VG93K_F_HS_52';
     VALUE='V93K_PS1600 HD';
   end_body;
 end_primitive;
-primitive 'V93K_CH_PG_VG93K_F_G8D425_ND_V9';
-  pin
-    '01':
-      PIN_NUMBER='(01)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '02':
-      PIN_NUMBER='(02)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '03':
-      PIN_NUMBER='(03)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '04':
-      PIN_NUMBER='(04)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '05':
-      PIN_NUMBER='(05)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '06':
-      PIN_NUMBER='(06)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '07':
-      PIN_NUMBER='(07)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '08':
-      PIN_NUMBER='(08)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '09':
-      PIN_NUMBER='(09)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '10':
-      PIN_NUMBER='(10)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '11':
-      PIN_NUMBER='(11)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '12':
-      PIN_NUMBER='(12)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '13':
-      PIN_NUMBER='(13)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '14':
-      PIN_NUMBER='(14)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '15':
-      PIN_NUMBER='(15)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '16':
-      PIN_NUMBER='(16)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '17':
-      PIN_NUMBER='(17)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    'A1':
-      PIN_NUMBER='(A1)';
-      PINUSE='UNSPEC';
-    'A2':
-      PIN_NUMBER='(A2)';
-      PINUSE='UNSPEC';
-    'A3':
-      PIN_NUMBER='(A3)';
-      PINUSE='UNSPEC';
-    'A4':
-      PIN_NUMBER='(A4)';
-      PINUSE='UNSPEC';
-    'A5':
-      PIN_NUMBER='(A5)';
-      PINUSE='UNSPEC';
-    'A6':
-      PIN_NUMBER='(A6)';
-      PINUSE='UNSPEC';
-    'A7':
-      PIN_NUMBER='(A7)';
-      PINUSE='UNSPEC';
-    'A8':
-      PIN_NUMBER='(A8)';
-      PINUSE='UNSPEC';
-    'A9':
-      PIN_NUMBER='(A9)';
-      PINUSE='UNSPEC';
-    'A10':
-      PIN_NUMBER='(A10)';
-      PINUSE='UNSPEC';
-    'A11':
-      PIN_NUMBER='(A11)';
-      PINUSE='UNSPEC';
-    'A12':
-      PIN_NUMBER='(A12)';
-      PINUSE='UNSPEC';
-    'A13':
-      PIN_NUMBER='(A13)';
-      PINUSE='UNSPEC';
-    'A14':
-      PIN_NUMBER='(A14)';
-      PINUSE='UNSPEC';
-    'A15':
-      PIN_NUMBER='(A15)';
-      PINUSE='UNSPEC';
-    'A16':
-      PIN_NUMBER='(A16)';
-      PINUSE='UNSPEC';
-    'A17':
-      PIN_NUMBER='(A17)';
-      PINUSE='UNSPEC';
-    'B1':
-      PIN_NUMBER='(B1)';
-      PINUSE='UNSPEC';
-    'B2':
-      PIN_NUMBER='(B2)';
-      PINUSE='UNSPEC';
-    'B3':
-      PIN_NUMBER='(B3)';
-      PINUSE='UNSPEC';
-    'B4':
-      PIN_NUMBER='(B4)';
-      PINUSE='UNSPEC';
-    'B5':
-      PIN_NUMBER='(B5)';
-      PINUSE='UNSPEC';
-    'B6':
-      PIN_NUMBER='(B6)';
-      PINUSE='UNSPEC';
-    'B7':
-      PIN_NUMBER='(B7)';
-      PINUSE='UNSPEC';
-    'B8':
-      PIN_NUMBER='(B8)';
-      PINUSE='UNSPEC';
-    'B9':
-      PIN_NUMBER='(B9)';
-      PINUSE='UNSPEC';
-    'B10':
-      PIN_NUMBER='(B10)';
-      PINUSE='UNSPEC';
-    'B11':
-      PIN_NUMBER='(B11)';
-      PINUSE='UNSPEC';
-    'B12':
-      PIN_NUMBER='(B12)';
-      PINUSE='UNSPEC';
-    'B13':
-      PIN_NUMBER='(B13)';
-      PINUSE='UNSPEC';
-    'B14':
-      PIN_NUMBER='(B14)';
-      PINUSE='UNSPEC';
-    'B15':
-      PIN_NUMBER='(B15)';
-      PINUSE='UNSPEC';
-    'B16':
-      PIN_NUMBER='(B16)';
-      PINUSE='UNSPEC';
-    'B17':
-      PIN_NUMBER='(B17)';
-      PINUSE='UNSPEC';
-  end_pin;
-  body
-    PART_NAME='V93K_CH';
-    JEDEC_TYPE='PG_VG93K_F_G8D425_ND';
-    VALUE='V93K_CH_ND';
-  end_body;
-end_primitive;
 primitive 'V93K_CH_PG_VG93K_F_G8D428_ND_V9';
   pin
     '01':
@@ -25023,202 +25219,6 @@ primitive 'V93K_CH_PG_VG93K_F_G8D428_ND_V9';
   body
     PART_NAME='V93K_CH';
     JEDEC_TYPE='PG_VG93K_F_G8D428_ND';
-    VALUE='V93K_CH_ND';
-  end_body;
-end_primitive;
-primitive 'V93K_CH_PG_VG93K_F_G8D429_ND_V9';
-  pin
-    '01':
-      PIN_NUMBER='(01)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '02':
-      PIN_NUMBER='(02)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '03':
-      PIN_NUMBER='(03)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '04':
-      PIN_NUMBER='(04)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '05':
-      PIN_NUMBER='(05)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '06':
-      PIN_NUMBER='(06)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '07':
-      PIN_NUMBER='(07)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '08':
-      PIN_NUMBER='(08)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '09':
-      PIN_NUMBER='(09)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '10':
-      PIN_NUMBER='(10)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '11':
-      PIN_NUMBER='(11)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '12':
-      PIN_NUMBER='(12)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '13':
-      PIN_NUMBER='(13)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '14':
-      PIN_NUMBER='(14)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '15':
-      PIN_NUMBER='(15)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '16':
-      PIN_NUMBER='(16)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    '17':
-      PIN_NUMBER='(17)';
-      INPUT_LOAD='(*)';
-      OUTPUT_LOAD='(*)';
-      BIDIRECTIONAL='TRUE';
-    'A1':
-      PIN_NUMBER='(A1)';
-      PINUSE='UNSPEC';
-    'A2':
-      PIN_NUMBER='(A2)';
-      PINUSE='UNSPEC';
-    'A3':
-      PIN_NUMBER='(A3)';
-      PINUSE='UNSPEC';
-    'A4':
-      PIN_NUMBER='(A4)';
-      PINUSE='UNSPEC';
-    'A5':
-      PIN_NUMBER='(A5)';
-      PINUSE='UNSPEC';
-    'A6':
-      PIN_NUMBER='(A6)';
-      PINUSE='UNSPEC';
-    'A7':
-      PIN_NUMBER='(A7)';
-      PINUSE='UNSPEC';
-    'A8':
-      PIN_NUMBER='(A8)';
-      PINUSE='UNSPEC';
-    'A9':
-      PIN_NUMBER='(A9)';
-      PINUSE='UNSPEC';
-    'A10':
-      PIN_NUMBER='(A10)';
-      PINUSE='UNSPEC';
-    'A11':
-      PIN_NUMBER='(A11)';
-      PINUSE='UNSPEC';
-    'A12':
-      PIN_NUMBER='(A12)';
-      PINUSE='UNSPEC';
-    'A13':
-      PIN_NUMBER='(A13)';
-      PINUSE='UNSPEC';
-    'A14':
-      PIN_NUMBER='(A14)';
-      PINUSE='UNSPEC';
-    'A15':
-      PIN_NUMBER='(A15)';
-      PINUSE='UNSPEC';
-    'A16':
-      PIN_NUMBER='(A16)';
-      PINUSE='UNSPEC';
-    'A17':
-      PIN_NUMBER='(A17)';
-      PINUSE='UNSPEC';
-    'B1':
-      PIN_NUMBER='(B1)';
-      PINUSE='UNSPEC';
-    'B2':
-      PIN_NUMBER='(B2)';
-      PINUSE='UNSPEC';
-    'B3':
-      PIN_NUMBER='(B3)';
-      PINUSE='UNSPEC';
-    'B4':
-      PIN_NUMBER='(B4)';
-      PINUSE='UNSPEC';
-    'B5':
-      PIN_NUMBER='(B5)';
-      PINUSE='UNSPEC';
-    'B6':
-      PIN_NUMBER='(B6)';
-      PINUSE='UNSPEC';
-    'B7':
-      PIN_NUMBER='(B7)';
-      PINUSE='UNSPEC';
-    'B8':
-      PIN_NUMBER='(B8)';
-      PINUSE='UNSPEC';
-    'B9':
-      PIN_NUMBER='(B9)';
-      PINUSE='UNSPEC';
-    'B10':
-      PIN_NUMBER='(B10)';
-      PINUSE='UNSPEC';
-    'B11':
-      PIN_NUMBER='(B11)';
-      PINUSE='UNSPEC';
-    'B12':
-      PIN_NUMBER='(B12)';
-      PINUSE='UNSPEC';
-    'B13':
-      PIN_NUMBER='(B13)';
-      PINUSE='UNSPEC';
-    'B14':
-      PIN_NUMBER='(B14)';
-      PINUSE='UNSPEC';
-    'B15':
-      PIN_NUMBER='(B15)';
-      PINUSE='UNSPEC';
-    'B16':
-      PIN_NUMBER='(B16)';
-      PINUSE='UNSPEC';
-    'B17':
-      PIN_NUMBER='(B17)';
-      PINUSE='UNSPEC';
-  end_pin;
-  body
-    PART_NAME='V93K_CH';
-    JEDEC_TYPE='PG_VG93K_F_G8D429_ND';
     VALUE='V93K_CH_ND';
   end_body;
 end_primitive;
@@ -26910,40 +26910,782 @@ primitive 'V93K_DPS_PG_VG93K_F_G8DPS8_V93K';
     VALUE='V93K_DPS';
   end_body;
 end_primitive;
-primitive 'REF-CODE-SOCKET_SOCKET_CODE_REF';
+primitive 'LOADBOARD_CONNECTOR_BASE_FOOTPR';
   pin
-    '1':
-      PIN_NUMBER='(1)';
+    'GND001':
+      PIN_NUMBER='(2,0,0,0)';
+      PINUSE='UNSPEC';
+    'GND002':
+      PIN_NUMBER='(4,0,0,0)';
+      PINUSE='UNSPEC';
+    'GND003':
+      PIN_NUMBER='(6,0,0,0)';
+      PINUSE='UNSPEC';
+    'GND004':
+      PIN_NUMBER='(8,0,0,0)';
+      PINUSE='UNSPEC';
+    'GND005':
+      PIN_NUMBER='(10,0,0,0)';
+      PINUSE='UNSPEC';
+    'GND006':
+      PIN_NUMBER='(12,0,0,0)';
+      PINUSE='UNSPEC';
+    'GND007':
+      PIN_NUMBER='(14,0,0,0)';
+      PINUSE='UNSPEC';
+    'GND008':
+      PIN_NUMBER='(16,0,0,0)';
+      PINUSE='UNSPEC';
+    'GND009':
+      PIN_NUMBER='(17,0,0,0)';
+      PINUSE='UNSPEC';
+    'GND010':
+      PIN_NUMBER='(19,0,0,0)';
+      PINUSE='UNSPEC';
+    'GND011':
+      PIN_NUMBER='(21,0,0,0)';
+      PINUSE='UNSPEC';
+    'GND012':
+      PIN_NUMBER='(23,0,0,0)';
+      PINUSE='UNSPEC';
+    'GND013':
+      PIN_NUMBER='(25,0,0,0)';
+      PINUSE='UNSPEC';
+    'GND014':
+      PIN_NUMBER='(27,0,0,0)';
+      PINUSE='UNSPEC';
+    'GND015':
+      PIN_NUMBER='(29,0,0,0)';
+      PINUSE='UNSPEC';
+    'GND016':
+      PIN_NUMBER='(31,0,0,0)';
+      PINUSE='UNSPEC';
+    'GND017':
+      PIN_NUMBER='(34,0,0,0)';
+      PINUSE='UNSPEC';
+    'GND018':
+      PIN_NUMBER='(36,0,0,0)';
+      PINUSE='UNSPEC';
+    'GND019':
+      PIN_NUMBER='(38,0,0,0)';
+      PINUSE='UNSPEC';
+    'GND020':
+      PIN_NUMBER='(40,0,0,0)';
+      PINUSE='UNSPEC';
+    'GND021':
+      PIN_NUMBER='(42,0,0,0)';
+      PINUSE='UNSPEC';
+    'GND022':
+      PIN_NUMBER='(44,0,0,0)';
+      PINUSE='UNSPEC';
+    'GND023':
+      PIN_NUMBER='(46,0,0,0)';
+      PINUSE='UNSPEC';
+    'GND024':
+      PIN_NUMBER='(48,0,0,0)';
+      PINUSE='UNSPEC';
+    'GND025':
+      PIN_NUMBER='(49,0,0,0)';
+      PINUSE='UNSPEC';
+    'GND026':
+      PIN_NUMBER='(51,0,0,0)';
+      PINUSE='UNSPEC';
+    'GND027':
+      PIN_NUMBER='(53,0,0,0)';
+      PINUSE='UNSPEC';
+    'GND028':
+      PIN_NUMBER='(55,0,0,0)';
+      PINUSE='UNSPEC';
+    'GND029':
+      PIN_NUMBER='(57,0,0,0)';
+      PINUSE='UNSPEC';
+    'GND030':
+      PIN_NUMBER='(59,0,0,0)';
+      PINUSE='UNSPEC';
+    'GND031':
+      PIN_NUMBER='(61,0,0,0)';
+      PINUSE='UNSPEC';
+    'GND032':
+      PIN_NUMBER='(63,0,0,0)';
+      PINUSE='UNSPEC';
+    'SIG001':
+      PIN_NUMBER='(1,0,0,0)';
+      PINUSE='UNSPEC';
+    'SIG002':
+      PIN_NUMBER='(3,0,0,0)';
+      PINUSE='UNSPEC';
+    'SIG003':
+      PIN_NUMBER='(5,0,0,0)';
+      PINUSE='UNSPEC';
+    'SIG004':
+      PIN_NUMBER='(7,0,0,0)';
+      PINUSE='UNSPEC';
+    'SIG005':
+      PIN_NUMBER='(9,0,0,0)';
+      PINUSE='UNSPEC';
+    'SIG006':
+      PIN_NUMBER='(11,0,0,0)';
+      PINUSE='UNSPEC';
+    'SIG007':
+      PIN_NUMBER='(13,0,0,0)';
+      PINUSE='UNSPEC';
+    'SIG008':
+      PIN_NUMBER='(15,0,0,0)';
+      PINUSE='UNSPEC';
+    'SIG009':
+      PIN_NUMBER='(18,0,0,0)';
+      PINUSE='UNSPEC';
+    'SIG010':
+      PIN_NUMBER='(20,0,0,0)';
+      PINUSE='UNSPEC';
+    'SIG011':
+      PIN_NUMBER='(22,0,0,0)';
+      PINUSE='UNSPEC';
+    'SIG012':
+      PIN_NUMBER='(24,0,0,0)';
+      PINUSE='UNSPEC';
+    'SIG013':
+      PIN_NUMBER='(26,0,0,0)';
+      PINUSE='UNSPEC';
+    'SIG014':
+      PIN_NUMBER='(28,0,0,0)';
+      PINUSE='UNSPEC';
+    'SIG015':
+      PIN_NUMBER='(30,0,0,0)';
+      PINUSE='UNSPEC';
+    'SIG016':
+      PIN_NUMBER='(32,0,0,0)';
+      PINUSE='UNSPEC';
+    'SIG017':
+      PIN_NUMBER='(33,0,0,0)';
+      PINUSE='UNSPEC';
+    'SIG018':
+      PIN_NUMBER='(35,0,0,0)';
+      PINUSE='UNSPEC';
+    'SIG019':
+      PIN_NUMBER='(37,0,0,0)';
+      PINUSE='UNSPEC';
+    'SIG020':
+      PIN_NUMBER='(39,0,0,0)';
+      PINUSE='UNSPEC';
+    'SIG021':
+      PIN_NUMBER='(41,0,0,0)';
+      PINUSE='UNSPEC';
+    'SIG022':
+      PIN_NUMBER='(43,0,0,0)';
+      PINUSE='UNSPEC';
+    'SIG023':
+      PIN_NUMBER='(45,0,0,0)';
+      PINUSE='UNSPEC';
+    'SIG024':
+      PIN_NUMBER='(47,0,0,0)';
+      PINUSE='UNSPEC';
+    'SIG025':
+      PIN_NUMBER='(50,0,0,0)';
+      PINUSE='UNSPEC';
+    'SIG026':
+      PIN_NUMBER='(52,0,0,0)';
+      PINUSE='UNSPEC';
+    'SIG027':
+      PIN_NUMBER='(54,0,0,0)';
+      PINUSE='UNSPEC';
+    'SIG028':
+      PIN_NUMBER='(56,0,0,0)';
+      PINUSE='UNSPEC';
+    'SIG029':
+      PIN_NUMBER='(58,0,0,0)';
+      PINUSE='UNSPEC';
+    'SIG030':
+      PIN_NUMBER='(60,0,0,0)';
+      PINUSE='UNSPEC';
+    'SIG031':
+      PIN_NUMBER='(62,0,0,0)';
+      PINUSE='UNSPEC';
+    'SIG032':
+      PIN_NUMBER='(64,0,0,0)';
+      PINUSE='UNSPEC';
+    'GND033':
+      PIN_NUMBER='(0,66,0,0)';
+      PINUSE='UNSPEC';
+    'GND034':
+      PIN_NUMBER='(0,68,0,0)';
+      PINUSE='UNSPEC';
+    'GND035':
+      PIN_NUMBER='(0,70,0,0)';
+      PINUSE='UNSPEC';
+    'GND036':
+      PIN_NUMBER='(0,72,0,0)';
+      PINUSE='UNSPEC';
+    'GND037':
+      PIN_NUMBER='(0,74,0,0)';
+      PINUSE='UNSPEC';
+    'GND038':
+      PIN_NUMBER='(0,76,0,0)';
+      PINUSE='UNSPEC';
+    'GND039':
+      PIN_NUMBER='(0,78,0,0)';
+      PINUSE='UNSPEC';
+    'GND040':
+      PIN_NUMBER='(0,80,0,0)';
+      PINUSE='UNSPEC';
+    'GND041':
+      PIN_NUMBER='(0,81,0,0)';
+      PINUSE='UNSPEC';
+    'GND042':
+      PIN_NUMBER='(0,83,0,0)';
+      PINUSE='UNSPEC';
+    'GND043':
+      PIN_NUMBER='(0,85,0,0)';
+      PINUSE='UNSPEC';
+    'GND044':
+      PIN_NUMBER='(0,87,0,0)';
+      PINUSE='UNSPEC';
+    'GND045':
+      PIN_NUMBER='(0,89,0,0)';
+      PINUSE='UNSPEC';
+    'GND046':
+      PIN_NUMBER='(0,91,0,0)';
+      PINUSE='UNSPEC';
+    'GND047':
+      PIN_NUMBER='(0,93,0,0)';
+      PINUSE='UNSPEC';
+    'GND048':
+      PIN_NUMBER='(0,95,0,0)';
+      PINUSE='UNSPEC';
+    'GND049':
+      PIN_NUMBER='(0,98,0,0)';
+      PINUSE='UNSPEC';
+    'GND050':
+      PIN_NUMBER='(0,100,0,0)';
+      PINUSE='UNSPEC';
+    'GND051':
+      PIN_NUMBER='(0,102,0,0)';
+      PINUSE='UNSPEC';
+    'GND052':
+      PIN_NUMBER='(0,104,0,0)';
+      PINUSE='UNSPEC';
+    'GND053':
+      PIN_NUMBER='(0,106,0,0)';
+      PINUSE='UNSPEC';
+    'GND054':
+      PIN_NUMBER='(0,108,0,0)';
+      PINUSE='UNSPEC';
+    'GND055':
+      PIN_NUMBER='(0,110,0,0)';
+      PINUSE='UNSPEC';
+    'GND056':
+      PIN_NUMBER='(0,112,0,0)';
+      PINUSE='UNSPEC';
+    'GND057':
+      PIN_NUMBER='(0,113,0,0)';
+      PINUSE='UNSPEC';
+    'GND058':
+      PIN_NUMBER='(0,115,0,0)';
+      PINUSE='UNSPEC';
+    'GND059':
+      PIN_NUMBER='(0,117,0,0)';
+      PINUSE='UNSPEC';
+    'GND060':
+      PIN_NUMBER='(0,119,0,0)';
+      PINUSE='UNSPEC';
+    'GND061':
+      PIN_NUMBER='(0,121,0,0)';
+      PINUSE='UNSPEC';
+    'GND062':
+      PIN_NUMBER='(0,123,0,0)';
+      PINUSE='UNSPEC';
+    'GND063':
+      PIN_NUMBER='(0,125,0,0)';
+      PINUSE='UNSPEC';
+    'GND064':
+      PIN_NUMBER='(0,127,0,0)';
+      PINUSE='UNSPEC';
+    'SIG033':
+      PIN_NUMBER='(0,65,0,0)';
+      PINUSE='UNSPEC';
+    'SIG034':
+      PIN_NUMBER='(0,67,0,0)';
+      PINUSE='UNSPEC';
+    'SIG035':
+      PIN_NUMBER='(0,69,0,0)';
+      PINUSE='UNSPEC';
+    'SIG036':
+      PIN_NUMBER='(0,71,0,0)';
+      PINUSE='UNSPEC';
+    'SIG037':
+      PIN_NUMBER='(0,73,0,0)';
+      PINUSE='UNSPEC';
+    'SIG038':
+      PIN_NUMBER='(0,75,0,0)';
+      PINUSE='UNSPEC';
+    'SIG039':
+      PIN_NUMBER='(0,77,0,0)';
+      PINUSE='UNSPEC';
+    'SIG040':
+      PIN_NUMBER='(0,79,0,0)';
+      PINUSE='UNSPEC';
+    'SIG041':
+      PIN_NUMBER='(0,82,0,0)';
+      PINUSE='UNSPEC';
+    'SIG042':
+      PIN_NUMBER='(0,84,0,0)';
+      PINUSE='UNSPEC';
+    'SIG043':
+      PIN_NUMBER='(0,86,0,0)';
+      PINUSE='UNSPEC';
+    'SIG044':
+      PIN_NUMBER='(0,88,0,0)';
+      PINUSE='UNSPEC';
+    'SIG045':
+      PIN_NUMBER='(0,90,0,0)';
+      PINUSE='UNSPEC';
+    'SIG046':
+      PIN_NUMBER='(0,92,0,0)';
+      PINUSE='UNSPEC';
+    'SIG047':
+      PIN_NUMBER='(0,94,0,0)';
+      PINUSE='UNSPEC';
+    'SIG048':
+      PIN_NUMBER='(0,96,0,0)';
+      PINUSE='UNSPEC';
+    'SIG049':
+      PIN_NUMBER='(0,97,0,0)';
+      PINUSE='UNSPEC';
+    'SIG050':
+      PIN_NUMBER='(0,99,0,0)';
+      PINUSE='UNSPEC';
+    'SIG051':
+      PIN_NUMBER='(0,101,0,0)';
+      PINUSE='UNSPEC';
+    'SIG052':
+      PIN_NUMBER='(0,103,0,0)';
+      PINUSE='UNSPEC';
+    'SIG053':
+      PIN_NUMBER='(0,105,0,0)';
+      PINUSE='UNSPEC';
+    'SIG054':
+      PIN_NUMBER='(0,107,0,0)';
+      PINUSE='UNSPEC';
+    'SIG055':
+      PIN_NUMBER='(0,109,0,0)';
+      PINUSE='UNSPEC';
+    'SIG056':
+      PIN_NUMBER='(0,111,0,0)';
+      PINUSE='UNSPEC';
+    'SIG057':
+      PIN_NUMBER='(0,114,0,0)';
+      PINUSE='UNSPEC';
+    'SIG058':
+      PIN_NUMBER='(0,116,0,0)';
+      PINUSE='UNSPEC';
+    'SIG059':
+      PIN_NUMBER='(0,118,0,0)';
+      PINUSE='UNSPEC';
+    'SIG060':
+      PIN_NUMBER='(0,120,0,0)';
+      PINUSE='UNSPEC';
+    'SIG061':
+      PIN_NUMBER='(0,122,0,0)';
+      PINUSE='UNSPEC';
+    'SIG062':
+      PIN_NUMBER='(0,124,0,0)';
+      PINUSE='UNSPEC';
+    'SIG063':
+      PIN_NUMBER='(0,126,0,0)';
+      PINUSE='UNSPEC';
+    'SIG064':
+      PIN_NUMBER='(0,128,0,0)';
+      PINUSE='UNSPEC';
+    'GND065':
+      PIN_NUMBER='(0,0,130,0)';
+      PINUSE='UNSPEC';
+    'GND066':
+      PIN_NUMBER='(0,0,132,0)';
+      PINUSE='UNSPEC';
+    'GND067':
+      PIN_NUMBER='(0,0,134,0)';
+      PINUSE='UNSPEC';
+    'GND068':
+      PIN_NUMBER='(0,0,136,0)';
+      PINUSE='UNSPEC';
+    'GND069':
+      PIN_NUMBER='(0,0,138,0)';
+      PINUSE='UNSPEC';
+    'GND070':
+      PIN_NUMBER='(0,0,140,0)';
+      PINUSE='UNSPEC';
+    'GND071':
+      PIN_NUMBER='(0,0,142,0)';
+      PINUSE='UNSPEC';
+    'GND072':
+      PIN_NUMBER='(0,0,144,0)';
+      PINUSE='UNSPEC';
+    'GND073':
+      PIN_NUMBER='(0,0,145,0)';
+      PINUSE='UNSPEC';
+    'GND074':
+      PIN_NUMBER='(0,0,147,0)';
+      PINUSE='UNSPEC';
+    'GND075':
+      PIN_NUMBER='(0,0,149,0)';
+      PINUSE='UNSPEC';
+    'GND076':
+      PIN_NUMBER='(0,0,151,0)';
+      PINUSE='UNSPEC';
+    'GND077':
+      PIN_NUMBER='(0,0,153,0)';
+      PINUSE='UNSPEC';
+    'GND078':
+      PIN_NUMBER='(0,0,155,0)';
+      PINUSE='UNSPEC';
+    'GND079':
+      PIN_NUMBER='(0,0,157,0)';
+      PINUSE='UNSPEC';
+    'GND080':
+      PIN_NUMBER='(0,0,159,0)';
+      PINUSE='UNSPEC';
+    'GND081':
+      PIN_NUMBER='(0,0,162,0)';
+      PINUSE='UNSPEC';
+    'GND082':
+      PIN_NUMBER='(0,0,164,0)';
+      PINUSE='UNSPEC';
+    'GND083':
+      PIN_NUMBER='(0,0,166,0)';
+      PINUSE='UNSPEC';
+    'GND084':
+      PIN_NUMBER='(0,0,168,0)';
+      PINUSE='UNSPEC';
+    'GND085':
+      PIN_NUMBER='(0,0,170,0)';
+      PINUSE='UNSPEC';
+    'GND086':
+      PIN_NUMBER='(0,0,172,0)';
+      PINUSE='UNSPEC';
+    'GND087':
+      PIN_NUMBER='(0,0,174,0)';
+      PINUSE='UNSPEC';
+    'GND088':
+      PIN_NUMBER='(0,0,176,0)';
+      PINUSE='UNSPEC';
+    'GND089':
+      PIN_NUMBER='(0,0,177,0)';
+      PINUSE='UNSPEC';
+    'GND090':
+      PIN_NUMBER='(0,0,179,0)';
+      PINUSE='UNSPEC';
+    'GND091':
+      PIN_NUMBER='(0,0,181,0)';
+      PINUSE='UNSPEC';
+    'GND092':
+      PIN_NUMBER='(0,0,183,0)';
+      PINUSE='UNSPEC';
+    'GND093':
+      PIN_NUMBER='(0,0,185,0)';
+      PINUSE='UNSPEC';
+    'GND094':
+      PIN_NUMBER='(0,0,187,0)';
+      PINUSE='UNSPEC';
+    'GND095':
+      PIN_NUMBER='(0,0,189,0)';
+      PINUSE='UNSPEC';
+    'GND096':
+      PIN_NUMBER='(0,0,191,0)';
+      PINUSE='UNSPEC';
+    'SIG065':
+      PIN_NUMBER='(0,0,129,0)';
+      PINUSE='UNSPEC';
+    'SIG066':
+      PIN_NUMBER='(0,0,131,0)';
+      PINUSE='UNSPEC';
+    'SIG067':
+      PIN_NUMBER='(0,0,133,0)';
+      PINUSE='UNSPEC';
+    'SIG068':
+      PIN_NUMBER='(0,0,135,0)';
+      PINUSE='UNSPEC';
+    'SIG069':
+      PIN_NUMBER='(0,0,137,0)';
+      PINUSE='UNSPEC';
+    'SIG070':
+      PIN_NUMBER='(0,0,139,0)';
+      PINUSE='UNSPEC';
+    'SIG071':
+      PIN_NUMBER='(0,0,141,0)';
+      PINUSE='UNSPEC';
+    'SIG072':
+      PIN_NUMBER='(0,0,143,0)';
+      PINUSE='UNSPEC';
+    'SIG073':
+      PIN_NUMBER='(0,0,146,0)';
+      PINUSE='UNSPEC';
+    'SIG074':
+      PIN_NUMBER='(0,0,148,0)';
+      PINUSE='UNSPEC';
+    'SIG075':
+      PIN_NUMBER='(0,0,150,0)';
+      PINUSE='UNSPEC';
+    'SIG076':
+      PIN_NUMBER='(0,0,152,0)';
+      PINUSE='UNSPEC';
+    'SIG077':
+      PIN_NUMBER='(0,0,154,0)';
+      PINUSE='UNSPEC';
+    'SIG078':
+      PIN_NUMBER='(0,0,156,0)';
+      PINUSE='UNSPEC';
+    'SIG079':
+      PIN_NUMBER='(0,0,158,0)';
+      PINUSE='UNSPEC';
+    'SIG080':
+      PIN_NUMBER='(0,0,160,0)';
+      PINUSE='UNSPEC';
+    'SIG081':
+      PIN_NUMBER='(0,0,161,0)';
+      PINUSE='UNSPEC';
+    'SIG082':
+      PIN_NUMBER='(0,0,163,0)';
+      PINUSE='UNSPEC';
+    'SIG083':
+      PIN_NUMBER='(0,0,165,0)';
+      PINUSE='UNSPEC';
+    'SIG084':
+      PIN_NUMBER='(0,0,167,0)';
+      PINUSE='UNSPEC';
+    'SIG085':
+      PIN_NUMBER='(0,0,169,0)';
+      PINUSE='UNSPEC';
+    'SIG086':
+      PIN_NUMBER='(0,0,171,0)';
+      PINUSE='UNSPEC';
+    'SIG087':
+      PIN_NUMBER='(0,0,173,0)';
+      PINUSE='UNSPEC';
+    'SIG088':
+      PIN_NUMBER='(0,0,175,0)';
+      PINUSE='UNSPEC';
+    'SIG089':
+      PIN_NUMBER='(0,0,178,0)';
+      PINUSE='UNSPEC';
+    'SIG090':
+      PIN_NUMBER='(0,0,180,0)';
+      PINUSE='UNSPEC';
+    'SIG091':
+      PIN_NUMBER='(0,0,182,0)';
+      PINUSE='UNSPEC';
+    'SIG092':
+      PIN_NUMBER='(0,0,184,0)';
+      PINUSE='UNSPEC';
+    'SIG093':
+      PIN_NUMBER='(0,0,186,0)';
+      PINUSE='UNSPEC';
+    'SIG094':
+      PIN_NUMBER='(0,0,188,0)';
+      PINUSE='UNSPEC';
+    'SIG095':
+      PIN_NUMBER='(0,0,190,0)';
+      PINUSE='UNSPEC';
+    'SIG096':
+      PIN_NUMBER='(0,0,192,0)';
+      PINUSE='UNSPEC';
+    'GND097':
+      PIN_NUMBER='(0,0,0,194)';
+      PINUSE='UNSPEC';
+    'GND098':
+      PIN_NUMBER='(0,0,0,196)';
+      PINUSE='UNSPEC';
+    'GND099':
+      PIN_NUMBER='(0,0,0,198)';
+      PINUSE='UNSPEC';
+    'GND100':
+      PIN_NUMBER='(0,0,0,200)';
+      PINUSE='UNSPEC';
+    'GND101':
+      PIN_NUMBER='(0,0,0,202)';
+      PINUSE='UNSPEC';
+    'GND102':
+      PIN_NUMBER='(0,0,0,204)';
+      PINUSE='UNSPEC';
+    'GND103':
+      PIN_NUMBER='(0,0,0,206)';
+      PINUSE='UNSPEC';
+    'GND104':
+      PIN_NUMBER='(0,0,0,208)';
+      PINUSE='UNSPEC';
+    'GND105':
+      PIN_NUMBER='(0,0,0,209)';
+      PINUSE='UNSPEC';
+    'GND106':
+      PIN_NUMBER='(0,0,0,211)';
+      PINUSE='UNSPEC';
+    'GND107':
+      PIN_NUMBER='(0,0,0,213)';
+      PINUSE='UNSPEC';
+    'GND108':
+      PIN_NUMBER='(0,0,0,215)';
+      PINUSE='UNSPEC';
+    'GND109':
+      PIN_NUMBER='(0,0,0,217)';
+      PINUSE='UNSPEC';
+    'GND110':
+      PIN_NUMBER='(0,0,0,219)';
+      PINUSE='UNSPEC';
+    'GND111':
+      PIN_NUMBER='(0,0,0,221)';
+      PINUSE='UNSPEC';
+    'GND112':
+      PIN_NUMBER='(0,0,0,223)';
+      PINUSE='UNSPEC';
+    'GND113':
+      PIN_NUMBER='(0,0,0,226)';
+      PINUSE='UNSPEC';
+    'GND114':
+      PIN_NUMBER='(0,0,0,228)';
+      PINUSE='UNSPEC';
+    'GND115':
+      PIN_NUMBER='(0,0,0,230)';
+      PINUSE='UNSPEC';
+    'GND116':
+      PIN_NUMBER='(0,0,0,232)';
+      PINUSE='UNSPEC';
+    'GND117':
+      PIN_NUMBER='(0,0,0,234)';
+      PINUSE='UNSPEC';
+    'GND118':
+      PIN_NUMBER='(0,0,0,236)';
+      PINUSE='UNSPEC';
+    'GND119':
+      PIN_NUMBER='(0,0,0,238)';
+      PINUSE='UNSPEC';
+    'GND120':
+      PIN_NUMBER='(0,0,0,240)';
+      PINUSE='UNSPEC';
+    'GND121':
+      PIN_NUMBER='(0,0,0,241)';
+      PINUSE='UNSPEC';
+    'GND122':
+      PIN_NUMBER='(0,0,0,243)';
+      PINUSE='UNSPEC';
+    'GND123':
+      PIN_NUMBER='(0,0,0,245)';
+      PINUSE='UNSPEC';
+    'GND124':
+      PIN_NUMBER='(0,0,0,247)';
+      PINUSE='UNSPEC';
+    'GND125':
+      PIN_NUMBER='(0,0,0,249)';
+      PINUSE='UNSPEC';
+    'GND126':
+      PIN_NUMBER='(0,0,0,251)';
+      PINUSE='UNSPEC';
+    'GND127':
+      PIN_NUMBER='(0,0,0,253)';
+      PINUSE='UNSPEC';
+    'GND128':
+      PIN_NUMBER='(0,0,0,255)';
+      PINUSE='UNSPEC';
+    'SIG097':
+      PIN_NUMBER='(0,0,0,193)';
+      PINUSE='UNSPEC';
+    'SIG098':
+      PIN_NUMBER='(0,0,0,195)';
+      PINUSE='UNSPEC';
+    'SIG099':
+      PIN_NUMBER='(0,0,0,197)';
+      PINUSE='UNSPEC';
+    'SIG100':
+      PIN_NUMBER='(0,0,0,199)';
+      PINUSE='UNSPEC';
+    'SIG101':
+      PIN_NUMBER='(0,0,0,201)';
+      PINUSE='UNSPEC';
+    'SIG102':
+      PIN_NUMBER='(0,0,0,203)';
+      PINUSE='UNSPEC';
+    'SIG103':
+      PIN_NUMBER='(0,0,0,205)';
+      PINUSE='UNSPEC';
+    'SIG104':
+      PIN_NUMBER='(0,0,0,207)';
+      PINUSE='UNSPEC';
+    'SIG105':
+      PIN_NUMBER='(0,0,0,210)';
+      PINUSE='UNSPEC';
+    'SIG106':
+      PIN_NUMBER='(0,0,0,212)';
+      PINUSE='UNSPEC';
+    'SIG107':
+      PIN_NUMBER='(0,0,0,214)';
+      PINUSE='UNSPEC';
+    'SIG108':
+      PIN_NUMBER='(0,0,0,216)';
+      PINUSE='UNSPEC';
+    'SIG109':
+      PIN_NUMBER='(0,0,0,218)';
+      PINUSE='UNSPEC';
+    'SIG110':
+      PIN_NUMBER='(0,0,0,220)';
+      PINUSE='UNSPEC';
+    'SIG111':
+      PIN_NUMBER='(0,0,0,222)';
+      PINUSE='UNSPEC';
+    'SIG112':
+      PIN_NUMBER='(0,0,0,224)';
+      PINUSE='UNSPEC';
+    'SIG113':
+      PIN_NUMBER='(0,0,0,225)';
+      PINUSE='UNSPEC';
+    'SIG114':
+      PIN_NUMBER='(0,0,0,227)';
+      PINUSE='UNSPEC';
+    'SIG115':
+      PIN_NUMBER='(0,0,0,229)';
+      PINUSE='UNSPEC';
+    'SIG116':
+      PIN_NUMBER='(0,0,0,231)';
+      PINUSE='UNSPEC';
+    'SIG117':
+      PIN_NUMBER='(0,0,0,233)';
+      PINUSE='UNSPEC';
+    'SIG118':
+      PIN_NUMBER='(0,0,0,235)';
+      PINUSE='UNSPEC';
+    'SIG119':
+      PIN_NUMBER='(0,0,0,237)';
+      PINUSE='UNSPEC';
+    'SIG120':
+      PIN_NUMBER='(0,0,0,239)';
+      PINUSE='UNSPEC';
+    'SIG121':
+      PIN_NUMBER='(0,0,0,242)';
+      PINUSE='UNSPEC';
+    'SIG122':
+      PIN_NUMBER='(0,0,0,244)';
+      PINUSE='UNSPEC';
+    'SIG123':
+      PIN_NUMBER='(0,0,0,246)';
+      PINUSE='UNSPEC';
+    'SIG124':
+      PIN_NUMBER='(0,0,0,248)';
+      PINUSE='UNSPEC';
+    'SIG125':
+      PIN_NUMBER='(0,0,0,250)';
+      PINUSE='UNSPEC';
+    'SIG126':
+      PIN_NUMBER='(0,0,0,252)';
+      PINUSE='UNSPEC';
+    'SIG127':
+      PIN_NUMBER='(0,0,0,254)';
+      PINUSE='UNSPEC';
+    'SIG128':
+      PIN_NUMBER='(0,0,0,256)';
       PINUSE='UNSPEC';
   end_pin;
   body
-    PART_NAME='REF-CODE-SOCKET';
-    JEDEC_TYPE='SOCKET_CODE';
-    VALUE='REF-CODE-SOCKET';
-  end_body;
-end_primitive;
-primitive 'LOGO_KT_KSMT_LOGO_KT_KSMT_LOGO_';
-  pin
-    '1':
-      PIN_NUMBER='(1)';
-      PINUSE='UNSPEC';
-  end_pin;
-  body
-    PART_NAME='LOGO_KT_KSMT';
-    JEDEC_TYPE='LOGO_KT_KSMT';
-    VALUE='LOGO_KT_KSMT';
-  end_body;
-end_primitive;
-primitive 'LOGO_RD_RAD_LOGO_RD_RAD_LOGO_RD';
-  pin
-    '1':
-      PIN_NUMBER='(1)';
-      PINUSE='UNSPEC';
-  end_pin;
-  body
-    PART_NAME='LOGO_RD_Rad';
-    JEDEC_TYPE='LOGO_RD_Rad';
-    VALUE='LOGO_RD_Rad';
+    PART_NAME='LOADBOARD_CONNECTOR';
+    JEDEC_TYPE='base_footprint';
+    SWAP_INFO='(S1+S2+S3+S4)';
+    VALUE='LOADBOARD_CONNECTOR';
   end_body;
 end_primitive;
 primitive 'SHORT_DEFAULT_SHORT_SMALL_SHORT';

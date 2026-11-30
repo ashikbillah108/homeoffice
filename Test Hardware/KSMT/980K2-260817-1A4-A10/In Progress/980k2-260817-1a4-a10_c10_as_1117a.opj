@@ -48,12 +48,12 @@
          "SCHEMATIC1")
       (Path "Outputs")
       (Select "Design Resources" ".\980k2-260817-1a4-a10_c10_as_1117a.dsn"
-         "SCHEMATIC1" "P0084_S8_DUT"))
+         "SCHEMATIC1" "P0011_S1_DUT"))
     (HierarchyView)
     (Doc
       (Type "COrCapturePMDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -8 -31 0 200 0 409"))
+        (Placement "44 2 3 -1 -1 -8 -31 0 200 0 409"))
       (Tab 0))
     (Doc
       (Type "COrSchematicDoc")
@@ -65,61 +65,17 @@
       (Path
          "D:\ITEST\HOMEOFFICE\TEST HARDWARE\KSMT\980K2-260817-1A4-A10\IN PROGRESS\980K2-260817-1A4-A10_C10_AS_1117A.DSN")
       (Schematic "SCHEMATIC1")
-      (Page "P0084_S8_DUT"))
+      (Page "P0014_S1_DUT"))
     (Doc
       (Type "COrSchematicDoc")
       (Frame
         (Placement "44 0 1 -1 -1 -8 -31 78 1743 78 530")
-        (Scroll "0 244")
-        (Zoom "100")
-        (Occurrence "/"))
-      (Path
-         "D:\ITEST\HOMEOFFICE\TEST HARDWARE\KSMT\980K2-260817-1A4-A10\IN PROGRESS\980K2-260817-1A4-A10_C10_AS_1117A.DSN")
-      (Schematic "SCHEMATIC1")
-      (Page "T09.SLOT09_FPVI"))
-    (Doc
-      (Type "COrSchematicDoc")
-      (Frame
-        (Placement "44 2 3 -1 -1 -8 -31 104 1769 104 556")
         (Scroll "0 0")
         (Zoom "100")
         (Occurrence "/"))
       (Path
          "D:\ITEST\HOMEOFFICE\TEST HARDWARE\KSMT\980K2-260817-1A4-A10\IN PROGRESS\980K2-260817-1A4-A10_C10_AS_1117A.DSN")
       (Schematic "SCHEMATIC1")
-      (Page "P0011_S1_DUT"))
-    (Doc
-      (Type "COrSchematicDoc")
-      (Frame
-        (Placement "44 0 1 -1 -1 -8 -31 130 1795 130 582")
-        (Scroll "0 0")
-        (Zoom "100")
-        (Occurrence "/"))
-      (Path
-         "D:\ITEST\HOMEOFFICE\TEST HARDWARE\KSMT\980K2-260817-1A4-A10\IN PROGRESS\980K2-260817-1A4-A10_C10_AS_1117A.DSN")
-      (Schematic "SCHEMATIC1")
-      (Page "P0031_S3_DUT"))
-    (Doc
-      (Type "COrSchematicDoc")
-      (Frame
-        (Placement "44 0 1 -1 -1 -8 -31 156 1821 156 608")
-        (Scroll "0 0")
-        (Zoom "100")
-        (Occurrence "/"))
-      (Path
-         "D:\ITEST\HOMEOFFICE\TEST HARDWARE\KSMT\980K2-260817-1A4-A10\IN PROGRESS\980K2-260817-1A4-A10_C10_AS_1117A.DSN")
-      (Schematic "SCHEMATIC1")
-      (Page "P0051_S5_DUT"))
-    (Doc
-      (Type "COrSchematicDoc")
-      (Frame
-        (Placement "44 0 1 -1 -1 -8 -31 182 1847 182 634")
-        (Scroll "0 0")
-        (Zoom "100")
-        (Occurrence "/"))
-      (Path
-         "D:\ITEST\HOMEOFFICE\TEST HARDWARE\KSMT\980K2-260817-1A4-A10\IN PROGRESS\980K2-260817-1A4-A10_C10_AS_1117A.DSN")
-      (Schematic "SCHEMATIC1")
-      (Page "P0071_S7_DUT")))
+      (Page "P0011_S1_DUT")))
   (MPSSessionName "Ashik-iTest")
   (PartMRUSelector))

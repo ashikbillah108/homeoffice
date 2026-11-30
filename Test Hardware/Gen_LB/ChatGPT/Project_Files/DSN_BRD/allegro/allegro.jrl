@@ -1,0 +1,27 @@
+\t (00:00:02) allegro 16.6-2015 S060 (v16-6-112ET) Windows 32
+\t (00:00:02)     Journal start - Mon Nov 30 10:51:35 2026
+\t (00:00:02)         Host=D-ASHIK-ITEST User=Ashik-iTest Pid=25532 CPUs=20
+\t (00:00:02) CmdLine= C:\Cadence\SPB_16.6\tools\pcb\bin\allegro.exe
+\t (00:00:02) 
+\t (00:00:05) Starting new design...
+\i (00:00:05) trapsize 641
+\i (00:00:05) trapsize 629
+\i (00:00:05) trapsize 643
+\i (00:00:05) trapsize 662
+\i (00:00:05) trapsize 1069
+\i (00:00:06) placementedit 
+\i (00:00:08) enved 
+\i (00:00:08) placementedit 
+\i (00:00:11) setwindow form.prfedit
+\i (00:00:11) FORM prfedit treelist  Library Paths 
+\i (00:00:12) FORM prfedit psmpath  
+\i (00:00:23) FORM prfedit cancel  
+\i (00:00:24) setwindow pcb
+\i (00:00:24) open 
+\e (00:00:24) Do you want to save the changes you made to unnamed.brd?
+\i (00:00:25) fillin no 
+\i (00:00:30) fillin "D:\iTest\homeoffice\Test Hardware\Gen_LB\ChatGPT\Project_Files\DSN_BRD\GEN-LB-20261108.brd"
+\i (00:00:30) cd "D:\iTest\homeoffice\Test Hardware\Gen_LB\ChatGPT\Project_Files\DSN_BRD"
+\t (00:00:30) Opening existing design...
+\i (00:00:31) trapsize 10973
+\t (00:00:31)     Journal end - Mon Nov 30 10:52:04 2026

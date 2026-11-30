@@ -1,2780 +1,346 @@
-\t (01:23:12) allegro 16.6-2015 S060 (v16-6-112ET) Windows 32
-\t (01:23:12)     Journal start - Sun Nov 29 18:35:36 2026
-\t (01:23:12)         Host=D-ASHIK-ITEST User=Ashik-iTest Pid=10856 CPUs=20
-\t (01:23:12) CmdLine= C:\Cadence\SPB_16.6\tools\pcb\bin\allegro.exe
-\t (01:23:12) 
-\d (01:23:12) Design opened: D:/iTest/homeoffice/Test Hardware/KSMT/980K2-260817-1A4-A10/In Progress/980K2-260817_261128.brd
-\i (01:23:12) placementedit 
-\i (01:23:19) clppaste 
-\i (01:23:21) fillin "maisha"
-\i (01:23:23) pick 0 0 
-\t (01:23:23) last pick:  0.00 0.00
-   (01:23:23)  10 percent completed
-   (01:23:23)  20 percent completed
-   (01:23:23)  30 percent completed
-   (01:23:23)  40 percent completed
-   (01:23:23)  50 percent completed
-   (01:23:23)  60 percent completed
-   (01:23:23)  70 percent completed
-   (01:23:23)  80 percent completed
-   (01:23:23)  90 percent completed
-   (01:23:27)  100 percent completed
-\i (01:23:28) placementedit 
-\i (01:23:35) clpcopy 
-\i (01:23:40) pick 0 0 
-\t (01:23:40) last pick:  0.00 0.00
-\i (01:23:47) setwindow form.vf_vis
-\i (01:23:47) FORM vf_vis 1 etch_colorvisible 0 
-\i (01:23:48) setwindow pcb
-\i (01:23:48) prepopup -9799.49 2244.98
-\i (01:23:48) pop Cancel 
-\i (01:23:49) placementedit 
-\i (01:23:49) open 
-\e (01:23:49) Do you want to save the changes you made to 980K2-260817_261128.brd?
-\i (01:23:51) fillin no 
-\i (01:23:52) fillin "980K2-260817_261128.brd"
-\t (01:23:52) Opening existing design...
-\i (01:23:53) trapsize 11878
-\d (01:23:53) Design opened: D:/iTest/homeoffice/Test Hardware/KSMT/980K2-260817-1A4-A10/In Progress/980K2-260817_261128.brd
-\i (01:23:53) placementedit 
-\i (01:23:56) clppaste 
-\i (01:23:57) fillin "maisha"
-\i (01:23:59) pick 0 0 
-\t (01:23:59) last pick:  0.00 0.00
-   (01:23:59)  10 percent completed
-   (01:23:59)  20 percent completed
-   (01:23:59)  30 percent completed
-   (01:23:59)  40 percent completed
-   (01:23:59)  50 percent completed
-   (01:23:59)  60 percent completed
-   (01:23:59)  70 percent completed
-   (01:23:59)  80 percent completed
-   (01:23:59)  90 percent completed
-   (01:24:03)  100 percent completed
-\i (01:24:03) placementedit 
-\i (01:24:08) clppaste 
-\i (01:24:09) fillin "zarif"
-\i (01:24:11) pick 0 0 
-\t (01:24:11) last pick:  0.00 0.00
-   (01:24:11)  10 percent completed
-   (01:24:11)  20 percent completed
-   (01:24:11)  30 percent completed
-   (01:24:11)  40 percent completed
-   (01:24:11)  50 percent completed
-   (01:24:11)  60 percent completed
-   (01:24:11)  70 percent completed
-   (01:24:11)  80 percent completed
-   (01:24:11)  90 percent completed
-   (01:24:16)  100 percent completed
-\i (01:24:16) placementedit 
-\i (01:24:19) setwindow form.vf_vis
-\i (01:24:19) FORM vf_vis colorview_list Film: L03_DP 
-\i (01:24:20) setwindow pcb
-\i (01:24:20) zoom out 1 
-\i (01:24:20) setwindow pcb
-\i (01:24:20) zoom out 2625.09 296.95
-\i (01:24:20) trapsize 23756
-\i (01:24:20) zoom in 1 
-\i (01:24:20) setwindow pcb
-\i (01:24:20) zoom in 2957.67 6568.64
-\i (01:24:20) trapsize 11878
-\i (01:24:20) zoom in 1 
-\i (01:24:20) setwindow pcb
-\i (01:24:20) zoom in 2957.67 6568.64
-\i (01:24:20) trapsize 5939
-\i (01:24:22) zoom out 1 
-\i (01:24:22) setwindow pcb
-\i (01:24:22) zoom out 1829.24 6129.15
-\i (01:24:22) trapsize 11878
-\i (01:24:23) zoom in 1 
-\i (01:24:23) setwindow pcb
-\i (01:24:23) zoom in 593.92 1425.39
-\i (01:24:23) trapsize 5939
-\i (01:24:24) zoom out 1 
-\i (01:24:24) setwindow pcb
-\i (01:24:24) zoom out 593.92 1425.39
-\i (01:24:24) trapsize 11878
-\i (01:24:24) zoom in 1 
-\i (01:24:24) setwindow pcb
-\i (01:24:24) zoom in 1757.98 6105.39
-\i (01:24:24) trapsize 5939
-\i (01:24:25) zoom out 1 
-\i (01:24:25) setwindow pcb
-\i (01:24:25) zoom out 1757.98 6105.39
-\i (01:24:25) trapsize 11878
-\i (01:24:26) zoom in 1 
-\i (01:24:26) setwindow pcb
-\i (01:24:26) zoom in 2138.08 7245.70
-\i (01:24:26) trapsize 5939
-\i (01:24:27) setwindow form.vf_vis
-\i (01:24:27) FORM vf_vis 3 drc_colorvisible 1 
-\i (01:24:27) setwindow pcb
-\i (01:24:27) zoom in 1 
-\i (01:24:27) setwindow pcb
-\i (01:24:27) zoom in 1009.65 6639.92
-\i (01:24:27) trapsize 2970
-\i (01:24:28) zoom in 1 
-\i (01:24:28) setwindow pcb
-\i (01:24:28) zoom in 421.68 6123.22
-\i (01:24:28) trapsize 1485
-\i (01:24:29) zoom in 1 
-\i (01:24:29) setwindow pcb
-\i (01:24:29) zoom in 537.49 5995.53
-\i (01:24:29) trapsize 742
-\i (01:24:29) zoom out 1 
-\i (01:24:29) setwindow pcb
-\i (01:24:29) zoom out 537.49 5995.53
-\i (01:24:29) trapsize 1485
-\i (01:24:29) zoom out 1 
-\i (01:24:29) setwindow pcb
-\i (01:24:29) zoom out 537.49 5995.53
-\i (01:24:29) trapsize 2970
-\i (01:24:30) zoom out 1 
-\i (01:24:30) setwindow pcb
-\i (01:24:30) zoom out 1042.31 6500.35
-\i (01:24:30) trapsize 5939
-\i (01:24:31) zoom in 1 
-\i (01:24:31) setwindow pcb
-\i (01:24:31) zoom in 781.00 5134.36
-\i (01:24:31) trapsize 2970
-\i (01:24:34) zoom out 1 
-\i (01:24:34) setwindow pcb
-\i (01:24:34) zoom out 1855.98 5942.08
-\i (01:24:34) trapsize 5939
-\i (01:24:34) zoom out 1 
-\i (01:24:34) setwindow pcb
-\i (01:24:34) zoom out 1855.98 5942.08
-\i (01:24:34) trapsize 11878
-\i (01:24:34) zoom in 1 
-\i (01:24:34) setwindow pcb
-\i (01:24:34) zoom in 1238.31 145.54
-\i (01:24:34) trapsize 5939
-\i (01:24:36) drag_start grid -3821.78 2604.32
-\i (01:24:37) drag_stop -5342.19 2176.71
-\i (01:24:37) zoom out 1 
-\i (01:24:37) setwindow pcb
-\i (01:24:37) zoom out -5128.38 3198.23
-\i (01:24:37) trapsize 11878
-\i (01:24:37) zoom in 1 
-\i (01:24:37) setwindow pcb
-\i (01:24:37) zoom in -4486.96 -531.51
-\i (01:24:37) trapsize 5939
-\i (01:24:38) drag_start grid -4285.03 -210.80
-\i (01:24:39) drag_stop 3186.33 -2812.12
-\i (01:24:39) zoom out 1 
-\i (01:24:39) setwindow pcb
-\i (01:24:39) zoom out 3946.54 -2681.46
-\i (01:24:39) trapsize 11878
-\i (01:24:39) zoom in 1 
-\i (01:24:39) setwindow pcb
-\i (01:24:39) zoom in 4112.82 881.99
-\i (01:24:39) trapsize 5939
-\i (01:24:41) zoom out 1 
-\i (01:24:41) setwindow pcb
-\i (01:24:41) zoom out 3186.33 -293.94
-\i (01:24:41) trapsize 11878
-\i (01:24:42) zoom in 1 
-\i (01:24:42) setwindow pcb
-\i (01:24:42) zoom in 3162.56 1749.10
-\i (01:24:42) trapsize 5939
-\i (01:24:52) zoom out 1 
-\i (01:24:52) setwindow pcb
-\i (01:24:52) zoom out -329.61 2022.30
-\i (01:24:52) trapsize 11878
-\i (01:24:53) zoom in 1 
-\i (01:24:53) setwindow pcb
-\i (01:24:53) zoom in 74.24 1190.82
-\i (01:24:53) trapsize 5939
-\i (01:24:54) zoom out 1 
-\i (01:24:54) setwindow pcb
-\i (01:24:54) zoom out 2533.03 1559.04
-\i (01:24:54) trapsize 11878
-\i (01:24:54) zoom out 1 
-\i (01:24:54) setwindow pcb
-\i (01:24:54) zoom out 2533.02 1559.05
-\i (01:24:54) trapsize 23756
-\i (01:24:54) zoom in 1 
-\i (01:24:54) setwindow pcb
-\i (01:24:54) zoom in 2152.92 -103.89
-\i (01:24:54) trapsize 11878
-\i (01:24:55) zoom in 1 
-\i (01:24:55) setwindow pcb
-\i (01:24:55) zoom in 2604.29 1796.61
-\i (01:24:55) trapsize 5939
-\i (01:24:55) zoom in 1 
-\i (01:24:55) setwindow pcb
-\i (01:24:55) zoom in 2604.30 1808.49
-\i (01:24:55) trapsize 2970
-\i (01:24:55) zoom out 1 
-\i (01:24:55) setwindow pcb
-\i (01:24:55) zoom out 2604.29 1808.49
-\i (01:24:55) trapsize 5939
-\i (01:24:55) zoom out 1 
-\i (01:24:55) setwindow pcb
-\i (01:24:55) zoom out 2604.31 1808.50
-\i (01:24:55) trapsize 11878
-\i (01:24:55) zoom out 1 
-\i (01:24:55) setwindow pcb
-\i (01:24:55) zoom out 2604.30 1808.50
-\i (01:24:55) trapsize 23756
-\i (01:24:56) zoom in 1 
-\i (01:24:56) setwindow pcb
-\i (01:24:56) zoom in 2509.28 98.04
-\i (01:24:56) trapsize 11878
-\i (01:24:56) zoom in 1 
-\i (01:24:56) setwindow pcb
-\i (01:24:56) zoom in 2509.28 98.04
-\i (01:24:56) trapsize 5939
-\i (01:24:57) zoom in 1 
-\i (01:24:57) setwindow pcb
-\i (01:24:57) zoom in 2651.82 2141.09
-\i (01:24:57) trapsize 2970
-\i (01:24:57) zoom in 1 
-\i (01:24:57) setwindow pcb
-\i (01:24:57) zoom in 2651.82 2141.09
-\i (01:24:57) trapsize 1485
-\i (01:24:57) zoom out 1 
-\i (01:24:57) setwindow pcb
-\i (01:24:57) zoom out 2651.82 2141.09
-\i (01:24:57) trapsize 2970
-\i (01:24:57) zoom out 1 
-\i (01:24:57) setwindow pcb
-\i (01:24:57) zoom out 2651.83 2141.10
-\i (01:24:57) trapsize 5939
-\i (01:24:57) zoom out 1 
-\i (01:24:57) setwindow pcb
-\i (01:24:57) zoom out 2651.83 2141.10
-\i (01:24:57) trapsize 11878
-\i (01:25:00) zoom in 1 
-\i (01:25:00) setwindow pcb
-\i (01:25:00) zoom in 680.05 2236.13
-\i (01:25:00) trapsize 5939
-\i (01:25:00) zoom in 1 
-\i (01:25:00) setwindow pcb
-\i (01:25:00) zoom in 680.05 2236.13
-\i (01:25:00) trapsize 2970
-\i (01:25:01) zoom out 1 
-\i (01:25:01) setwindow pcb
-\i (01:25:01) zoom out 626.60 1208.67
-\i (01:25:01) trapsize 5939
-\i (01:25:01) zoom out 1 
-\i (01:25:01) setwindow pcb
-\i (01:25:01) zoom out 626.61 1196.80
-\i (01:25:01) trapsize 11878
-\i (01:25:01) zoom in 1 
-\i (01:25:01) setwindow pcb
-\i (01:25:01) zoom in 460.31 2693.45
-\i (01:25:01) trapsize 5939
-\i (01:25:02) zoom out 1 
-\i (01:25:02) setwindow pcb
-\i (01:25:02) zoom out -1855.93 2242.09
-\i (01:25:02) trapsize 11878
-\i (01:25:02) zoom in 1 
-\i (01:25:02) setwindow pcb
-\i (01:25:02) zoom in -1333.30 246.55
-\i (01:25:02) trapsize 5939
-\i (01:25:03) zoom out 1 
-\i (01:25:03) setwindow pcb
-\i (01:25:03) zoom out -1547.10 1256.19
-\i (01:25:03) trapsize 11878
-\i (01:25:03) zoom in 1 
-\i (01:25:03) setwindow pcb
-\i (01:25:03) zoom in -1404.56 -2639.84
-\i (01:25:03) trapsize 5939
-\i (01:25:03) zoom in 1 
-\i (01:25:03) setwindow pcb
-\i (01:25:03) zoom in -1725.27 -739.33
-\i (01:25:03) trapsize 2970
-\i (01:25:05) zoom out 1 
-\i (01:25:05) setwindow pcb
-\i (01:25:05) zoom out -2420.14 -537.40
-\i (01:25:05) trapsize 5939
-\i (01:25:09) zoom out 1 
-\i (01:25:09) setwindow pcb
-\i (01:25:09) zoom out -2538.92 -1618.30
-\i (01:25:09) trapsize 11878
-\i (01:25:10) zoom in 1 
-\i (01:25:10) setwindow pcb
-\i (01:25:10) zoom in -139.53 1707.58
-\i (01:25:10) trapsize 5939
-\i (01:25:11) zoom out 1 
-\i (01:25:11) setwindow pcb
-\i (01:25:11) zoom out -103.89 496.01
-\i (01:25:11) trapsize 11878
-\i (01:25:12) zoom in 1 
-\i (01:25:12) setwindow pcb
-\i (01:25:12) zoom in -1838.10 -1119.43
-\i (01:25:12) trapsize 5939
-\i (01:25:18) zoom out 1 
-\i (01:25:18) setwindow pcb
-\i (01:25:18) zoom out -4178.09 -917.50
-\i (01:25:18) trapsize 11878
-\i (01:25:18) zoom in 1 
-\i (01:25:18) setwindow pcb
-\i (01:25:18) zoom in -1992.52 1648.18
-\i (01:25:18) trapsize 5939
-\i (01:25:19) zoom in 1 
-\i (01:25:19) setwindow pcb
-\i (01:25:19) zoom in -1980.63 1648.18
-\i (01:25:19) trapsize 2970
-\i (01:25:28) zoom out 1 
-\i (01:25:28) setwindow pcb
-\i (01:25:28) zoom out -1980.63 1648.18
-\i (01:25:28) trapsize 5939
-\i (01:25:28) zoom out 1 
-\i (01:25:28) setwindow pcb
-\i (01:25:28) zoom out -1980.63 1648.18
-\i (01:25:28) trapsize 11878
-\i (01:25:28) zoom in 1 
-\i (01:25:28) setwindow pcb
-\i (01:25:28) zoom in -1980.64 1648.18
-\i (01:25:28) trapsize 5939
-\i (01:25:29) zoom in 1 
-\i (01:25:29) setwindow pcb
-\i (01:25:29) zoom in -1980.63 1648.18
-\i (01:25:29) trapsize 2970
-\i (01:25:32) zoom in 1 
-\i (01:25:32) setwindow pcb
-\i (01:25:32) zoom in -2443.88 1196.81
-\i (01:25:32) trapsize 1485
-\i (01:25:34) zoom out 1 
-\i (01:25:34) setwindow pcb
-\i (01:25:34) zoom out -2230.07 1535.34
-\i (01:25:34) trapsize 2970
-\i (01:25:34) zoom out 1 
-\i (01:25:34) setwindow pcb
-\i (01:25:34) zoom out -2230.07 1535.33
-\i (01:25:34) trapsize 5939
-\i (01:25:34) zoom out 1 
-\i (01:25:34) setwindow pcb
-\i (01:25:34) zoom out -2230.06 1535.34
-\i (01:25:34) trapsize 11878
-\i (01:25:35) zoom in 1 
-\i (01:25:35) setwindow pcb
-\i (01:25:35) zoom in -2325.09 -8.82
-\i (01:25:35) trapsize 5939
-\i (01:25:39) zoom in 1 
-\i (01:25:39) setwindow pcb
-\i (01:25:39) zoom in -2301.33 -1220.39
-\i (01:25:39) trapsize 2970
-\i (01:25:39) zoom out 1 
-\i (01:25:39) setwindow pcb
-\i (01:25:39) zoom out -2301.33 -1220.39
-\i (01:25:39) trapsize 5939
-\i (01:25:40) zoom in 1 
-\i (01:25:40) setwindow pcb
-\i (01:25:40) zoom in -2396.35 1143.36
-\i (01:25:40) trapsize 2970
-\i (01:25:41) zoom out 1 
-\i (01:25:41) setwindow pcb
-\i (01:25:41) zoom out -2396.35 1143.37
-\i (01:25:41) trapsize 5939
-\i (01:25:41) zoom out 1 
-\i (01:25:41) setwindow pcb
-\i (01:25:41) zoom out -2396.35 1143.36
-\i (01:25:41) trapsize 11878
-\i (01:25:42) zoom in 1 
-\i (01:25:42) setwindow pcb
-\i (01:25:42) zoom in -2230.05 1594.74
-\i (01:25:42) trapsize 5939
-\i (01:25:42) zoom in 1 
-\i (01:25:42) setwindow pcb
-\i (01:25:42) zoom in -2230.05 1594.74
-\i (01:25:42) trapsize 2970
-\i (01:25:44) zoom out 1 
-\i (01:25:44) setwindow pcb
-\i (01:25:44) zoom out -2414.16 1125.55
-\i (01:25:44) trapsize 5939
-\i (01:25:44) zoom out 1 
-\i (01:25:44) setwindow pcb
-\i (01:25:44) zoom out -2414.15 1125.55
-\i (01:25:44) trapsize 11878
-\i (01:25:44) zoom out 1 
-\i (01:25:44) setwindow pcb
-\i (01:25:44) zoom out -2414.15 1125.56
-\i (01:25:44) trapsize 23756
-\i (01:25:45) zoom in 1 
-\i (01:25:45) setwindow pcb
-\i (01:25:45) zoom in -2414.15 1125.56
-\i (01:25:45) trapsize 11878
-\i (01:25:45) zoom in 1 
-\i (01:25:45) setwindow pcb
-\i (01:25:45) zoom in -2414.15 1125.56
-\i (01:25:45) trapsize 5939
-\i (01:25:46) zoom out 1 
-\i (01:25:46) setwindow pcb
-\i (01:25:46) zoom out -2081.56 1600.69
-\i (01:25:46) trapsize 11878
-\i (01:25:46) zoom in 1 
-\i (01:25:46) setwindow pcb
-\i (01:25:46) zoom in -2437.91 -2556.67
-\i (01:25:46) trapsize 5939
-\i (01:25:47) zoom in 1 
-\i (01:25:47) setwindow pcb
-\i (01:25:47) zoom in -2390.39 -1677.68
-\i (01:25:47) trapsize 2970
-\i (01:25:47) zoom out 1 
-\i (01:25:47) setwindow pcb
-\i (01:25:47) zoom out -2390.39 -1677.68
-\i (01:25:47) trapsize 5939
-\i (01:25:47) zoom out 1 
-\i (01:25:47) setwindow pcb
-\i (01:25:47) zoom out -2390.39 -1677.68
-\i (01:25:47) trapsize 11878
-\i (01:25:48) zoom in 1 
-\i (01:25:48) setwindow pcb
-\i (01:25:48) zoom in -1962.78 1814.49
-\i (01:25:48) trapsize 5939
-\i (01:25:49) zoom out 1 
-\i (01:25:49) setwindow pcb
-\i (01:25:49) zoom out -1962.78 1814.50
-\i (01:25:49) trapsize 11878
-\i (01:25:49) zoom out 1 
-\i (01:25:49) setwindow pcb
-\i (01:25:49) zoom out -1962.77 1814.49
-\i (01:25:49) trapsize 23756
-\i (01:25:49) zoom in 1 
-\i (01:25:49) setwindow pcb
-\i (01:25:49) zoom in -2437.90 -2604.18
-\i (01:25:49) trapsize 11878
-\i (01:25:49) zoom in 1 
-\i (01:25:49) setwindow pcb
-\i (01:25:49) zoom in -2437.89 -2604.18
-\i (01:25:49) trapsize 5939
-\i (01:25:50) zoom in 1 
-\i (01:25:50) setwindow pcb
-\i (01:25:50) zoom in -2224.08 -964.99
-\i (01:25:50) trapsize 2970
-\i (01:25:50) zoom out 1 
-\i (01:25:50) setwindow pcb
-\i (01:25:50) zoom out -2271.59 -2028.09
-\i (01:25:50) trapsize 5939
-\i (01:25:50) zoom out 1 
-\i (01:25:50) setwindow pcb
-\i (01:25:50) zoom out -2271.59 -2028.08
-\i (01:25:50) trapsize 11878
-\i (01:25:51) zoom in 1 
-\i (01:25:51) setwindow pcb
-\i (01:25:51) zoom in -2152.80 1891.72
-\i (01:25:51) trapsize 5939
-\i (01:25:51) zoom in 1 
-\i (01:25:51) setwindow pcb
-\i (01:25:51) zoom in -2057.77 620.76
-\i (01:25:51) trapsize 2970
-\i (01:25:51) zoom out 1 
-\i (01:25:51) setwindow pcb
-\i (01:25:51) zoom out -2057.77 585.13
-\i (01:25:51) trapsize 5939
-\i (01:25:52) zoom in 1 
-\i (01:25:52) setwindow pcb
-\i (01:25:52) zoom in -2057.77 -911.52
-\i (01:25:52) trapsize 2970
-\i (01:26:23) zoom out 1 
-\i (01:26:23) setwindow pcb
-\i (01:26:23) zoom out -596.76 -994.66
-\i (01:26:23) trapsize 5939
-\i (01:26:23) zoom out 1 
-\i (01:26:23) setwindow pcb
-\i (01:26:23) zoom out -596.75 -994.67
-\i (01:26:23) trapsize 11878
-\i (01:26:23) zoom in 1 
-\i (01:26:23) setwindow pcb
-\i (01:26:23) zoom in -739.29 2046.15
-\i (01:26:23) trapsize 5939
-\i (01:26:24) zoom out 1 
-\i (01:26:24) setwindow pcb
-\i (01:26:24) zoom out 2776.65 -91.92
-\i (01:26:24) trapsize 11878
-\i (01:26:25) zoom in 1 
-\i (01:26:25) setwindow pcb
-\i (01:26:25) zoom in -1927.11 -1564.81
-\i (01:26:25) trapsize 5939
-\i (01:26:25) zoom in 1 
-\i (01:26:25) setwindow pcb
-\i (01:26:25) zoom in -1927.11 -1564.81
-\i (01:26:25) trapsize 2970
-\i (01:26:26) zoom out 1 
-\i (01:26:26) setwindow pcb
-\i (01:26:26) zoom out -1950.87 -1392.58
-\i (01:26:26) trapsize 5939
-\i (01:26:26) zoom in 1 
-\i (01:26:26) setwindow pcb
-\i (01:26:26) zoom in -1772.69 1660.12
-\i (01:26:26) trapsize 2970
-\i (01:26:28) zoom out 1 
-\i (01:26:28) setwindow pcb
-\i (01:26:28) zoom out -2384.42 1268.14
-\i (01:26:28) trapsize 5939
-\i (01:26:29) open 
-\e (01:26:29) Do you want to save the changes you made to 980K2-260817_261128.brd?
-\i (01:26:31) fillin menu_cancel 
-\i (01:26:31) placementedit 
-\i (01:26:31) prepopup -6411.11 4392.10
-\i (01:26:32) pick grid -9214.36 4736.56
-\t (01:26:32) last pick:  -9214.36 4736.56
-\i (01:26:32) open 
-\e (01:26:32) Do you want to save the changes you made to 980K2-260817_261128.brd?
-\i (01:26:33) fillin no 
-\i (01:26:35) fillin "980K2-260817_261128.brd"
-\t (01:26:35) Opening existing design...
-\i (01:26:36) trapsize 11878
-\d (01:26:36) Design opened: D:/iTest/homeoffice/Test Hardware/KSMT/980K2-260817-1A4-A10/In Progress/980K2-260817_261128.brd
-\i (01:26:36) placementedit 
-\i (01:26:40) clppaste 
-\i (01:26:41) fillin "maisha"
-\i (01:26:43) pick 0 0 
-\t (01:26:43) last pick:  0.00 0.00
-   (01:26:43)  10 percent completed
-   (01:26:43)  20 percent completed
-   (01:26:43)  30 percent completed
-   (01:26:43)  40 percent completed
-   (01:26:43)  50 percent completed
-   (01:26:43)  60 percent completed
-   (01:26:43)  70 percent completed
-   (01:26:43)  80 percent completed
-   (01:26:43)  90 percent completed
-   (01:26:47)  100 percent completed
-\i (01:26:48) placementedit 
-\i (01:26:50) setwindow form.vf_vis
-\i (01:26:50) FORM vf_vis colorview_list Film: L03_DP 
-\i (01:26:50) setwindow pcb
-\i (01:26:50) zoom out 1 
-\i (01:26:50) setwindow pcb
-\i (01:26:50) zoom out -3005.17 130.66
-\i (01:26:50) trapsize 23756
-\i (01:26:51) zoom in 1 
-\i (01:26:51) setwindow pcb
-\i (01:26:51) zoom in -2292.48 1793.61
-\i (01:26:51) trapsize 11878
-\i (01:26:51) zoom in 1 
-\i (01:26:51) setwindow pcb
-\i (01:26:51) zoom in -2292.47 1793.61
-\i (01:26:51) trapsize 5939
-\i (01:26:51) zoom in 1 
-\i (01:26:51) setwindow pcb
-\i (01:26:51) zoom in -2292.47 1793.61
-\i (01:26:51) trapsize 2970
-\i (01:26:51) zoom out 1 
-\i (01:26:51) setwindow pcb
-\i (01:26:51) zoom out -2292.47 1793.61
-\i (01:26:51) trapsize 5939
-\i (01:26:51) zoom out 1 
-\i (01:26:51) setwindow pcb
-\i (01:26:51) zoom out -2292.48 1793.61
-\i (01:26:51) trapsize 11878
-\i (01:26:52) zoom in 1 
-\i (01:26:52) setwindow pcb
-\i (01:26:52) zoom in -1627.31 -273.19
-\i (01:26:52) trapsize 5939
-\i (01:26:52) zoom in 1 
-\i (01:26:52) setwindow pcb
-\i (01:26:52) zoom in -1734.21 736.46
-\i (01:26:52) trapsize 2970
-\i (01:26:53) zoom out 1 
-\i (01:26:53) setwindow pcb
-\i (01:26:53) zoom out -1734.21 742.40
-\i (01:26:53) trapsize 5939
-\i (01:26:53) zoom in 1 
-\i (01:26:53) setwindow pcb
-\i (01:26:53) zoom in -1437.26 -492.93
-\i (01:26:53) trapsize 2970
-\i (01:26:54) zoom out 1 
-\i (01:26:54) setwindow pcb
-\i (01:26:54) zoom out -1437.26 -492.92
-\i (01:26:54) trapsize 5939
-\i (01:26:54) zoom out 1 
-\i (01:26:54) setwindow pcb
-\i (01:26:54) zoom out -1437.27 -492.93
-\i (01:26:54) trapsize 11878
-\i (01:26:55) zoom in 1 
-\i (01:26:55) setwindow pcb
-\i (01:26:55) zoom in -1413.52 -17.80
-\i (01:26:55) trapsize 5939
-\i (01:26:55) zoom in 1 
-\i (01:26:55) setwindow pcb
-\i (01:26:55) zoom in -1413.51 -17.79
-\i (01:26:55) trapsize 2970
-\i (01:26:55) zoom out 1 
-\i (01:26:55) setwindow pcb
-\i (01:26:55) zoom out -1413.51 -17.79
-\i (01:26:55) trapsize 5939
-\i (01:26:56) zoom out 1 
-\i (01:26:56) setwindow pcb
-\i (01:26:56) zoom out -1413.52 -17.79
-\i (01:26:56) trapsize 11878
-\i (01:26:57) zoom in 1 
-\i (01:26:57) setwindow pcb
-\i (01:26:57) zoom in -1389.77 1146.26
-\i (01:26:57) trapsize 5939
-\i (01:26:57) zoom out 1 
-\i (01:26:57) setwindow pcb
-\i (01:26:57) zoom out -1389.77 1146.27
-\i (01:26:57) trapsize 11878
-\i (01:26:58) zoom in 1 
-\i (01:26:58) setwindow pcb
-\i (01:26:58) zoom in -1389.76 1146.26
-\i (01:26:58) trapsize 5939
-\i (01:27:00) zoom out 1 
-\i (01:27:00) setwindow pcb
-\i (01:27:00) zoom out -1389.76 1146.27
-\i (01:27:00) trapsize 11878
-\i (01:27:02) open 
-\e (01:27:02) Do you want to save the changes you made to 980K2-260817_261128.brd?
-\i (01:27:03) fillin no 
-\i (01:27:05) fillin "980K2-260817_261128.brd"
-\t (01:27:05) Opening existing design...
-\i (01:27:05) trapsize 11878
-\d (01:27:05) Design opened: D:/iTest/homeoffice/Test Hardware/KSMT/980K2-260817-1A4-A10/In Progress/980K2-260817_261128.brd
-\i (01:27:05) placementedit 
-\i (01:27:09) clppaste 
-\i (01:27:11) fillin "zarif"
-\i (01:27:12) pick 0 0 
-\t (01:27:12) last pick:  0.00 0.00
-   (01:27:12)  10 percent completed
-   (01:27:12)  20 percent completed
-   (01:27:12)  30 percent completed
-   (01:27:12)  40 percent completed
-   (01:27:12)  50 percent completed
-   (01:27:12)  60 percent completed
-   (01:27:12)  70 percent completed
-   (01:27:12)  80 percent completed
-   (01:27:12)  90 percent completed
-   (01:27:16)  100 percent completed
-\i (01:27:17) placementedit 
-\i (01:27:19) setwindow form.vf_vis
-\i (01:27:19) FORM vf_vis colorview_list Film: L03_DP 
-\i (01:27:20) setwindow pcb
-\i (01:27:20) zoom in 1 
-\i (01:27:20) setwindow pcb
-\i (01:27:20) zoom in 1579.81 2886.40
-\i (01:27:20) trapsize 5939
-\i (01:27:20) zoom out 1 
-\i (01:27:20) setwindow pcb
-\i (01:27:20) zoom out 59.41 1900.52
-\i (01:27:20) trapsize 11878
-\i (01:27:21) zoom in 1 
-\i (01:27:21) setwindow pcb
-\i (01:27:21) zoom in 1223.47 6081.63
-\i (01:27:21) trapsize 5939
-\i (01:27:21) zoom in 1 
-\i (01:27:21) setwindow pcb
-\i (01:27:21) zoom in 1223.47 6081.63
-\i (01:27:21) trapsize 2970
-\i (01:27:21) zoom in 1 
-\i (01:27:21) setwindow pcb
-\i (01:27:21) zoom in 1223.47 6081.63
-\i (01:27:21) trapsize 1485
-\i (01:27:22) zoom out 1 
-\i (01:27:22) setwindow pcb
-\i (01:27:22) zoom out 1223.47 6081.63
-\i (01:27:22) trapsize 2970
-\i (01:27:22) zoom out 1 
-\i (01:27:22) setwindow pcb
-\i (01:27:22) zoom out 1223.47 6081.63
-\i (01:27:22) trapsize 5939
-\i (01:27:24) open 
-\e (01:27:24) Do you want to save the changes you made to 980K2-260817_261128.brd?
-\i (01:27:25) fillin no 
-\i (01:27:26) fillin "menu_cancel"
-\i (01:27:26) placementedit 
-\i (01:27:43) zoom out 1 
-\i (01:27:43) setwindow pcb
-\i (01:27:43) zoom out -95.00 5333.30
-\i (01:27:43) trapsize 11878
-\i (01:27:44) zoom in 1 
-\i (01:27:44) setwindow pcb
-\i (01:27:44) zoom in -1496.62 1152.19
-\i (01:27:44) trapsize 5939
-\i (01:27:44) zoom out 1 
-\i (01:27:44) setwindow pcb
-\i (01:27:44) zoom out -1496.62 1270.98
-\i (01:27:44) trapsize 11878
-\i (01:27:44) zoom out 1 
-\i (01:27:44) setwindow pcb
-\i (01:27:44) zoom out -1496.62 1270.97
-\i (01:27:44) trapsize 23756
-\i (01:27:45) zoom in 1 
-\i (01:27:45) setwindow pcb
-\i (01:27:45) zoom in -1639.16 -724.55
-\i (01:27:45) trapsize 11878
-\i (01:27:45) zoom in 1 
-\i (01:27:45) setwindow pcb
-\i (01:27:45) zoom in -1639.16 -724.55
-\i (01:27:45) trapsize 5939
-\i (01:27:45) zoom in 1 
-\i (01:27:45) setwindow pcb
-\i (01:27:45) zoom in -1817.33 -95.00
-\i (01:27:45) trapsize 2970
-\i (01:27:46) zoom in 1 
-\i (01:27:46) setwindow pcb
-\i (01:27:46) zoom in -1728.24 332.61
-\i (01:27:46) trapsize 1485
-\i (01:27:47) zoom out 1 
-\i (01:27:47) setwindow pcb
-\i (01:27:47) zoom out -1719.33 291.04
-\i (01:27:47) trapsize 2970
-\i (01:27:48) zoom in 1 
-\i (01:27:48) setwindow pcb
-\i (01:27:48) zoom in -1487.71 237.59
-\i (01:27:48) trapsize 1485
-\i (01:27:48) zoom in 1 
-\i (01:27:48) setwindow pcb
-\i (01:27:48) zoom in -1484.74 237.60
-\i (01:27:48) trapsize 742
-\i (01:27:48) zoom in 1 
-\i (01:27:48) setwindow pcb
-\i (01:27:48) zoom in -1400.11 193.06
-\i (01:27:48) trapsize 371
-\i (01:30:01) zoom out 1 
-\i (01:30:01) setwindow pcb
-\i (01:30:01) zoom out -1589.42 237.61
-\i (01:30:01) trapsize 742
-\i (01:30:01) zoom out 1 
-\i (01:30:01) setwindow pcb
-\i (01:30:01) zoom out -1589.42 237.61
-\i (01:30:01) trapsize 1485
-\i (01:30:01) zoom out 1 
-\i (01:30:01) setwindow pcb
-\i (01:30:01) zoom out -1589.42 237.61
-\i (01:30:01) trapsize 2970
-\i (01:30:02) zoom out 1 
-\i (01:30:02) setwindow pcb
-\i (01:30:02) zoom out -1589.41 237.62
-\i (01:30:02) trapsize 5939
-\i (01:30:02) zoom out 1 
-\i (01:30:02) setwindow pcb
-\i (01:30:02) zoom out -1589.41 237.62
-\i (01:30:02) trapsize 11878
-\i (01:30:02) zoom in 1 
-\i (01:30:02) setwindow pcb
-\i (01:30:02) zoom in -3276.13 2755.81
-\i (01:30:02) trapsize 5939
-\i (01:30:03) zoom in 1 
-\i (01:30:03) setwindow pcb
-\i (01:30:03) zoom in -2420.90 1876.82
-\i (01:30:03) trapsize 2970
-\i (01:30:03) zoom out 1 
-\i (01:30:03) setwindow pcb
-\i (01:30:03) zoom out -2177.39 1431.39
-\i (01:30:03) trapsize 5939
-\i (01:30:04) zoom in 1 
-\i (01:30:04) setwindow pcb
-\i (01:30:04) zoom in -2177.39 1431.38
-\i (01:30:04) trapsize 2970
-\i (01:30:04) zoom in 1 
-\i (01:30:04) setwindow pcb
-\i (01:30:04) zoom in -2177.39 1431.39
-\i (01:30:04) trapsize 1485
-\i (01:30:05) zoom out 1 
-\i (01:30:05) setwindow pcb
-\i (01:30:05) zoom out -2177.39 1431.39
-\i (01:30:05) trapsize 2970
-\i (01:30:05) zoom out 1 
-\i (01:30:05) setwindow pcb
-\i (01:30:05) zoom out -2177.38 1431.40
-\i (01:30:05) trapsize 5939
-\i (01:30:05) zoom in 1 
-\i (01:30:05) setwindow pcb
-\i (01:30:05) zoom in -2177.38 1431.39
-\i (01:30:05) trapsize 2970
-\i (01:30:07) zoom out 1 
-\i (01:30:07) setwindow pcb
-\i (01:30:07) zoom out -2177.38 1431.40
-\i (01:30:07) trapsize 5939
-\i (01:30:09) zoom in 1 
-\i (01:30:09) setwindow pcb
-\i (01:30:09) zoom in -2533.73 1419.52
-\i (01:30:09) trapsize 2970
-\i (01:30:10) zoom in 1 
-\i (01:30:10) setwindow pcb
-\i (01:30:10) zoom in -2533.72 1419.52
-\i (01:30:10) trapsize 1485
-\i (01:30:10) zoom out 1 
-\i (01:30:10) setwindow pcb
-\i (01:30:10) zoom out -2533.72 1419.52
-\i (01:30:10) trapsize 2970
-\i (01:30:10) zoom out 1 
-\i (01:30:10) setwindow pcb
-\i (01:30:10) zoom out -2533.72 1419.53
-\i (01:30:10) trapsize 5939
-\i (01:30:11) zoom in 1 
-\i (01:30:11) setwindow pcb
-\i (01:30:11) zoom in -2414.94 1657.09
-\i (01:30:11) trapsize 2970
-\i (01:30:11) zoom in 1 
-\i (01:30:11) setwindow pcb
-\i (01:30:11) zoom in -2414.94 1657.09
-\i (01:30:11) trapsize 1485
-\i (01:30:11) zoom out 1 
-\i (01:30:11) setwindow pcb
-\i (01:30:11) zoom out -2406.03 1550.19
-\i (01:30:11) trapsize 2970
-\i (01:30:11) zoom out 1 
-\i (01:30:11) setwindow pcb
-\i (01:30:11) zoom out -2406.03 1550.19
-\i (01:30:11) trapsize 5939
-\i (01:30:12) zoom in 1 
-\i (01:30:12) setwindow pcb
-\i (01:30:12) zoom in -2299.11 1134.45
-\i (01:30:12) trapsize 2970
-\i (01:30:12) zoom out 1 
-\i (01:30:12) setwindow pcb
-\i (01:30:12) zoom out -2180.33 1562.07
-\i (01:30:13) trapsize 5939
-\i (01:30:13) zoom out 1 
-\i (01:30:13) setwindow pcb
-\i (01:30:13) zoom out -2180.33 1562.07
-\i (01:30:13) trapsize 11878
-\i (01:30:13) zoom in 1 
-\i (01:30:13) setwindow pcb
-\i (01:30:13) zoom in -2227.84 1538.31
-\i (01:30:13) trapsize 5939
-\i (01:30:13) zoom in 1 
-\i (01:30:13) setwindow pcb
-\i (01:30:13) zoom in -2227.83 1538.31
-\i (01:30:13) trapsize 2970
-\i (01:30:14) zoom out 1 
-\i (01:30:14) setwindow pcb
-\i (01:30:14) zoom out -2109.05 1081.00
-\i (01:30:14) trapsize 5939
-\i (01:30:15) zoom in 1 
-\i (01:30:15) setwindow pcb
-\i (01:30:15) zoom in -2144.67 1663.03
-\i (01:30:15) trapsize 2970
-\i (01:30:16) zoom out 1 
-\i (01:30:16) setwindow pcb
-\i (01:30:16) zoom out -2394.12 1354.20
-\i (01:30:16) trapsize 5939
-\i (01:30:17) zoom in 1 
-\i (01:30:17) setwindow pcb
-\i (01:30:17) zoom in -2596.04 1544.25
-\i (01:30:17) trapsize 2970
-\i (01:30:18) drag_start grid -3593.82 926.59
-\i (01:30:19) drag_stop 3105.52 2559.85
-\i (01:30:19) zoom out 1 
-\i (01:30:19) setwindow pcb
-\i (01:30:19) zoom out -867.76 3130.00
-\i (01:30:19) trapsize 5939
-\i (01:30:19) zoom out 1 
-\i (01:30:19) setwindow pcb
-\i (01:30:19) zoom out -867.75 3130.01
-\i (01:30:19) trapsize 11878
-\i (01:30:19) zoom in 1 
-\i (01:30:19) setwindow pcb
-\i (01:30:19) zoom in -226.32 -77.12
-\i (01:30:19) trapsize 5939
-\i (01:30:20) drag_start grid -4371.83 -160.26
-\i (01:30:21) drag_stop 4085.50 -2904.14
-\i (01:30:21) zoom out 1 
-\i (01:30:21) setwindow pcb
-\i (01:30:21) zoom out -12.50 -2904.14
-\i (01:30:21) trapsize 11878
-\i (01:30:23) zoom in 1 
-\i (01:30:23) setwindow pcb
-\i (01:30:23) zoom in -1818.01 611.82
-\i (01:30:23) trapsize 5939
-\i (01:30:23) zoom in 1 
-\i (01:30:23) setwindow pcb
-\i (01:30:23) zoom in -1818.00 611.82
-\i (01:30:23) trapsize 2970
-\i (01:30:23) pick grid -3920.45 1057.25
-\t (01:30:23) last pick:  -3920.45 1057.25
-\i (01:30:24) zoom out 1 
-\i (01:30:24) setwindow pcb
-\i (01:30:24) zoom out -3534.41 772.17
-\i (01:30:24) trapsize 5939
-\i (01:30:25) zoom in 1 
-\i (01:30:25) setwindow pcb
-\i (01:30:25) zoom in -2679.17 1746.20
-\i (01:30:25) trapsize 2970
-\i (01:30:25) zoom out 1 
-\i (01:30:25) setwindow pcb
-\i (01:30:25) zoom out -2738.56 1122.59
-\i (01:30:25) trapsize 5939
-\i (01:30:26) zoom in 1 
-\i (01:30:26) setwindow pcb
-\i (01:30:26) zoom in -2215.92 1585.85
-\i (01:30:26) trapsize 2970
-\i (01:30:27) zoom out 1 
-\i (01:30:27) setwindow pcb
-\i (01:30:27) zoom out -2685.11 1158.23
-\i (01:30:27) trapsize 5939
-\i (01:30:28) zoom in 1 
-\i (01:30:28) setwindow pcb
-\i (01:30:28) zoom in -642.05 1752.15
-\i (01:30:28) trapsize 2970
-\i (01:30:28) zoom in 1 
-\i (01:30:28) setwindow pcb
-\i (01:30:28) zoom in -642.05 1752.15
-\i (01:30:28) trapsize 1485
-\i (01:30:29) zoom out 1 
-\i (01:30:29) setwindow pcb
-\i (01:30:29) zoom out -686.59 1529.44
-\i (01:30:29) trapsize 2970
-\i (01:30:30) zoom in 1 
-\i (01:30:30) setwindow pcb
-\i (01:30:30) zoom in -2557.41 1761.06
-\i (01:30:30) trapsize 1485
-\i (01:30:31) zoom out 1 
-\i (01:30:31) setwindow pcb
-\i (01:30:31) zoom out -2557.41 1761.06
-\i (01:30:31) trapsize 2970
-\i (01:30:38) zoom out 1 
-\i (01:30:38) setwindow pcb
-\i (01:30:38) zoom out -2212.94 448.51
-\i (01:30:38) trapsize 5939
-\i (01:30:38) zoom out 1 
-\i (01:30:38) setwindow pcb
-\i (01:30:38) zoom out -2212.94 448.52
-\i (01:30:38) trapsize 11878
-\i (01:30:39) zoom in 1 
-\i (01:30:39) setwindow pcb
-\i (01:30:39) zoom in 614.08 7361.67
-\i (01:30:39) trapsize 5939
-\i (01:30:40) zoom out 1 
-\i (01:30:40) setwindow pcb
-\i (01:30:40) zoom out 4106.29 6161.97
-\i (01:30:40) trapsize 11878
-\i (01:30:41) zoom in 1 
-\i (01:30:41) setwindow pcb
-\i (01:30:41) zoom in -241.16 1339.39
-\i (01:30:41) trapsize 5939
-\i (01:30:41) zoom out 1 
-\i (01:30:41) setwindow pcb
-\i (01:30:41) zoom out 1231.75 4118.91
-\i (01:30:41) trapsize 11878
-\i (01:30:41) zoom in 1 
-\i (01:30:41) setwindow pcb
-\i (01:30:41) zoom in 352.76 -2081.55
-\i (01:30:41) trapsize 5939
-\i (01:30:42) zoom in 1 
-\i (01:30:42) setwindow pcb
-\i (01:30:42) zoom in 352.77 -2081.55
-\i (01:30:42) trapsize 2970
-\i (01:30:42) zoom out 1 
-\i (01:30:42) setwindow pcb
-\i (01:30:42) zoom out 750.69 -270.12
-\i (01:30:42) trapsize 5939
-\i (01:30:42) zoom out 1 
-\i (01:30:42) setwindow pcb
-\i (01:30:42) zoom out 750.70 -270.11
-\i (01:30:42) trapsize 11878
-\i (01:30:42) zoom out 1 
-\i (01:30:42) setwindow pcb
-\i (01:30:42) zoom out 750.70 -270.11
-\i (01:30:42) trapsize 23757
-\i (01:30:42) zoom in 1 
-\i (01:30:42) setwindow pcb
-\i (01:30:42) zoom in 798.21 -6399.30
-\i (01:30:42) trapsize 11878
-\i (01:30:42) zoom in 1 
-\i (01:30:42) setwindow pcb
-\i (01:30:42) zoom in 798.21 -6399.29
-\i (01:30:42) trapsize 5939
-\i (01:30:43) zoom in 1 
-\i (01:30:43) setwindow pcb
-\i (01:30:43) zoom in -888.50 -6244.87
-\i (01:30:43) trapsize 2970
-\i (01:30:43) zoom in 1 
-\i (01:30:43) setwindow pcb
-\i (01:30:43) zoom in -888.50 -6244.87
-\i (01:30:43) trapsize 1485
-\i (01:30:44) zoom out 1 
-\i (01:30:44) setwindow pcb
-\i (01:30:44) zoom out -478.69 -6402.25
-\i (01:30:44) trapsize 2970
-\i (01:30:45) zoom out 1 
-\i (01:30:45) setwindow pcb
-\i (01:30:45) zoom out -478.70 -6402.26
-\i (01:30:45) trapsize 5939
-\i (01:30:45) zoom out 1 
-\i (01:30:45) setwindow pcb
-\i (01:30:45) zoom out -478.69 -6402.26
-\i (01:30:45) trapsize 11878
-\i (01:30:46) zoom in 1 
-\i (01:30:46) setwindow pcb
-\i (01:30:46) zoom in -597.46 -3100.10
-\i (01:30:46) trapsize 5939
-\i (01:30:46) zoom in 1 
-\i (01:30:46) setwindow pcb
-\i (01:30:46) zoom in -692.48 -3860.31
-\i (01:30:46) trapsize 2970
-\i (01:30:46) zoom in 1 
-\i (01:30:46) setwindow pcb
-\i (01:30:46) zoom in -692.48 -3854.37
-\i (01:30:46) trapsize 1485
-\i (01:30:47) zoom out 1 
-\i (01:30:47) setwindow pcb
-\i (01:30:47) zoom out -707.32 -3500.99
-\i (01:30:47) trapsize 2970
-\i (01:30:47) zoom out 1 
-\i (01:30:47) setwindow pcb
-\i (01:30:47) zoom out -719.21 -3696.98
-\i (01:30:47) trapsize 5939
-\i (01:30:47) zoom out 1 
-\i (01:30:47) setwindow pcb
-\i (01:30:47) zoom out -933.01 -3887.03
-\i (01:30:47) trapsize 11878
-\i (01:30:48) zoom out 1 
-\i (01:30:48) setwindow pcb
-\i (01:30:48) zoom out -933.01 -3887.03
-\i (01:30:48) trapsize 23757
-\i (01:30:49) open 
-\e (01:30:49) Do you want to save the changes you made to 980K2-260817_261128.brd?
-\i (01:30:50) fillin no 
-\i (01:30:52) fillin "980K2-260817_261128.brd"
-\t (01:30:52) Opening existing design...
-\i (01:30:52) trapsize 11878
-\d (01:30:52) Design opened: D:/iTest/homeoffice/Test Hardware/KSMT/980K2-260817-1A4-A10/In Progress/980K2-260817_261128.brd
-\i (01:30:53) placementedit 
-\i (01:30:53) zoom in 1 
-\i (01:30:53) setwindow pcb
-\i (01:30:53) zoom in -1342.22 1674.82
-\i (01:30:53) trapsize 5939
-\i (01:30:55) setwindow form.vf_vis
-\i (01:30:55) FORM vf_vis colorview_list Film: L03_DP 
-\i (01:30:58) FORM vf_vis colorview_list Film: L07_VI 
-\i (01:30:58) setwindow pcb
-\i (01:30:58) zoom in 1 
-\i (01:30:58) setwindow pcb
-\i (01:30:58) zoom in -1342.22 1532.29
-\i (01:30:58) trapsize 2970
-\i (01:30:58) zoom in 1 
-\i (01:30:58) setwindow pcb
-\i (01:30:58) zoom in -1342.22 1532.29
-\i (01:30:58) trapsize 1485
-\i (01:30:59) zoom out 1 
-\i (01:30:59) setwindow pcb
-\i (01:30:59) zoom out -1722.32 1339.27
-\i (01:30:59) trapsize 2970
-\i (01:30:59) zoom in 1 
-\i (01:30:59) setwindow pcb
-\i (01:30:59) zoom in -2227.14 1861.91
-\i (01:30:59) trapsize 1485
-\i (01:31:02) rats net 
-\i (01:31:02) zoom in 1 
-\i (01:31:02) setwindow pcb
-\i (01:31:02) zoom in -2826.99 2218.25
-\i (01:31:02) trapsize 742
-\i (01:31:03) zoom in 1 
-\i (01:31:03) setwindow pcb
-\i (01:31:03) zoom in -2826.99 2218.26
-\i (01:31:03) trapsize 371
-\i (01:31:03) pick grid -2857.43 2238.31
-\t (01:31:03) last pick:  -2857.43 2238.31
-\t (01:31:03) Ratsnest shown for net SL09_FPVI_1_A_HF
-\i (01:31:03) pick grid -2754.24 2236.82
-\t (01:31:03) last pick:  -2754.24 2236.82
-\t (01:31:03) Ratsnest shown for net SL09_FPVI_1_A_HS
-\i (01:31:03) zoom out 1 
-\i (01:31:03) setwindow pcb
-\i (01:31:03) zoom out -2877.48 2074.98
-\i (01:31:03) trapsize 742
-\i (01:31:03) zoom out 1 
-\i (01:31:03) setwindow pcb
-\i (01:31:03) zoom out -2877.47 2074.98
-\i (01:31:03) trapsize 1485
-\i (01:31:03) zoom out 1 
-\i (01:31:03) setwindow pcb
-\i (01:31:03) zoom out -2877.47 2074.98
-\i (01:31:03) trapsize 2970
-\i (01:31:04) zoom in 1 
-\i (01:31:04) setwindow pcb
-\i (01:31:04) zoom in -1256.09 2294.73
-\i (01:31:04) trapsize 1485
-\i (01:31:04) zoom in 1 
-\i (01:31:04) setwindow pcb
-\i (01:31:04) zoom in -1256.09 2294.74
-\i (01:31:04) trapsize 742
-\i (01:31:04) drag_start grid -1287.26 2251.68
-\i (01:31:04) drag_stop -1248.66 2241.29
-\t (01:31:04) Ratsnest shown for net SL09_FPVI_5_A_HF
-\i (01:31:05) pick grid -1152.15 2239.80
-\t (01:31:05) last pick:  -1152.15 2239.80
-\t (01:31:05) Ratsnest shown for net SL09_FPVI_5_A_HS
-\i (01:31:05) zoom out 1 
-\i (01:31:05) setwindow pcb
-\i (01:31:05) zoom out -1535.22 2116.56
-\i (01:31:05) trapsize 1485
-\i (01:31:05) zoom out 1 
-\i (01:31:05) setwindow pcb
-\i (01:31:05) zoom out -1535.23 2116.57
-\i (01:31:05) trapsize 2970
-\i (01:31:05) zoom out 1 
-\i (01:31:05) setwindow pcb
-\i (01:31:05) zoom out -1535.22 2116.57
-\i (01:31:05) trapsize 5939
-\i (01:31:06) zoom in 1 
-\i (01:31:06) setwindow pcb
-\i (01:31:06) zoom in 341.54 2128.45
-\i (01:31:06) trapsize 2970
-\i (01:31:06) zoom in 1 
-\i (01:31:06) setwindow pcb
-\i (01:31:06) zoom in 341.54 2134.39
-\i (01:31:06) trapsize 1485
-\i (01:31:06) zoom in 1 
-\i (01:31:06) setwindow pcb
-\i (01:31:06) zoom in 341.54 2134.39
-\i (01:31:06) trapsize 742
-\i (01:31:06) pick grid 276.21 2224.97
-\t (01:31:06) last pick:  276.21 2224.97
-\t (01:31:06) Ratsnest shown for net SL09_FPVI_2_A_HF
-\i (01:31:07) pick grid 421.72 2236.84
-\t (01:31:07) last pick:  421.72 2236.84
-\t (01:31:07) Ratsnest shown for net SL09_FPVI_2_A_HS
-\i (01:31:07) zoom out 1 
-\i (01:31:07) setwindow pcb
-\i (01:31:07) zoom out 148.52 2027.49
-\i (01:31:07) trapsize 1485
-\i (01:31:07) zoom out 1 
-\i (01:31:07) setwindow pcb
-\i (01:31:07) zoom out 148.52 2027.49
-\i (01:31:07) trapsize 2970
-\i (01:31:07) zoom out 1 
-\i (01:31:07) setwindow pcb
-\i (01:31:07) zoom out 160.40 2021.55
-\i (01:31:07) trapsize 5939
-\i (01:31:07) zoom in 1 
-\i (01:31:07) setwindow pcb
-\i (01:31:07) zoom in 1823.36 2104.70
-\i (01:31:07) trapsize 2970
-\i (01:31:07) zoom in 1 
-\i (01:31:07) setwindow pcb
-\i (01:31:07) zoom in 1823.36 2104.70
-\i (01:31:07) trapsize 1485
-\i (01:31:08) pick grid 1864.93 2229.43
-\t (01:31:08) last pick:  1864.93 2229.43
-\t (01:31:08) Ratsnest shown for net SL09_FPVI_6_A_HF
-\i (01:31:08) pick grid 2007.47 2232.40
-\t (01:31:08) last pick:  2007.47 2232.40
-\t (01:31:08) Ratsnest shown for net SL09_FPVI_6_A_HS
-\i (01:31:08) zoom out 1 
-\i (01:31:08) setwindow pcb
-\i (01:31:08) zoom out 1930.26 1864.17
-\i (01:31:08) trapsize 2970
-\i (01:31:08) zoom out 1 
-\i (01:31:08) setwindow pcb
-\i (01:31:08) zoom out 1930.27 1864.18
-\i (01:31:08) trapsize 5939
-\i (01:31:09) zoom in 1 
-\i (01:31:09) setwindow pcb
-\i (01:31:09) zoom in -1419.40 7150.00
-\i (01:31:09) trapsize 2970
-\i (01:31:10) zoom out 1 
-\i (01:31:10) setwindow pcb
-\i (01:31:10) zoom out -843.30 6965.88
-\i (01:31:10) trapsize 5939
-\i (01:31:10) zoom in 1 
-\i (01:31:10) setwindow pcb
-\i (01:31:10) zoom in -1888.59 3711.25
-\i (01:31:10) trapsize 2970
-\i (01:31:10) prepopup -2031.13 5314.82
-\i (01:31:11) done 
-\i (01:31:11) placementedit 
-\i (01:31:12) assign color 
-\i (01:31:12) zoom out 1 
-\i (01:31:12) setwindow pcb
-\i (01:31:12) zoom out -635.43 4994.11
-\i (01:31:12) trapsize 5939
-\i (01:31:12) zoom in 1 
-\i (01:31:12) setwindow pcb
-\i (01:31:12) zoom in -2951.69 2000.78
-\i (01:31:12) trapsize 2970
-\i (01:31:12) zoom in 1 
-\i (01:31:12) setwindow pcb
-\i (01:31:12) zoom in -2951.69 2000.78
-\i (01:31:12) trapsize 1485
-\i (01:31:13) pick grid -2883.38 2250.23
-\t (01:31:13) last pick:  -2883.38 2250.23
-\t (01:31:13) Net "Sl09_Fpvi_1_A_Hf" assigned color.
-\i (01:31:13) pick grid -2761.63 2247.26
-\t (01:31:13) last pick:  -2761.63 2247.26
-\t (01:31:13) Net "Sl09_Fpvi_1_A_Hs" assigned color.
-\i (01:31:13) zoom in 1 
-\i (01:31:13) setwindow pcb
-\i (01:31:13) zoom in -2779.45 2235.38
-\i (01:31:13) trapsize 742
-\i (01:31:14) zoom in 1 
-\i (01:31:14) setwindow pcb
-\i (01:31:14) zoom in -2825.48 2247.26
-\i (01:31:14) trapsize 371
-\i (01:31:14) zoom in 1 
-\i (01:31:14) setwindow pcb
-\i (01:31:14) zoom in -2825.48 2247.26
-\i (01:31:14) trapsize 186
-\i (01:31:15) zoom in 1 
-\i (01:31:15) setwindow pcb
-\i (01:31:15) zoom in -2867.79 2250.60
-\i (01:31:15) trapsize 93
-\i (01:31:15) zoom in 1 
-\i (01:31:15) setwindow pcb
-\i (01:31:15) zoom in -2867.61 2250.61
-\i (01:31:15) trapsize 46
-\i (01:31:15) zoom out 1 
-\i (01:31:15) setwindow pcb
-\i (01:31:15) zoom out -2867.89 2248.84
-\i (01:31:15) trapsize 93
-\i (01:31:15) zoom out 1 
-\i (01:31:15) setwindow pcb
-\i (01:31:15) zoom out -2867.88 2248.85
-\i (01:31:15) trapsize 186
-\i (01:31:15) zoom out 1 
-\i (01:31:15) setwindow pcb
-\i (01:31:15) zoom out -2867.89 2248.84
-\i (01:31:15) trapsize 371
-\i (01:31:15) zoom out 1 
-\i (01:31:15) setwindow pcb
-\i (01:31:15) zoom out -2867.88 2248.85
-\i (01:31:15) trapsize 742
-\i (01:31:15) zoom out 1 
-\i (01:31:15) setwindow pcb
-\i (01:31:15) zoom out -2867.88 2248.85
-\i (01:31:15) trapsize 1485
-\i (01:31:16) zoom in 1 
-\i (01:31:16) setwindow pcb
-\i (01:31:16) zoom in -1193.11 2266.66
-\i (01:31:16) trapsize 742
-\i (01:31:16) pick grid -1288.13 2235.49
-\t (01:31:16) last pick:  -1288.13 2235.49
-\t (01:31:16) Net "Sl09_Fpvi_5_A_Hf" assigned color.
-\i (01:31:17) pick grid -1160.44 2241.43
-\t (01:31:17) last pick:  -1160.44 2241.43
-\t (01:31:17) Net "Sl09_Fpvi_5_A_Hs" assigned color.
-\i (01:31:17) zoom out 1 
-\i (01:31:17) setwindow pcb
-\i (01:31:17) zoom out -1733.55 2171.64
-\i (01:31:17) trapsize 1485
-\i (01:31:17) zoom out 1 
-\i (01:31:17) setwindow pcb
-\i (01:31:17) zoom out -1733.54 2171.65
-\i (01:31:17) trapsize 2969
-\i (01:31:17) zoom in 1 
-\i (01:31:17) setwindow pcb
-\i (01:31:17) zoom in 523.24 2242.92
-\i (01:31:17) trapsize 1485
-\i (01:31:18) prepopup 371.80 2596.29
-\i (01:31:18) oops 
-\t (01:31:18) last pick:  -1288.13 2235.49
-\i (01:31:19) zoom out 1 
-\i (01:31:19) setwindow pcb
-\i (01:31:19) zoom out 71.88 2115.24
-\i (01:31:19) trapsize 2969
-\i (01:31:19) zoom out 1 
-\i (01:31:19) setwindow pcb
-\i (01:31:19) zoom out 71.88 2115.23
-\i (01:31:19) trapsize 5939
-\i (01:31:19) prepopup -1092.15 2602.23
-\i (01:31:20) oops 
-\t (01:31:20) last pick:  -2761.63 2247.26
-\i (01:31:20) zoom in 1 
-\i (01:31:20) setwindow pcb
-\i (01:31:20) zoom in -2256.18 2186.50
-\i (01:31:20) trapsize 2969
-\i (01:31:20) zoom out 1 
-\i (01:31:20) setwindow pcb
-\i (01:31:20) zoom out -2689.72 2162.75
-\i (01:31:20) trapsize 5939
-\i (01:31:21) zoom out 1 
-\i (01:31:21) setwindow pcb
-\i (01:31:21) zoom out -2701.60 2079.60
-\i (01:31:21) trapsize 11878
-\i (01:31:21) zoom in 1 
-\i (01:31:21) setwindow pcb
-\i (01:31:21) zoom in -2677.84 2625.99
-\i (01:31:21) trapsize 5939
-\i (01:31:31) zoom in 1 
-\i (01:31:31) setwindow pcb
-\i (01:31:31) zoom in -504.19 6569.45
-\i (01:31:31) trapsize 2969
-\i (01:31:31) zoom in 1 
-\i (01:31:31) setwindow pcb
-\i (01:31:31) zoom in -504.19 6569.45
-\i (01:31:31) trapsize 1485
-\i (01:31:31) zoom in 1 
-\i (01:31:31) setwindow pcb
-\i (01:31:31) zoom in -504.19 6569.45
-\i (01:31:31) trapsize 742
-\i (01:31:32) zoom in 1 
-\i (01:31:32) setwindow pcb
-\i (01:31:32) zoom in -673.44 6244.30
-\i (01:31:32) trapsize 371
-\i (01:31:32) zoom out 1 
-\i (01:31:32) setwindow pcb
-\i (01:31:32) zoom out -649.69 6167.09
-\i (01:31:32) trapsize 742
-\i (01:31:32) zoom out 1 
-\i (01:31:32) setwindow pcb
-\i (01:31:32) zoom out -636.32 6128.49
-\i (01:31:32) trapsize 1485
-\i (01:31:33) zoom out 1 
-\i (01:31:33) setwindow pcb
-\i (01:31:33) zoom out -458.15 7111.39
-\i (01:31:33) trapsize 2969
-\i (01:31:34) zoom in 1 
-\i (01:31:34) setwindow pcb
-\i (01:31:34) zoom in -624.45 6570.95
-\i (01:31:34) trapsize 1485
-\i (01:31:34) zoom out 1 
-\i (01:31:34) setwindow pcb
-\i (01:31:34) zoom out -624.45 6618.46
-\i (01:31:34) trapsize 2969
-\i (01:31:34) zoom out 1 
-\i (01:31:34) setwindow pcb
-\i (01:31:34) zoom out -624.45 6618.46
-\i (01:31:34) trapsize 5939
-\i (01:31:35) zoom out 1 
-\i (01:31:35) setwindow pcb
-\i (01:31:35) zoom out -624.45 6618.46
-\i (01:31:35) trapsize 11878
-\i (01:31:35) zoom in 1 
-\i (01:31:35) setwindow pcb
-\i (01:31:35) zoom in -1455.91 4076.59
-\i (01:31:35) trapsize 5939
-\i (01:31:43) setwindow form.mini
-\i (01:31:43) FORM mini color1 1 
-\i (01:31:44) setwindow pcb
-\i (01:31:44) zoom in 1 
-\i (01:31:44) setwindow pcb
-\i (01:31:44) zoom in -1135.21 2283.04
-\i (01:31:44) trapsize 2969
-\i (01:31:44) zoom in 1 
-\i (01:31:44) setwindow pcb
-\i (01:31:44) zoom in -1135.20 2283.04
-\i (01:31:44) trapsize 1485
-\i (01:31:45) pick grid -1307.43 2253.35
-\t (01:31:45) last pick:  -1307.43 2253.35
-\t (01:31:45) Net "Sl09_Fpvi_5_A_Hf" assigned color.
-\i (01:31:45) pick grid -1185.68 2232.56
-\t (01:31:45) last pick:  -1185.68 2232.56
-\t (01:31:45) Net "Sl09_Fpvi_5_A_Hs" assigned color.
-\i (01:31:45) zoom out 1 
-\i (01:31:45) setwindow pcb
-\i (01:31:45) zoom out -1167.87 1914.83
-\i (01:31:45) trapsize 2969
-\i (01:31:45) zoom out 1 
-\i (01:31:45) setwindow pcb
-\i (01:31:45) zoom out -1167.87 1914.84
-\i (01:31:45) trapsize 5939
-\i (01:31:47) zoom in 1 
-\i (01:31:47) setwindow pcb
-\i (01:31:47) zoom in -704.64 7651.84
-\i (01:31:47) trapsize 2969
-\i (01:31:47) zoom in 1 
-\i (01:31:47) setwindow pcb
-\i (01:31:47) zoom in -704.63 7651.84
-\i (01:31:47) trapsize 1485
-\i (01:31:47) zoom out 1 
-\i (01:31:47) setwindow pcb
-\i (01:31:47) zoom out -704.63 7651.84
-\i (01:31:47) trapsize 2969
-\i (01:31:47) zoom out 1 
-\i (01:31:47) setwindow pcb
-\i (01:31:47) zoom out -704.63 7651.85
-\i (01:31:47) trapsize 5939
-\i (01:31:48) zoom in 1 
-\i (01:31:48) setwindow pcb
-\i (01:31:48) zoom in -657.13 6083.97
-\i (01:31:48) trapsize 2969
-\i (01:31:48) zoom in 1 
-\i (01:31:48) setwindow pcb
-\i (01:31:48) zoom in -657.13 6083.97
-\i (01:31:48) trapsize 1485
-\i (01:31:48) zoom out 1 
-\i (01:31:48) setwindow pcb
-\i (01:31:48) zoom out -657.13 6137.42
-\i (01:31:48) trapsize 2969
-\i (01:31:48) zoom out 1 
-\i (01:31:48) setwindow pcb
-\i (01:31:48) zoom out -657.14 6137.43
-\i (01:31:48) trapsize 5939
-\i (01:31:48) zoom out 1 
-\i (01:31:48) setwindow pcb
-\i (01:31:48) zoom out -657.14 6137.43
-\i (01:31:48) trapsize 11878
-\i (01:31:49) zoom in 1 
-\i (01:31:49) setwindow pcb
-\i (01:31:49) zoom in -680.89 7206.45
-\i (01:31:49) trapsize 5939
-\i (01:31:49) zoom in 1 
-\i (01:31:49) setwindow pcb
-\i (01:31:49) zoom in -680.88 7206.45
-\i (01:31:49) trapsize 2969
-\i (01:31:50) zoom in 1 
-\i (01:31:50) setwindow pcb
-\i (01:31:50) zoom in -663.06 6072.12
-\i (01:31:50) trapsize 1485
-\i (01:31:50) zoom in 1 
-\i (01:31:50) setwindow pcb
-\i (01:31:50) zoom in -663.06 6072.12
-\i (01:31:50) trapsize 742
-\i (01:31:51) zoom out 1 
-\i (01:31:51) setwindow pcb
-\i (01:31:51) zoom out -695.72 6040.94
-\i (01:31:51) trapsize 1485
-\i (01:31:51) zoom out 1 
-\i (01:31:51) setwindow pcb
-\i (01:31:51) zoom out -695.72 6040.94
-\i (01:31:51) trapsize 2969
-\i (01:31:53) zoom in 1 
-\i (01:31:53) setwindow pcb
-\i (01:31:53) zoom in -737.30 6147.85
-\i (01:31:53) trapsize 1485
-\i (01:31:53) zoom in 1 
-\i (01:31:53) setwindow pcb
-\i (01:31:53) zoom in -737.30 6147.85
-\i (01:31:53) trapsize 742
-\i (01:31:54) zoom in 1 
-\i (01:31:54) setwindow pcb
-\i (01:31:54) zoom in -737.29 6147.86
-\i (01:31:54) trapsize 371
-\i (01:31:54) zoom out 1 
-\i (01:31:54) setwindow pcb
-\i (01:31:54) zoom out -737.29 6147.86
-\i (01:31:54) trapsize 742
-\i (01:31:54) zoom out 1 
-\i (01:31:54) setwindow pcb
-\i (01:31:54) zoom out -737.28 6147.87
-\i (01:31:54) trapsize 1485
-\i (01:31:54) zoom out 1 
-\i (01:31:54) setwindow pcb
-\i (01:31:54) zoom out -737.29 6147.86
-\i (01:31:54) trapsize 2969
-\i (01:31:55) zoom in 1 
-\i (01:31:55) setwindow pcb
-\i (01:31:55) zoom in -737.29 6147.87
-\i (01:31:55) trapsize 1485
-\i (01:31:56) zoom in 1 
-\i (01:31:56) setwindow pcb
-\i (01:31:56) zoom in -707.59 6245.87
-\i (01:31:56) trapsize 742
-\i (01:31:56) zoom in 1 
-\i (01:31:56) setwindow pcb
-\i (01:31:56) zoom in -706.10 6251.81
-\i (01:31:56) trapsize 371
-\i (01:31:56) zoom in 1 
-\i (01:31:56) setwindow pcb
-\i (01:31:56) zoom in -706.10 6251.81
-\i (01:31:56) trapsize 186
-\i (01:31:56) zoom in 1 
-\i (01:31:56) setwindow pcb
-\i (01:31:56) zoom in -701.28 6256.64
-\i (01:31:56) trapsize 93
-\i (01:31:56) zoom in 1 
-\i (01:31:56) setwindow pcb
-\i (01:31:56) zoom in -701.27 6256.64
-\i (01:31:56) trapsize 46
-\i (01:31:58) zoom out 1 
-\i (01:31:58) setwindow pcb
-\i (01:31:58) zoom out -701.36 6251.26
-\i (01:31:58) trapsize 93
-\i (01:31:58) zoom out 1 
-\i (01:31:58) setwindow pcb
-\i (01:31:58) zoom out -701.36 6251.26
-\i (01:31:58) trapsize 186
-\i (01:31:58) zoom out 1 
-\i (01:31:58) setwindow pcb
-\i (01:31:58) zoom out -701.36 6251.25
-\i (01:31:58) trapsize 371
-\i (01:31:58) zoom out 1 
-\i (01:31:58) setwindow pcb
-\i (01:31:58) zoom out -701.35 6251.25
-\i (01:31:58) trapsize 742
-\i (01:31:58) zoom out 1 
-\i (01:31:58) setwindow pcb
-\i (01:31:58) zoom out -701.35 6251.26
-\i (01:31:58) trapsize 1485
-\i (01:31:58) zoom out 1 
-\i (01:31:58) setwindow pcb
-\i (01:31:58) zoom out -701.36 6251.26
-\i (01:31:58) trapsize 2969
-\i (01:31:58) zoom out 1 
-\i (01:31:58) setwindow pcb
-\i (01:31:58) zoom out -552.89 6886.73
-\i (01:31:58) trapsize 5939
-\i (01:31:58) zoom out 1 
-\i (01:31:58) setwindow pcb
-\i (01:31:58) zoom out -552.89 6886.72
-\i (01:31:58) trapsize 11878
-\i (01:31:59) zoom in 1 
-\i (01:31:59) setwindow pcb
-\i (01:31:59) zoom in 254.80 1731.73
-\i (01:31:59) trapsize 5939
-\i (01:31:59) zoom in 1 
-\i (01:31:59) setwindow pcb
-\i (01:31:59) zoom in 254.81 1731.73
-\i (01:31:59) trapsize 2969
-\i (01:31:59) zoom in 1 
-\i (01:31:59) setwindow pcb
-\i (01:31:59) zoom in 254.81 1731.74
-\i (01:31:59) trapsize 1485
-\i (01:32:00) zoom out 1 
-\i (01:32:00) setwindow pcb
-\i (01:32:00) zoom out 358.74 1844.58
-\i (01:32:00) trapsize 2969
-\i (01:32:00) zoom out 1 
-\i (01:32:00) setwindow pcb
-\i (01:32:00) zoom out 358.74 1844.58
-\i (01:32:00) trapsize 5939
-\i (01:32:01) zoom in 1 
-\i (01:32:01) setwindow pcb
-\i (01:32:01) zoom in -152.02 7153.98
-\i (01:32:01) trapsize 2969
-\i (01:32:01) zoom in 1 
-\i (01:32:01) setwindow pcb
-\i (01:32:01) zoom in -152.02 7153.98
-\i (01:32:01) trapsize 1485
-\i (01:32:01) zoom out 1 
-\i (01:32:01) setwindow pcb
-\i (01:32:01) zoom out -321.28 6384.89
-\i (01:32:01) trapsize 2969
-\i (01:32:01) zoom out 1 
-\i (01:32:01) setwindow pcb
-\i (01:32:01) zoom out -327.22 6361.13
-\i (01:32:01) trapsize 5939
-\i (01:32:03) zoom in 1 
-\i (01:32:03) setwindow pcb
-\i (01:32:03) zoom in -350.97 7335.11
-\i (01:32:03) trapsize 2969
-\i (01:32:03) zoom out 1 
-\i (01:32:03) setwindow pcb
-\i (01:32:03) zoom out -350.96 7335.11
-\i (01:32:03) trapsize 5939
-\i (01:32:07) zoom in 1 
-\i (01:32:07) setwindow pcb
-\i (01:32:07) zoom in -2940.34 1895.05
-\i (01:32:07) trapsize 2969
-\i (01:32:08) zoom in 1 
-\i (01:32:08) setwindow pcb
-\i (01:32:08) zoom in -2940.34 1895.05
-\i (01:32:08) trapsize 1485
-\i (01:32:36) zoom out 1 
-\i (01:32:36) setwindow pcb
-\i (01:32:36) zoom out -2257.36 2744.32
-\i (01:32:36) trapsize 2969
-\i (01:32:36) zoom out 1 
-\i (01:32:36) setwindow pcb
-\i (01:32:36) zoom out -2257.37 2744.32
-\i (01:32:36) trapsize 5939
-\i (01:32:36) zoom out 1 
-\i (01:32:36) setwindow pcb
-\i (01:32:36) zoom out -2257.36 2744.31
-\i (01:32:36) trapsize 11878
-\i (01:32:36) zoom out 1 
-\i (01:32:36) setwindow pcb
-\i (01:32:36) zoom out -2257.37 2744.31
-\i (01:32:36) trapsize 23756
-\i (01:32:37) zoom in 1 
-\i (01:32:37) setwindow pcb
-\i (01:32:37) zoom in -1639.71 6260.17
-\i (01:32:37) trapsize 11878
-\i (01:32:37) zoom in 1 
-\i (01:32:37) setwindow pcb
-\i (01:32:37) zoom in -1639.71 6260.17
-\i (01:32:37) trapsize 5939
-\i (01:32:37) zoom in 1 
-\i (01:32:37) setwindow pcb
-\i (01:32:37) zoom in -83.71 6937.21
-\i (01:32:37) trapsize 2969
-\i (01:32:37) zoom in 1 
-\i (01:32:37) setwindow pcb
-\i (01:32:37) zoom in -83.71 6937.22
-\i (01:32:37) trapsize 1485
-\i (01:32:38) zoom out 1 
-\i (01:32:38) setwindow pcb
-\i (01:32:38) zoom out -252.97 6753.11
-\i (01:32:38) trapsize 2969
-\i (01:32:38) zoom out 1 
-\i (01:32:38) setwindow pcb
-\i (01:32:38) zoom out -252.97 6753.11
-\i (01:32:38) trapsize 5939
-\i (01:32:38) zoom in 1 
-\i (01:32:38) setwindow pcb
-\i (01:32:38) zoom in -502.40 6278.00
-\i (01:32:38) trapsize 2969
-\i (01:32:38) zoom in 1 
-\i (01:32:38) setwindow pcb
-\i (01:32:38) zoom in -502.40 6278.00
-\i (01:32:38) trapsize 1485
-\i (01:32:39) zoom in 1 
-\i (01:32:39) setwindow pcb
-\i (01:32:39) zoom in -389.56 6242.37
-\i (01:32:39) trapsize 742
-\i (01:32:39) zoom out 1 
-\i (01:32:39) setwindow pcb
-\i (01:32:39) zoom out -309.38 6341.85
-\i (01:32:39) trapsize 1485
-\i (01:32:39) zoom out 1 
-\i (01:32:39) setwindow pcb
-\i (01:32:39) zoom out -309.38 6341.85
-\i (01:32:39) trapsize 2969
-\i (01:32:39) zoom out 1 
-\i (01:32:39) setwindow pcb
-\i (01:32:39) zoom out -309.40 6341.86
-\i (01:32:39) trapsize 5939
-\i (01:32:39) zoom out 1 
-\i (01:32:39) setwindow pcb
-\i (01:32:39) zoom out -309.39 6341.85
-\i (01:32:39) trapsize 11878
-\i (01:32:40) zoom in 1 
-\i (01:32:40) setwindow pcb
-\i (01:32:40) zoom in -618.21 5890.50
-\i (01:32:40) trapsize 5939
-\i (01:32:42) zoom in 1 
-\i (01:32:42) setwindow pcb
-\i (01:32:42) zoom in -487.56 6258.72
-\i (01:32:42) trapsize 2969
-\i (01:32:43) zoom out 1 
-\i (01:32:43) setwindow pcb
-\i (01:32:43) zoom out -742.93 6080.56
-\i (01:32:43) trapsize 5939
-\i (01:32:44) zoom in 1 
-\i (01:32:44) setwindow pcb
-\i (01:32:44) zoom in -1182.41 2327.14
-\i (01:32:44) trapsize 2969
-\i (01:32:45) zoom in 1 
-\i (01:32:45) setwindow pcb
-\i (01:32:45) zoom in -2714.65 2273.69
-\i (01:32:45) trapsize 1485
-\i (01:32:45) zoom in 1 
-\i (01:32:45) setwindow pcb
-\i (01:32:45) zoom in -2714.65 2273.70
-\i (01:32:45) trapsize 742
-\i (01:32:45) zoom in 1 
-\i (01:32:45) setwindow pcb
-\i (01:32:45) zoom in -2962.60 2232.13
-\i (01:32:45) trapsize 371
-\i (01:32:45) zoom in 1 
-\i (01:32:45) setwindow pcb
-\i (01:32:45) zoom in -2962.60 2232.13
-\i (01:32:45) trapsize 186
-\i (01:32:45) zoom in 1 
-\i (01:32:45) setwindow pcb
-\i (01:32:45) zoom in -2909.52 2234.73
-\i (01:32:45) trapsize 93
-\i (01:32:45) zoom in 1 
-\i (01:32:45) setwindow pcb
-\i (01:32:45) zoom in -2900.79 2235.29
-\i (01:32:45) trapsize 46
-\i (01:32:46) zoom in 1 
-\i (01:32:46) setwindow pcb
-\i (01:32:46) zoom in -2861.25 2249.68
-\i (01:32:46) trapsize 23
-\i (01:32:46) zoom in 1 
-\i (01:32:46) setwindow pcb
-\i (01:32:46) zoom in -2861.26 2249.69
-\i (01:32:46) trapsize 12
-\i (01:33:07) zoom out 1 
-\i (01:33:07) setwindow pcb
-\i (01:33:07) zoom out -2866.59 2249.11
-\i (01:33:07) trapsize 23
-\i (01:33:07) zoom out 1 
-\i (01:33:07) setwindow pcb
-\i (01:33:07) zoom out -2866.60 2249.12
-\i (01:33:07) trapsize 46
-\i (01:33:07) zoom out 1 
-\i (01:33:07) setwindow pcb
-\i (01:33:07) zoom out -2866.60 2249.11
-\i (01:33:07) trapsize 93
-\i (01:33:07) zoom out 1 
-\i (01:33:07) setwindow pcb
-\i (01:33:07) zoom out -2866.60 2249.11
-\i (01:33:07) trapsize 186
-\i (01:33:07) zoom out 1 
-\i (01:33:07) setwindow pcb
-\i (01:33:07) zoom out -2866.60 2249.12
-\i (01:33:07) trapsize 371
-\i (01:33:08) zoom out 1 
-\i (01:33:08) setwindow pcb
-\i (01:33:08) zoom out -2866.60 2249.11
-\i (01:33:08) trapsize 742
-\i (01:33:08) zoom out 1 
-\i (01:33:08) setwindow pcb
-\i (01:33:08) zoom out -2866.60 2249.11
-\i (01:33:08) trapsize 1485
-\i (01:33:08) zoom out 1 
-\i (01:33:08) setwindow pcb
-\i (01:33:08) zoom out -2866.60 2249.12
-\i (01:33:08) trapsize 2970
-\i (01:33:08) zoom out 1 
-\i (01:33:08) setwindow pcb
-\i (01:33:08) zoom out -2866.61 2249.12
-\i (01:33:08) trapsize 5940
-\i (01:33:09) zoom in 1 
-\i (01:33:09) setwindow pcb
-\i (01:33:09) zoom in -2795.33 2272.88
-\i (01:33:09) trapsize 2970
-\i (01:33:09) zoom in 1 
-\i (01:33:09) setwindow pcb
-\i (01:33:09) zoom in -2795.33 2272.88
-\i (01:33:09) trapsize 1485
-\i (01:33:09) zoom out 1 
-\i (01:33:09) setwindow pcb
-\i (01:33:09) zoom out -2842.84 2210.51
-\i (01:33:09) trapsize 2970
-\i (01:33:09) zoom out 1 
-\i (01:33:09) setwindow pcb
-\i (01:33:09) zoom out -2842.85 2210.51
-\i (01:33:09) trapsize 5940
-\i (01:33:11) zoom in 1 
-\i (01:33:11) setwindow pcb
-\i (01:33:11) zoom in -205.60 6819.75
-\i (01:33:11) trapsize 2970
-\i (01:33:11) zoom in 1 
-\i (01:33:11) setwindow pcb
-\i (01:33:11) zoom in -205.59 6819.75
-\i (01:33:11) trapsize 1485
-\i (01:33:11) zoom out 1 
-\i (01:33:11) setwindow pcb
-\i (01:33:11) zoom out -493.67 6481.19
-\i (01:33:11) trapsize 2970
-\i (01:33:11) zoom out 1 
-\i (01:33:11) setwindow pcb
-\i (01:33:11) zoom out -493.67 6481.18
-\i (01:33:11) trapsize 5940
-\i (01:33:16) zoom in 1 
-\i (01:33:16) setwindow pcb
-\i (01:33:16) zoom in -362.99 6849.45
-\i (01:33:16) trapsize 2970
-\i (01:33:16) zoom out 1 
-\i (01:33:16) setwindow pcb
-\i (01:33:16) zoom out -362.99 6849.45
-\i (01:33:16) trapsize 5940
-\i (01:33:18) zoom out 1 
-\i (01:33:18) setwindow pcb
-\i (01:33:18) zoom out -398.63 6362.40
-\i (01:33:18) trapsize 11879
-\i (01:33:18) zoom in 1 
-\i (01:33:18) setwindow pcb
-\i (01:33:18) zoom in -327.35 5982.25
-\i (01:33:18) trapsize 5940
-\i (01:33:19) zoom in 1 
-\i (01:33:19) setwindow pcb
-\i (01:33:19) zoom in -327.35 6231.72
-\i (01:33:19) trapsize 2970
-\i (01:33:19) zoom out 1 
-\i (01:33:19) setwindow pcb
-\i (01:33:19) zoom out -327.35 6231.72
-\i (01:33:19) trapsize 5940
-\i (01:33:21) zoom in 1 
-\i (01:33:21) setwindow pcb
-\i (01:33:21) zoom in -30.37 7003.89
-\i (01:33:21) trapsize 2970
-\i (01:33:21) zoom in 1 
-\i (01:33:21) setwindow pcb
-\i (01:33:21) zoom in -30.37 7003.90
-\i (01:33:21) trapsize 1485
-\i (01:33:23) zoom out 1 
-\i (01:33:23) setwindow pcb
-\i (01:33:23) zoom out -455.06 6653.45
-\i (01:33:23) trapsize 2970
-\i (01:33:23) zoom out 1 
-\i (01:33:23) setwindow pcb
-\i (01:33:23) zoom out -455.05 6653.46
-\i (01:33:23) trapsize 5940
-\i (01:33:24) zoom in 1 
-\i (01:33:24) setwindow pcb
-\i (01:33:24) zoom in -668.88 6629.69
-\i (01:33:24) trapsize 2970
-\i (01:33:25) zoom out 1 
-\i (01:33:25) setwindow pcb
-\i (01:33:25) zoom out -455.05 6968.26
-\i (01:33:25) trapsize 5940
-\i (01:33:25) zoom out 1 
-\i (01:33:25) setwindow pcb
-\i (01:33:25) zoom out -455.04 6968.26
-\i (01:33:25) trapsize 11879
-\i (01:33:26) zoom in 1 
-\i (01:33:26) setwindow pcb
-\i (01:33:26) zoom in -835.18 6160.47
-\i (01:33:26) trapsize 5940
-\i (01:33:26) zoom in 1 
-\i (01:33:26) setwindow pcb
-\i (01:33:26) zoom in -835.18 6172.35
-\i (01:33:26) trapsize 2970
-\i (01:33:26) zoom out 1 
-\i (01:33:26) setwindow pcb
-\i (01:33:26) zoom out -716.39 6427.76
-\i (01:33:26) trapsize 5940
-\i (01:33:26) zoom out 1 
-\i (01:33:26) setwindow pcb
-\i (01:33:26) zoom out -716.38 6427.76
-\i (01:33:26) trapsize 11879
-\i (01:33:26) zoom out 1 
-\i (01:33:26) setwindow pcb
-\i (01:33:26) zoom out -716.38 6427.76
-\i (01:33:26) trapsize 23759
-\i (01:33:27) zoom in 1 
-\i (01:33:27) setwindow pcb
-\i (01:33:27) zoom in -1571.70 2436.26
-\i (01:33:27) trapsize 11879
-\i (01:33:27) zoom in 1 
-\i (01:33:27) setwindow pcb
-\i (01:33:27) zoom in -1571.70 2436.26
-\i (01:33:27) trapsize 5940
-\i (01:33:28) zoom in 1 
-\i (01:33:28) setwindow pcb
-\i (01:33:28) zoom in -1571.70 2436.26
-\i (01:33:28) trapsize 2970
-\i (01:33:28) zoom out 1 
-\i (01:33:28) setwindow pcb
-\i (01:33:28) zoom out -1340.05 2311.53
-\i (01:33:28) trapsize 5940
-\i (01:33:28) zoom out 1 
-\i (01:33:28) setwindow pcb
-\i (01:33:28) zoom out -1340.05 2311.52
-\i (01:33:28) trapsize 11879
-\i (01:33:29) zoom in 1 
-\i (01:33:29) setwindow pcb
-\i (01:33:29) zoom in -722.32 6801.97
-\i (01:33:29) trapsize 5940
-\i (01:33:29) zoom in 1 
-\i (01:33:29) setwindow pcb
-\i (01:33:29) zoom in -722.32 6801.97
-\i (01:33:29) trapsize 2970
-\i (01:33:30) zoom out 1 
-\i (01:33:30) setwindow pcb
-\i (01:33:30) zoom out -710.44 6332.74
-\i (01:33:30) trapsize 5940
-\i (01:33:30) zoom out 1 
-\i (01:33:30) setwindow pcb
-\i (01:33:30) zoom out -710.44 6332.74
-\i (01:33:30) trapsize 11879
-\i (01:33:30) zoom out 1 
-\i (01:33:30) setwindow pcb
-\i (01:33:30) zoom out -710.43 6332.73
-\i (01:33:30) trapsize 23759
-\i (01:33:31) zoom in 1 
-\i (01:33:31) setwindow pcb
-\i (01:33:31) zoom in -2231.01 5049.76
-\i (01:33:31) trapsize 11879
-\i (01:33:31) zoom in 1 
-\i (01:33:31) setwindow pcb
-\i (01:33:31) zoom in -2231.01 5049.76
-\i (01:33:31) trapsize 5940
-\i (01:33:32) zoom out 1 
-\i (01:33:32) setwindow pcb
-\i (01:33:32) zoom out -686.68 4574.58
-\i (01:33:32) trapsize 11879
-\i (01:33:32) zoom out 1 
-\i (01:33:32) setwindow pcb
-\i (01:33:32) zoom out -686.68 4574.58
-\i (01:33:32) trapsize 23759
-\i (01:33:32) zoom in 1 
-\i (01:33:32) setwindow pcb
-\i (01:33:32) zoom in 73.62 8851.20
-\i (01:33:32) trapsize 11879
-\i (01:33:33) zoom in 1 
-\i (01:33:33) setwindow pcb
-\i (01:33:33) zoom in -924.26 7235.59
-\i (01:33:33) trapsize 5940
-\i (01:33:34) zoom out 1 
-\i (01:33:34) setwindow pcb
-\i (01:33:34) zoom out -2920.01 7425.66
-\i (01:33:34) trapsize 11879
-\i (01:33:34) zoom out 1 
-\i (01:33:34) setwindow pcb
-\i (01:33:34) zoom out -2920.00 7425.66
-\i (01:33:34) trapsize 23759
-\i (01:33:34) zoom in 1 
-\i (01:33:34) setwindow pcb
-\i (01:33:34) zoom in -1256.88 4907.22
-\i (01:33:34) trapsize 11879
-\i (01:33:40) zoom in 1 
-\i (01:33:40) setwindow pcb
-\i (01:33:40) zoom in -425.31 6213.96
-\i (01:33:40) trapsize 5940
-\i (01:33:40) zoom in 1 
-\i (01:33:40) setwindow pcb
-\i (01:33:40) zoom in -413.43 6213.96
-\i (01:33:40) trapsize 2970
-\i (01:33:41) zoom in 1 
-\i (01:33:41) setwindow pcb
-\i (01:33:41) zoom in -413.43 6213.96
-\i (01:33:41) trapsize 1485
-\i (01:33:41) zoom out 1 
-\i (01:33:41) setwindow pcb
-\i (01:33:41) zoom out -413.43 6213.97
-\i (01:33:41) trapsize 2970
-\i (01:33:41) zoom out 1 
-\i (01:33:41) setwindow pcb
-\i (01:33:41) zoom out -413.43 6213.96
-\i (01:33:41) trapsize 5940
-\i (01:33:41) zoom out 1 
-\i (01:33:41) setwindow pcb
-\i (01:33:41) zoom out -413.43 6213.97
-\i (01:33:41) trapsize 11879
-\i (01:33:42) zoom in 1 
-\i (01:33:42) setwindow pcb
-\i (01:33:42) zoom in -247.12 7520.71
-\i (01:33:42) trapsize 5940
-\i (01:33:42) zoom in 1 
-\i (01:33:42) setwindow pcb
-\i (01:33:42) zoom in -247.12 7520.71
-\i (01:33:42) trapsize 2970
-\i (01:33:42) zoom out 1 
-\i (01:33:42) setwindow pcb
-\i (01:33:42) zoom out -247.11 7520.71
-\i (01:33:42) trapsize 5940
-\i (01:33:42) zoom out 1 
-\i (01:33:42) setwindow pcb
-\i (01:33:42) zoom out -247.12 7520.71
-\i (01:33:42) trapsize 11879
-\i (01:33:43) zoom out 1 
-\i (01:33:43) setwindow pcb
-\i (01:33:43) zoom out -247.11 7520.71
-\i (01:33:43) trapsize 23759
-\i (01:33:43) zoom in 1 
-\i (01:33:43) setwindow pcb
-\i (01:33:43) zoom in -247.12 7520.72
-\i (01:33:43) trapsize 11879
-\i (01:33:43) zoom in 1 
-\i (01:33:43) setwindow pcb
-\i (01:33:43) zoom in -247.11 7520.72
-\i (01:33:43) trapsize 5940
-\i (01:33:43) zoom in 1 
-\i (01:33:43) setwindow pcb
-\i (01:33:43) zoom in -247.11 7520.72
-\i (01:33:43) trapsize 2970
-\i (01:33:43) zoom in 1 
-\i (01:33:43) setwindow pcb
-\i (01:33:43) zoom in -247.10 7520.72
-\i (01:33:43) trapsize 1485
-\i (01:33:44) prepopup 183.53 7401.93
-\i (01:33:44) cancel 
-\i (01:33:45) placementedit 
-\i (01:33:45) zoom out 1 
-\i (01:33:45) setwindow pcb
-\i (01:33:45) zoom out 183.53 7401.93
-\i (01:33:45) trapsize 2970
-\i (01:33:45) zoom out 1 
-\i (01:33:45) setwindow pcb
-\i (01:33:45) zoom out 183.53 7401.92
-\i (01:33:45) trapsize 5940
-\i (01:33:45) zoom out 1 
-\i (01:33:45) setwindow pcb
-\i (01:33:45) zoom out 183.52 7401.92
-\i (01:33:45) trapsize 11879
-\i (01:33:45) zoom in 1 
-\i (01:33:45) setwindow pcb
-\i (01:33:45) zoom in -362.92 6784.19
-\i (01:33:45) trapsize 5940
-\i (01:33:46) zoom in 1 
-\i (01:33:46) setwindow pcb
-\i (01:33:46) zoom in -362.92 6784.20
-\i (01:33:46) trapsize 2970
-\i (01:33:47) zoom out 1 
-\i (01:33:47) setwindow pcb
-\i (01:33:47) zoom out 415.19 5655.65
-\i (01:33:47) trapsize 5940
-\i (01:33:47) zoom out 1 
-\i (01:33:47) setwindow pcb
-\i (01:33:47) zoom out 415.19 5655.65
-\i (01:33:47) trapsize 11879
-\i (01:33:47) zoom out 1 
-\i (01:33:47) setwindow pcb
-\i (01:33:47) zoom out 415.19 5655.64
-\i (01:33:47) trapsize 23759
-\i (01:33:47) zoom in 1 
-\i (01:33:47) setwindow pcb
-\i (01:33:47) zoom in -2245.81 -284.09
-\i (01:33:47) trapsize 11879
-\i (01:33:47) zoom in 1 
-\i (01:33:47) setwindow pcb
-\i (01:33:47) zoom in -2245.81 -284.08
-\i (01:33:47) trapsize 5940
-\i (01:33:48) zoom in 1 
-\i (01:33:48) setwindow pcb
-\i (01:33:48) zoom in -2328.97 1474.08
-\i (01:33:48) trapsize 2970
-\i (01:33:49) zoom out 1 
-\i (01:33:49) setwindow pcb
-\i (01:33:49) zoom out -2328.96 1474.08
-\i (01:33:49) trapsize 5940
-\i (01:33:49) zoom out 1 
-\i (01:33:49) setwindow pcb
-\i (01:33:49) zoom out -2328.97 1474.08
-\i (01:33:49) trapsize 11879
-\i (01:33:51) open 
-\e (01:33:51) Do you want to save the changes you made to 980K2-260817_261128.brd?
-\i (01:33:52) fillin no 
-\i (01:33:53) fillin "980K2-260817_261128.brd"
-\t (01:33:53) Opening existing design...
-\i (01:33:53) trapsize 11878
-\d (01:33:54) Design opened: D:/iTest/homeoffice/Test Hardware/KSMT/980K2-260817-1A4-A10/In Progress/980K2-260817_261128.brd
-\i (01:33:54) placementedit 
-\i (01:34:19) setwindow form.vf_vis
-\i (01:34:19) FORM vf_vis 1 etch_colorvisible 0 
-\i (01:34:19) setwindow pcb
-\i (01:34:19) zoom in 1 
-\i (01:34:19) setwindow pcb
-\i (01:34:19) zoom in -582.02 1270.97
-\i (01:34:19) trapsize 5939
-\i (01:34:20) zoom in 1 
-\i (01:34:20) setwindow pcb
-\i (01:34:20) zoom in -3017.05 1544.17
-\i (01:34:20) trapsize 2970
-\i (01:34:20) zoom in 1 
-\i (01:34:20) setwindow pcb
-\i (01:34:20) zoom in -3017.05 1544.17
-\i (01:34:20) trapsize 1485
-\i (01:34:20) zoom out 1 
-\i (01:34:20) setwindow pcb
-\i (01:34:20) zoom out -2942.81 1564.96
-\i (01:34:20) trapsize 2970
-\i (01:34:20) zoom out 1 
-\i (01:34:20) setwindow pcb
-\i (01:34:20) zoom out -2942.81 1564.96
-\i (01:34:20) trapsize 5939
-\i (01:34:20) zoom out 1 
-\i (01:34:20) setwindow pcb
-\i (01:34:20) zoom out -2942.81 1564.96
-\i (01:34:20) trapsize 11878
-\i (01:34:23) pick grid 12641.34 -953.22
-\t (01:34:23) last pick:  12641.34 -953.22
-\i (01:34:24) zoom in 1 
-\i (01:34:24) setwindow pcb
-\i (01:34:24) zoom in -1327.38 1778.76
-\i (01:34:24) trapsize 5939
-\i (01:34:24) zoom in 1 
-\i (01:34:24) setwindow pcb
-\i (01:34:24) zoom in -2717.12 1873.79
-\i (01:34:24) trapsize 2970
-\i (01:34:24) zoom out 1 
-\i (01:34:24) setwindow pcb
-\i (01:34:24) zoom out -1790.62 1309.58
-\i (01:34:24) trapsize 5939
-\i (01:34:24) zoom out 1 
-\i (01:34:24) setwindow pcb
-\i (01:34:24) zoom out -1790.62 1309.58
-\i (01:34:24) trapsize 11878
-\i (01:34:26) zoom in 1 
-\i (01:34:26) setwindow pcb
-\i (01:34:26) zoom in -1244.22 763.18
-\i (01:34:26) trapsize 5939
-\i (01:34:28) zoom in 1 
-\i (01:34:28) setwindow pcb
-\i (01:34:28) zoom in -3192.24 1927.24
-\i (01:34:28) trapsize 2970
-\i (01:34:28) zoom in 1 
-\i (01:34:28) setwindow pcb
-\i (01:34:28) zoom in -3192.24 1927.24
-\i (01:34:28) trapsize 1485
-\i (01:34:28) zoom out 1 
-\i (01:34:28) setwindow pcb
-\i (01:34:28) zoom out -3123.94 1796.58
-\i (01:34:28) trapsize 2970
-\i (01:34:28) zoom out 1 
-\i (01:34:28) setwindow pcb
-\i (01:34:28) zoom out -3123.93 1796.58
-\i (01:34:28) trapsize 5939
-\i (01:34:28) zoom in 1 
-\i (01:34:28) setwindow pcb
-\i (01:34:28) zoom in -2922.00 2081.66
-\i (01:34:28) trapsize 2970
-\i (01:34:29) zoom in 1 
-\i (01:34:29) setwindow pcb
-\i (01:34:29) zoom in -2922.00 2081.66
-\i (01:34:29) trapsize 1485
-\i (01:34:29) zoom in 1 
-\i (01:34:29) setwindow pcb
-\i (01:34:29) zoom in -2723.03 2144.02
-\i (01:34:29) trapsize 742
-\i (01:34:29) zoom in 1 
-\i (01:34:29) setwindow pcb
-\i (01:34:29) zoom in -2723.03 2144.02
-\i (01:34:29) trapsize 371
-\i (01:34:30) zoom in 1 
-\i (01:34:30) setwindow pcb
-\i (01:34:30) zoom in -2674.77 2028.21
-\i (01:34:30) trapsize 186
-\i (01:34:30) zoom in 1 
-\i (01:34:30) setwindow pcb
-\i (01:34:30) zoom in -2674.77 2028.22
-\i (01:34:30) trapsize 93
-\i (01:34:30) zoom out 1 
-\i (01:34:30) setwindow pcb
-\i (01:34:30) zoom out -2674.77 2028.22
-\i (01:34:30) trapsize 186
-\i (01:34:30) zoom out 1 
-\i (01:34:30) setwindow pcb
-\i (01:34:30) zoom out -2674.76 2028.22
-\i (01:34:30) trapsize 371
-\i (01:34:30) zoom out 1 
-\i (01:34:30) setwindow pcb
-\i (01:34:30) zoom out -2674.76 2028.21
-\i (01:34:30) trapsize 742
-\i (01:34:30) zoom out 1 
-\i (01:34:30) setwindow pcb
-\i (01:34:30) zoom out -2674.77 2028.21
-\i (01:34:30) trapsize 1485
-\i (01:35:17) zoom out 1 
-\i (01:35:17) setwindow pcb
-\i (01:35:17) zoom out -2912.33 2473.65
-\i (01:35:17) trapsize 2970
-\i (01:35:17) zoom out 1 
-\i (01:35:17) setwindow pcb
-\i (01:35:17) zoom out -2912.33 2473.66
-\i (01:35:17) trapsize 5939
-\i (01:35:17) zoom in 1 
-\i (01:35:17) setwindow pcb
-\i (01:35:17) zoom in -310.99 1891.62
-\i (01:35:17) trapsize 2970
-\i (01:35:17) zoom in 1 
-\i (01:35:17) setwindow pcb
-\i (01:35:17) zoom in -305.05 1897.56
-\i (01:35:17) trapsize 1485
-\i (01:35:19) zoom out 1 
-\i (01:35:19) setwindow pcb
-\i (01:35:19) zoom out 24.57 1986.65
-\i (01:35:19) trapsize 2970
-\i (01:35:19) zoom out 1 
-\i (01:35:19) setwindow pcb
-\i (01:35:19) zoom out 24.58 1986.65
-\i (01:35:19) trapsize 5939
-\i (01:35:19) zoom out 1 
-\i (01:35:19) setwindow pcb
-\i (01:35:19) zoom out 24.58 1986.66
-\i (01:35:19) trapsize 11878
-\i (01:35:20) zoom in 1 
-\i (01:35:20) setwindow pcb
-\i (01:35:20) zoom in 2305.22 1701.58
-\i (01:35:20) trapsize 5939
-\i (01:35:20) zoom in 1 
-\i (01:35:20) setwindow pcb
-\i (01:35:20) zoom in 2305.22 1701.58
-\i (01:35:20) trapsize 2970
-\i (01:35:21) zoom in 1 
-\i (01:35:21) setwindow pcb
-\i (01:35:21) zoom in 1841.96 1992.60
-\i (01:35:21) trapsize 1485
-\i (01:35:21) zoom in 1 
-\i (01:35:21) setwindow pcb
-\i (01:35:21) zoom in 1841.97 1992.61
-\i (01:35:21) trapsize 742
-\i (01:35:22) zoom in 1 
-\i (01:35:22) setwindow pcb
-\i (01:35:22) zoom in 1743.97 2057.94
-\i (01:35:22) trapsize 371
-\i (01:35:23) zoom out 1 
-\i (01:35:23) setwindow pcb
-\i (01:35:23) zoom out 1720.96 1930.99
-\i (01:35:23) trapsize 742
-\i (01:35:23) zoom out 1 
-\i (01:35:23) setwindow pcb
-\i (01:35:23) zoom out 1720.95 1931.00
-\i (01:35:23) trapsize 1485
-\i (01:35:23) zoom out 1 
-\i (01:35:23) setwindow pcb
-\i (01:35:23) zoom out 1720.96 1930.99
-\i (01:35:23) trapsize 2970
-\i (01:35:23) zoom in 1 
-\i (01:35:23) setwindow pcb
-\i (01:35:23) zoom in -951.65 1604.34
-\i (01:35:23) trapsize 1485
-\i (01:35:24) zoom in 1 
-\i (01:35:24) setwindow pcb
-\i (01:35:24) zoom in -1316.90 1657.80
-\i (01:35:24) trapsize 742
-\i (01:35:24) zoom out 1 
-\i (01:35:24) setwindow pcb
-\i (01:35:24) zoom out -1143.18 1735.01
-\i (01:35:24) trapsize 1485
-\i (01:35:24) zoom out 1 
-\i (01:35:24) setwindow pcb
-\i (01:35:24) zoom out -1143.17 1735.00
-\i (01:35:24) trapsize 2970
-\i (01:35:25) zoom in 1 
-\i (01:35:25) setwindow pcb
-\i (01:35:25) zoom in -1986.53 1099.52
-\i (01:35:25) trapsize 1485
-\i (01:35:25) zoom in 1 
-\i (01:35:25) setwindow pcb
-\i (01:35:25) zoom in -2120.16 1319.27
-\i (01:35:25) trapsize 742
-\i (01:35:25) zoom out 1 
-\i (01:35:25) setwindow pcb
-\i (01:35:25) zoom out -1708.88 1436.57
-\i (01:35:25) trapsize 1485
-\i (01:35:25) zoom out 1 
-\i (01:35:25) setwindow pcb
-\i (01:35:25) zoom out -1708.87 1436.56
-\i (01:35:25) trapsize 2970
-\i (01:35:26) zoom in 1 
-\i (01:35:26) setwindow pcb
-\i (01:35:26) zoom in -2480.96 1317.79
-\i (01:35:26) trapsize 1485
-\i (01:35:26) zoom in 1 
-\i (01:35:26) setwindow pcb
-\i (01:35:26) zoom in -2480.96 1317.79
-\i (01:35:26) trapsize 742
-\i (01:35:27) zoom out 1 
-\i (01:35:27) setwindow pcb
-\i (01:35:27) zoom out -2356.24 1261.37
-\i (01:35:27) trapsize 1485
-\i (01:35:27) zoom out 1 
-\i (01:35:27) setwindow pcb
-\i (01:35:27) zoom out -2356.23 1261.37
-\i (01:35:27) trapsize 2970
-\i (01:35:27) zoom out 1 
-\i (01:35:27) setwindow pcb
-\i (01:35:27) zoom out -2356.23 1261.37
-\i (01:35:27) trapsize 5939
-\i (01:35:27) zoom out 1 
-\i (01:35:27) setwindow pcb
-\i (01:35:27) zoom out -2356.23 1261.37
-\i (01:35:27) trapsize 11878
-\i (01:35:28) zoom in 1 
-\i (01:35:28) setwindow pcb
-\i (01:35:28) zoom in -2356.24 1261.37
-\i (01:35:28) trapsize 5939
-\i (01:35:28) zoom in 1 
-\i (01:35:28) setwindow pcb
-\i (01:35:28) zoom in -2356.23 1261.37
-\i (01:35:28) trapsize 2970
-\i (01:35:28) zoom in 1 
-\i (01:35:28) setwindow pcb
-\i (01:35:28) zoom in -2356.23 1261.37
-\i (01:35:28) trapsize 1485
-\i (01:35:30) setwindow form.vf_vis
-\i (01:35:30) FORM vf_vis 1 drc_colorvisible 0 
-\i (01:35:30) setwindow pcb
-\i (01:35:30) zoom out 1 
-\i (01:35:30) setwindow pcb
-\i (01:35:30) zoom out -2035.52 1644.44
-\i (01:35:30) trapsize 2970
-\i (01:35:30) zoom out 1 
-\i (01:35:30) setwindow pcb
-\i (01:35:30) zoom out -2035.52 1644.45
-\i (01:35:30) trapsize 5939
-\i (01:35:32) setwindow form.vf_vis
-\i (01:35:32) FORM vf_vis 32 drc_colorvisible 0 
-\i (01:35:33) FORM vf_vis 32 etch_colorvisible 0 
-\i (01:35:33) setwindow pcb
-\i (01:35:33) zoom in 1 
-\i (01:35:33) setwindow pcb
-\i (01:35:33) zoom in -4007.30 824.85
-\i (01:35:33) trapsize 2970
-\i (01:35:34) zoom in 1 
-\i (01:35:34) setwindow pcb
-\i (01:35:34) zoom in -2967.96 450.68
-\i (01:35:34) trapsize 1485
-\i (01:35:34) zoom out 1 
-\i (01:35:34) setwindow pcb
-\i (01:35:34) zoom out -3514.35 477.41
-\i (01:35:34) trapsize 2970
-\i (01:35:34) zoom out 1 
-\i (01:35:34) setwindow pcb
-\i (01:35:34) zoom out -3514.35 477.40
-\i (01:35:34) trapsize 5939
-\i (01:35:34) zoom in 1 
-\i (01:35:34) setwindow pcb
-\i (01:35:34) zoom in -2445.31 1736.51
-\i (01:35:34) trapsize 2970
-\i (01:35:35) zoom in 1 
-\i (01:35:35) setwindow pcb
-\i (01:35:35) zoom in -2415.62 1902.81
-\i (01:35:35) trapsize 1485
-\i (01:35:35) zoom in 1 
-\i (01:35:35) setwindow pcb
-\i (01:35:35) zoom in -2427.49 1929.53
-\i (01:35:35) trapsize 742
-\i (01:35:35) zoom out 1 
-\i (01:35:35) setwindow pcb
-\i (01:35:35) zoom out -2476.49 1711.27
-\i (01:35:35) trapsize 1485
-\i (01:35:35) zoom out 1 
-\i (01:35:35) setwindow pcb
-\i (01:35:35) zoom out -2476.49 1681.57
-\i (01:35:35) trapsize 2970
-\i (01:35:35) zoom out 1 
-\i (01:35:35) setwindow pcb
-\i (01:35:35) zoom out -2476.49 1645.94
-\i (01:35:35) trapsize 5939
-\i (01:35:36) zoom in 1 
-\i (01:35:36) setwindow pcb
-\i (01:35:36) zoom in -2690.29 2572.45
-\i (01:35:36) trapsize 2970
-\i (01:35:36) zoom in 1 
-\i (01:35:36) setwindow pcb
-\i (01:35:36) zoom in -2690.29 2572.45
-\i (01:35:36) trapsize 1485
-\i (01:35:36) zoom in 1 
-\i (01:35:36) setwindow pcb
-\i (01:35:36) zoom in -2681.38 2409.13
-\i (01:35:36) trapsize 742
-\i (01:35:37) zoom in 1 
-\i (01:35:37) setwindow pcb
-\i (01:35:37) zoom in -2653.17 2192.35
-\i (01:35:37) trapsize 371
-\i (01:35:37) zoom in 1 
-\i (01:35:37) setwindow pcb
-\i (01:35:37) zoom in -2653.17 2192.35
-\i (01:35:37) trapsize 186
-\i (01:35:37) zoom out 1 
-\i (01:35:37) setwindow pcb
-\i (01:35:37) zoom out -2651.68 2312.99
-\i (01:35:37) trapsize 371
-\i (01:35:37) zoom out 1 
-\i (01:35:37) setwindow pcb
-\i (01:35:37) zoom out -2651.68 2313.00
-\i (01:35:37) trapsize 742
-\i (01:35:37) zoom out 1 
-\i (01:35:37) setwindow pcb
-\i (01:35:37) zoom out -2651.68 2313.00
-\i (01:35:37) trapsize 1485
-\i (01:35:37) zoom out 1 
-\i (01:35:37) setwindow pcb
-\i (01:35:37) zoom out -2651.68 2313.00
-\i (01:35:37) trapsize 2970
-\i (01:35:41) zoom out 1 
-\i (01:35:41) setwindow pcb
-\i (01:35:41) zoom out -3435.65 424.35
-\i (01:35:41) trapsize 5939
-\i (01:35:41) zoom out 1 
-\i (01:35:41) setwindow pcb
-\i (01:35:41) zoom out -3435.64 424.36
-\i (01:35:41) trapsize 11878
-\i (01:35:42) zoom out 1 
-\i (01:35:42) setwindow pcb
-\i (01:35:42) zoom out -3435.64 424.35
-\i (01:35:42) trapsize 23757
-\i (01:35:42) zoom in 1 
-\i (01:35:42) setwindow pcb
-\i (01:35:42) zoom in -3435.65 424.36
-\i (01:35:42) trapsize 11878
-\i (01:35:42) zoom in 1 
-\i (01:35:42) setwindow pcb
-\i (01:35:42) zoom in -3435.64 424.36
-\i (01:35:42) trapsize 5939
-\i (01:35:43) zoom in 1 
-\i (01:35:43) setwindow pcb
-\i (01:35:43) zoom in -2330.96 2740.63
-\i (01:35:43) trapsize 2970
-\i (01:35:43) zoom in 1 
-\i (01:35:43) setwindow pcb
-\i (01:35:43) zoom in -2330.96 2740.63
-\i (01:35:43) trapsize 1485
-\i (01:35:43) zoom out 1 
-\i (01:35:43) setwindow pcb
-\i (01:35:43) zoom out -2158.72 2734.69
-\i (01:35:43) trapsize 2970
-\i (01:35:43) zoom out 1 
-\i (01:35:43) setwindow pcb
-\i (01:35:43) zoom out -2158.72 2734.69
-\i (01:35:43) trapsize 5939
-\i (01:35:43) zoom out 1 
-\i (01:35:43) setwindow pcb
-\i (01:35:43) zoom out -2158.71 2734.70
-\i (01:35:43) trapsize 11878
-\i (01:35:44) zoom in 1 
-\i (01:35:44) setwindow pcb
-\i (01:35:44) zoom in -2182.48 1760.69
-\i (01:35:44) trapsize 5939
-\i (01:35:44) zoom in 1 
-\i (01:35:44) setwindow pcb
-\i (01:35:44) zoom in -2182.47 1760.69
-\i (01:35:44) trapsize 2970
-\i (01:35:44) zoom in 1 
-\i (01:35:44) setwindow pcb
-\i (01:35:44) zoom in -2586.33 2081.40
-\i (01:35:44) trapsize 1485
-\i (01:35:44) zoom in 1 
-\i (01:35:44) setwindow pcb
-\i (01:35:44) zoom in -2586.33 2081.41
-\i (01:35:44) trapsize 742
-\i (01:35:49) zoom out 1 
-\i (01:35:49) setwindow pcb
-\i (01:35:49) zoom out -1716.25 2020.54
-\i (01:35:49) trapsize 1485
-\i (01:35:49) zoom out 1 
-\i (01:35:49) setwindow pcb
-\i (01:35:49) zoom out -1716.24 2020.53
-\i (01:35:49) trapsize 2970
-\i (01:35:49) zoom out 1 
-\i (01:35:49) setwindow pcb
-\i (01:35:49) zoom out -1716.25 2020.54
-\i (01:35:49) trapsize 5939
-\i (01:35:49) zoom out 1 
-\i (01:35:49) setwindow pcb
-\i (01:35:49) zoom out -1716.24 2020.54
-\i (01:35:49) trapsize 11878
-\i (01:35:49) zoom in 1 
-\i (01:35:49) setwindow pcb
-\i (01:35:49) zoom in -2927.83 2329.38
-\i (01:35:49) trapsize 5939
-\i (01:35:49) zoom in 1 
-\i (01:35:49) setwindow pcb
-\i (01:35:49) zoom in -2927.82 2341.26
-\i (01:35:49) trapsize 2970
-\i (01:35:50) zoom in 1 
-\i (01:35:50) setwindow pcb
-\i (01:35:50) zoom in -2541.78 2115.57
-\i (01:35:50) trapsize 1485
-\i (01:35:50) zoom in 1 
-\i (01:35:50) setwindow pcb
-\i (01:35:50) zoom in -2541.78 2118.54
-\i (01:35:50) trapsize 742
-\i (01:35:50) zoom in 1 
-\i (01:35:50) setwindow pcb
-\i (01:35:50) zoom in -2627.90 2296.72
-\i (01:35:50) trapsize 371
-\i (01:35:50) zoom in 1 
-\i (01:35:50) setwindow pcb
-\i (01:35:50) zoom in -2627.89 2296.73
-\i (01:35:50) trapsize 186
-\i (01:35:51) zoom out 1 
-\i (01:35:51) setwindow pcb
-\i (01:35:51) zoom out -2763.75 2261.83
-\i (01:35:51) trapsize 371
-\i (01:35:51) zoom out 1 
-\i (01:35:51) setwindow pcb
-\i (01:35:51) zoom out -2763.75 2261.84
-\i (01:35:51) trapsize 742
-\i (01:35:51) zoom in 1 
-\i (01:35:51) setwindow pcb
-\i (01:35:51) zoom in -2655.36 2312.32
-\i (01:35:51) trapsize 371
-\i (01:35:52) zoom out 1 
-\i (01:35:52) setwindow pcb
-\i (01:35:52) zoom out -2655.35 2312.32
-\i (01:35:52) trapsize 742
-\i (01:35:52) zoom out 1 
-\i (01:35:52) setwindow pcb
-\i (01:35:52) zoom out -2655.36 2312.32
-\i (01:35:52) trapsize 1485
-\i (01:35:52) zoom out 1 
-\i (01:35:52) setwindow pcb
-\i (01:35:52) zoom out -2655.36 2312.33
-\i (01:35:52) trapsize 2970
-\i (01:35:52) zoom in 1 
-\i (01:35:52) setwindow pcb
-\i (01:35:52) zoom in -1681.34 2258.87
-\i (01:35:52) trapsize 1485
-\i (01:35:52) zoom in 1 
-\i (01:35:52) setwindow pcb
-\i (01:35:52) zoom in -1681.34 2258.87
-\i (01:35:52) trapsize 742
-\i (01:35:53) zoom out 1 
-\i (01:35:53) setwindow pcb
-\i (01:35:53) zoom out -1893.66 2221.75
-\i (01:35:53) trapsize 1485
-\i (01:35:53) zoom out 1 
-\i (01:35:53) setwindow pcb
-\i (01:35:53) zoom out -1902.57 2218.78
-\i (01:35:53) trapsize 2970
-\i (01:35:53) zoom out 1 
-\i (01:35:53) setwindow pcb
-\i (01:35:53) zoom out -1902.56 2218.79
-\i (01:35:53) trapsize 5939
-\i (01:35:54) zoom in 1 
-\i (01:35:54) setwindow pcb
-\i (01:35:54) zoom in -477.17 2016.86
-\i (01:35:54) trapsize 2970
-\i (01:35:55) zoom out 1 
-\i (01:35:55) setwindow pcb
-\i (01:35:55) zoom out -928.54 2088.13
-\i (01:35:55) trapsize 5939
-\i (01:35:55) zoom in 1 
-\i (01:35:55) setwindow pcb
-\i (01:35:55) zoom in -1926.31 1826.81
-\i (01:35:55) trapsize 2970
-\i (01:35:56) zoom in 1 
-\i (01:35:56) setwindow pcb
-\i (01:35:56) zoom in -1926.31 1826.81
-\i (01:35:56) trapsize 1485
-\i (01:35:57) zoom out 1 
-\i (01:35:57) setwindow pcb
-\i (01:35:57) zoom out -2104.48 1996.08
-\i (01:35:57) trapsize 2970
-\i (01:35:57) zoom out 1 
-\i (01:35:57) setwindow pcb
-\i (01:35:57) zoom out -2104.48 1996.08
-\i (01:35:57) trapsize 5939
-\i (01:35:57) zoom out 1 
-\i (01:35:57) setwindow pcb
-\i (01:35:57) zoom out -2104.48 1996.09
-\i (01:35:57) trapsize 11878
-\i (01:35:58) zoom in 1 
-\i (01:35:58) setwindow pcb
-\i (01:35:58) zoom in -2152.00 1782.27
-\i (01:35:58) trapsize 5939
-\i (01:35:58) zoom in 1 
-\i (01:35:58) setwindow pcb
-\i (01:35:58) zoom in -2152.00 1782.27
-\i (01:35:58) trapsize 2970
-\i (01:35:58) zoom in 1 
-\i (01:35:58) setwindow pcb
-\i (01:35:58) zoom in -2567.74 2019.83
-\i (01:35:58) trapsize 1485
-\i (01:35:58) prepopup -2404.41 2272.25
-\i (01:35:59) pick grid -2422.23 2236.62
-\t (01:35:59) last pick:  -2422.23 2236.62
-\i (01:36:01) zoom out 1 
-\i (01:36:01) setwindow pcb
-\i (01:36:01) zoom out -803.82 1981.23
-\i (01:36:01) trapsize 2970
-\i (01:36:02) zoom in 1 
-\i (01:36:02) setwindow pcb
-\i (01:36:02) zoom in -2318.30 2040.63
-\i (01:36:02) trapsize 1485
-\i (01:36:02) zoom in 1 
-\i (01:36:02) setwindow pcb
-\i (01:36:02) zoom in -2318.30 2040.63
-\i (01:36:02) trapsize 742
-\i (01:36:02) zoom out 1 
-\i (01:36:02) setwindow pcb
-\i (01:36:02) zoom out -2453.41 1930.76
-\i (01:36:02) trapsize 1485
-\i (01:36:02) zoom out 1 
-\i (01:36:02) setwindow pcb
-\i (01:36:02) zoom out -2453.41 1930.76
-\i (01:36:02) trapsize 2970
-\i (01:36:02) zoom out 1 
-\i (01:36:02) setwindow pcb
-\i (01:36:02) zoom out -2453.41 1930.76
-\i (01:36:02) trapsize 5939
-\i (01:36:03) zoom in 1 
-\i (01:36:03) setwindow pcb
-\i (01:36:03) zoom in -2500.91 2572.19
-\i (01:36:03) trapsize 2970
-\i (01:36:03) zoom in 1 
-\i (01:36:03) setwindow pcb
-\i (01:36:03) zoom in -2500.91 2572.19
-\i (01:36:03) trapsize 1485
-\i (01:36:03) zoom in 1 
-\i (01:36:03) setwindow pcb
-\i (01:36:03) zoom in -2500.91 2572.20
-\i (01:36:03) trapsize 742
-\i (01:36:03) zoom out 1 
-\i (01:36:03) setwindow pcb
-\i (01:36:03) zoom out -2659.78 2572.20
-\i (01:36:03) trapsize 1485
-\i (01:36:03) zoom out 1 
-\i (01:36:03) setwindow pcb
-\i (01:36:03) zoom out -2659.78 2572.20
-\i (01:36:03) trapsize 2970
-\i (01:36:04) zoom in 1 
-\i (01:36:04) setwindow pcb
-\i (01:36:04) zoom in -2606.33 2334.63
-\i (01:36:04) trapsize 1485
-\i (01:36:04) zoom in 1 
-\i (01:36:04) setwindow pcb
-\i (01:36:04) zoom in -2606.32 2334.63
-\i (01:36:04) trapsize 742
-\i (01:36:07) zoom out 1 
-\i (01:36:07) setwindow pcb
-\i (01:36:07) zoom out -2644.92 2254.46
-\i (01:36:07) trapsize 1485
-\i (01:36:07) zoom out 1 
-\i (01:36:07) setwindow pcb
-\i (01:36:07) zoom out -2644.92 2254.46
-\i (01:36:07) trapsize 2970
-\i (01:36:07) zoom out 1 
-\i (01:36:07) setwindow pcb
-\i (01:36:07) zoom out -2644.93 2254.46
-\i (01:36:07) trapsize 5939
-\i (01:36:10) zoom in 1 
-\i (01:36:10) setwindow pcb
-\i (01:36:10) zoom in -1635.27 2408.87
-\i (01:36:10) trapsize 2970
-\i (01:36:10) zoom in 1 
-\i (01:36:10) setwindow pcb
-\i (01:36:10) zoom in -1635.27 2408.87
-\i (01:36:10) trapsize 1485
-\i (01:36:11) zoom out 1 
-\i (01:36:11) setwindow pcb
-\i (01:36:11) zoom out -1638.24 2301.97
-\i (01:36:11) trapsize 2970
-\i (01:36:11) zoom out 1 
-\i (01:36:11) setwindow pcb
-\i (01:36:11) zoom out -1638.24 2301.97
-\i (01:36:11) trapsize 5939
-\i (01:36:11) zoom in 1 
-\i (01:36:11) setwindow pcb
-\i (01:36:11) zoom in -1685.75 1708.05
-\i (01:36:11) trapsize 2970
-\i (01:36:11) zoom in 1 
-\i (01:36:11) setwindow pcb
-\i (01:36:11) zoom in -1685.75 1708.05
-\i (01:36:11) trapsize 1485
-\i (01:36:13) drag_start grid -2021.31 2376.20
-\i (01:36:15) drag_stop -2006.46 2275.24
-\i (01:36:16) drag_start grid -2053.97 2465.29
-\i (01:36:17) drag_stop -1047.29 1811.98
-\i (01:36:17) pick grid -1911.43 2426.68
-\t (01:36:17) last pick:  -1911.43 2426.68
-\i (01:36:18) zoom in 1 
-\i (01:36:18) setwindow pcb
-\i (01:36:18) zoom in -1721.38 2304.93
-\i (01:36:18) trapsize 742
-\i (01:36:18) zoom in 1 
-\i (01:36:18) setwindow pcb
-\i (01:36:18) zoom in -1721.38 2304.93
-\i (01:36:18) trapsize 371
-\i (01:36:19) zoom out 1 
-\i (01:36:19) setwindow pcb
-\i (01:36:19) zoom out -1754.04 2330.91
-\i (01:36:19) trapsize 742
-\i (01:36:20) zoom out 1 
-\i (01:36:20) setwindow pcb
-\i (01:36:20) zoom out -1754.04 2330.92
-\i (01:36:20) trapsize 1485
-\i (01:36:20) zoom out 1 
-\i (01:36:20) setwindow pcb
-\i (01:36:20) zoom out -1754.03 2330.92
-\i (01:36:20) trapsize 2970
-\i (01:36:20) zoom in 1 
-\i (01:36:20) setwindow pcb
-\i (01:36:20) zoom in -1754.04 2330.91
-\i (01:36:20) trapsize 1485
-\i (01:36:20) zoom in 1 
-\i (01:36:20) setwindow pcb
-\i (01:36:20) zoom in -1754.03 2330.92
-\i (01:36:20) trapsize 742
-\i (01:36:21) zoom out 1 
-\i (01:36:21) setwindow pcb
-\i (01:36:21) zoom out -1754.03 2330.92
-\i (01:36:21) trapsize 1485
-\i (01:36:21) zoom out 1 
-\i (01:36:21) setwindow pcb
-\i (01:36:21) zoom out -1754.02 2330.92
-\i (01:36:21) trapsize 2970
-\i (01:36:21) zoom out 1 
-\i (01:36:21) setwindow pcb
-\i (01:36:21) zoom out -1754.03 2330.91
-\i (01:36:21) trapsize 5939
-\i (01:36:22) zoom in 1 
-\i (01:36:22) setwindow pcb
-\i (01:36:22) zoom in -2941.85 2378.43
-\i (01:36:22) trapsize 2970
-\i (01:36:22) zoom in 1 
-\i (01:36:22) setwindow pcb
-\i (01:36:22) zoom in -2941.85 2378.43
-\i (01:36:22) trapsize 1485
-\i (01:36:22) zoom in 1 
-\i (01:36:22) setwindow pcb
-\i (01:36:22) zoom in -2713.19 2402.19
-\i (01:36:22) trapsize 742
-\i (01:36:22) zoom in 1 
-\i (01:36:22) setwindow pcb
-\i (01:36:22) zoom in -2713.19 2402.20
-\i (01:36:22) trapsize 371
-\i (01:36:23) zoom out 1 
-\i (01:36:23) setwindow pcb
-\i (01:36:23) zoom out -2696.11 2330.93
-\i (01:36:23) trapsize 742
-\i (01:36:23) zoom out 1 
-\i (01:36:23) setwindow pcb
-\i (01:36:23) zoom out -2696.11 2330.94
-\i (01:36:23) trapsize 1485
-\i (01:36:23) zoom in 1 
-\i (01:36:23) setwindow pcb
-\i (01:36:23) zoom in -2618.89 2256.69
-\i (01:36:23) trapsize 742
-\i (01:36:23) zoom in 1 
-\i (01:36:23) setwindow pcb
-\i (01:36:23) zoom in -2618.89 2256.70
-\i (01:36:23) trapsize 371
-\i (01:36:24) zoom out 1 
-\i (01:36:24) setwindow pcb
-\i (01:36:24) zoom out -2618.89 2256.70
-\i (01:36:24) trapsize 742
-\i (01:36:24) zoom out 1 
-\i (01:36:24) setwindow pcb
-\i (01:36:24) zoom out -2618.88 2256.71
-\i (01:36:24) trapsize 1485
-\i (01:36:24) zoom out 1 
-\i (01:36:24) setwindow pcb
-\i (01:36:24) zoom out -2618.88 2256.70
-\i (01:36:24) trapsize 2970
-\i (01:36:25) zoom out 1 
-\i (01:36:25) setwindow pcb
-\i (01:36:25) zoom out -3040.57 2114.17
-\i (01:36:25) trapsize 5939
-\i (01:36:25) zoom out 1 
-\i (01:36:25) setwindow pcb
-\i (01:36:25) zoom out -3040.56 2114.17
-\i (01:36:25) trapsize 11878
-\i (01:36:26) zoom in 1 
-\i (01:36:26) setwindow pcb
-\i (01:36:26) zoom in -1543.90 -1021.69
-\i (01:36:26) trapsize 5939
-\i (01:36:28) drag_start grid 3302.43 -3040.99
-\i (01:36:31) drag_stop -3729.50 3171.34
-\i (01:36:31) pick grid -3432.54 3005.04
-\t (01:36:31) last pick:  -3432.54 3005.04
-\i (01:36:32) drag_start grid -3836.41 3278.24
-\i (01:36:34) drag_stop 3860.71 -3171.65
-\i (01:36:34) pick grid -3491.94 -3231.05
-\t (01:36:34) last pick:  -3491.94 -3231.05
-\i (01:36:35) drag_start grid -3610.72 -3112.26
-\i (01:36:39) drag_stop 3444.97 3159.46
-\i (01:36:40) pick grid 3444.97 3159.46
-\t (01:36:40) last pick:  3444.97 3159.46
-\i (01:36:41) drag_start grid 3361.82 2933.77
-\i (01:36:44) drag_stop -3622.60 -3029.12
-\i (01:36:45) pick grid -3503.81 -3017.24
-\t (01:36:45) last pick:  -3503.81 -3017.24
-\i (01:36:46) drag_start grid -3527.57 -3076.63
-\i (01:36:47) drag_stop 3314.31 3195.10
-\i (01:36:47) pick grid 3314.31 3195.10
-\t (01:36:47) last pick:  3314.31 3195.10
-\i (01:36:48) drag_start grid 3433.09 3254.49
-\i (01:36:56) drag_stop -3693.87 -3159.78
-\i (01:37:08) pick grid -1532.02 2862.50
-\t (01:37:08) last pick:  -1532.02 2862.50
-\i (01:37:08) zoom out 1 
-\i (01:37:08) setwindow pcb
-\i (01:37:08) zoom out -1757.71 1627.16
-\i (01:37:08) trapsize 11878
-\i (01:37:08) zoom in 1 
-\i (01:37:08) setwindow pcb
-\i (01:37:08) zoom in -2755.48 2363.62
-\i (01:37:08) trapsize 5939
-\i (01:37:09) drag_start grid -3729.49 3480.18
-\i (01:37:10) roam y 16
-\i (01:37:11) drag_stop 3421.22 -3171.38
-\i (01:37:12) pick grid -3658.22 3373.54
-\t (01:37:12) last pick:  -3658.22 3373.54
-\i (01:37:13) drag_start grid -3777.01 3622.99
-\i (01:37:15) drag_stop 3587.52 -3456.46
-\i (01:37:15) pick grid 3587.52 -3456.46
-\t (01:37:15) last pick:  3587.52 -3456.46
-\i (01:38:15) zoom out 1 
-\i (01:38:15) setwindow pcb
-\i (01:38:15) zoom out -2565.42 1021.65
-\i (01:38:15) trapsize 11878
-\i (01:38:15) zoom in 1 
-\i (01:38:15) setwindow pcb
-\i (01:38:15) zoom in 736.73 -498.77
-\i (01:38:15) trapsize 5939
-\i (01:38:16) drag_start grid -3741.37 3397.30
-\i (01:38:17) drag_stop 3587.52 -3717.78
-\i (01:38:17) pick grid 736.73 -3503.97
-\t (01:38:17) last pick:  736.73 -3503.97
-\i (01:38:19) drag_start grid -3836.40 3373.54
-\i (01:38:20) drag_stop 3718.18 -3230.77
-\i (01:38:21) pick grid 3718.18 -3230.77
-\t (01:38:21) last pick:  3718.18 -3230.77
-\i (01:38:21) drag_start grid 3611.27 -3242.65
-\i (01:38:22) drag_stop -3788.88 3694.26
-\i (01:38:23) pick grid -3788.88 3694.26
-\t (01:38:23) last pick:  -3788.88 3694.26
-\i (01:38:23) pick grid -3788.88 3694.26
-\t (01:38:23) last pick:  -3788.88 3694.26
-\i (01:38:23) drag_start grid -3907.67 3813.04
-\i (01:38:24) drag_stop -1353.84 807.84
-\i (01:38:24) drag_start grid -1223.18 677.18
-\i (01:38:24) drag_stop grid 2874.82 -3515.85
-\i (01:38:25) zoom out 1 
-\i (01:38:25) setwindow pcb
-\i (01:38:25) zoom out 4145.80 -1484.67
-\i (01:38:25) trapsize 11878
-\i (01:38:25) zoom in 1 
-\i (01:38:25) setwindow pcb
-\i (01:38:25) zoom in 1176.23 -1080.80
-\i (01:38:25) trapsize 5939
-\i (01:38:27) pick grid -3646.34 2981.57
-\t (01:38:27) last pick:  -3646.34 2981.57
-\i (01:38:36) exit 
-\t (01:38:36)     Journal end - Sun Nov 29 18:51:00 2026
+\t (00:00:03) allegro 16.6-2015 S060 (v16-6-112ET) Windows 32
+\t (00:00:03)     Journal start - Mon Nov 30 10:09:00 2026
+\t (00:00:03)         Host=D-ASHIK-ITEST User=Ashik-iTest Pid=9752 CPUs=20
+\t (00:00:03) CmdLine= C:\Cadence\SPB_16.6\tools\pcb\bin\allegro.exe
+\t (00:00:03) 
+\t (00:00:06) Opening existing design...
+\d (00:00:06) Design opened: D:/iTest/homeoffice/Test Hardware/KSMT/980K2-260817-1A4-A10/In Progress/980K2-260817_261130-1.brd
+\i (00:00:06) trapsize 11488
+\i (00:00:06) trapsize 11281
+\i (00:00:06) trapsize 11523
+\i (00:00:06) trapsize 11879
+\i (00:00:06) trapsize 11879
+\i (00:00:07) placementedit 
+\i (00:00:13) setwindow form.vf_vis
+\i (00:00:13) FORM vf_vis colorview_list Film: L06_GND 
+\i (00:00:16) FORM vf_vis colorview_list Film: L07_VI 
+\i (00:00:42) setwindow pcb
+\i (00:00:42) zoom in 1 
+\i (00:00:42) setwindow pcb
+\i (00:00:42) zoom in -2197.68 3243.07
+\i (00:00:42) trapsize 5940
+\i (00:00:42) zoom in 1 
+\i (00:00:42) setwindow pcb
+\i (00:00:42) zoom in -2197.68 3243.07
+\i (00:00:42) trapsize 2970
+\i (00:00:42) zoom in 1 
+\i (00:00:42) setwindow pcb
+\i (00:00:42) zoom in -2672.85 1924.46
+\i (00:00:42) trapsize 1485
+\i (00:00:42) zoom in 1 
+\i (00:00:42) setwindow pcb
+\i (00:00:42) zoom in -2690.67 1939.31
+\i (00:00:42) trapsize 742
+\i (00:00:43) add connect 
+\t (00:00:44) Pick first element.
+\i (00:00:44) pick grid -2852.52 2237.78
+\t (00:00:44) last pick:  -2852.52 2237.78
+\t (00:00:44) last pick:  -2862.99 2249.61
+\t (00:00:44) Target Symbol Pin is defined from TOP to BOTTOM.
+\t (00:00:44) last pick:  -2862.99 2249.61
+\i (00:00:44) zoom out 1 
+\i (00:00:44) setwindow pcb
+\i (00:00:44) zoom out -2854.01 2258.57
+\i (00:00:44) trapsize 1485
+\i (00:00:44) zoom out 1 
+\i (00:00:44) setwindow pcb
+\i (00:00:44) zoom out -2854.01 2258.57
+\i (00:00:44) trapsize 2970
+\i (00:00:45) zoom in 1 
+\i (00:00:45) setwindow pcb
+\i (00:00:45) zoom in -2949.04 3161.39
+\i (00:00:45) trapsize 1485
+\i (00:00:45) zoom in 1 
+\i (00:00:45) setwindow pcb
+\i (00:00:45) zoom in -2949.04 3161.39
+\i (00:00:45) trapsize 742
+\i (00:00:45) pick grid -2963.89 3234.16
+\t (00:00:45) last pick:  -2963.89 3234.16
+\t (00:00:45) No DRC errors detected.
+\i (00:00:46) prepopup -2963.89 3234.16
+\i (00:00:46) next 
+\t (00:00:47) Pick first element.
+\i (00:00:47) pick grid -2849.55 2243.71
+\t (00:00:47) last pick:  -2849.55 2243.71
+\t (00:00:47) last pick:  -2862.99 2249.61
+\t (00:00:47) Target Symbol Pin is defined from TOP to BOTTOM.
+\t (00:00:47) last pick:  -2862.99 2249.61
+\i (00:00:50) pick grid -2760.45 2349.14
+\t (00:00:50) last pick:  -2760.45 2349.14
+\t (00:00:50) No DRC errors detected.
+\i (00:00:51) pick grid -2756.00 2415.97
+\t (00:00:51) last pick:  -2756.00 2415.97
+\t (00:00:51) No DRC errors detected.
+\t (00:00:51) last pick:  -2760.45 2411.52
+\i (00:00:51) prepopup -2756.00 2415.97
+\i (00:00:52) next 
+\t (00:00:52) Pick first element.
+\i (00:00:53) pick grid -2757.48 2597.13
+\t (00:00:53) last pick:  -2757.48 2597.13
+\t (00:00:53) last pick:  -2757.48 2597.13
+\i (00:00:54) prepopup -2739.66 3201.49
+\i (00:00:55) cancel 
+\i (00:00:55) placementedit 
+\i (00:01:53) zoom out 1 
+\i (00:01:53) setwindow pcb
+\i (00:01:53) zoom out -2815.40 2478.33
+\i (00:01:53) trapsize 1485
+\i (00:01:53) zoom out 1 
+\i (00:01:53) setwindow pcb
+\i (00:01:53) zoom out -2815.39 2478.33
+\i (00:01:53) trapsize 2970
+\i (00:01:54) add connect 
+\t (00:01:55) Pick first element.
+\i (00:01:55) pick grid -2969.82 3214.86
+\t (00:01:55) last pick:  -2969.82 3214.86
+\t (00:01:55) last pick:  -2963.89 3234.16
+\t (00:01:55) Target Symbol Pin is defined from TOP to BOTTOM.
+\t (00:01:55) last pick:  -2963.89 3234.16
+\i (00:01:56) zoom out 1 
+\i (00:01:56) setwindow pcb
+\i (00:01:56) zoom out -3450.94 3298.02
+\i (00:01:56) trapsize 5940
+\i (00:01:56) zoom in 1 
+\i (00:01:56) setwindow pcb
+\i (00:01:56) zoom in -3736.04 6077.78
+\i (00:01:56) trapsize 2970
+\i (00:01:56) zoom in 1 
+\i (00:01:56) setwindow pcb
+\i (00:01:56) zoom in -3736.04 6077.78
+\i (00:01:56) trapsize 1485
+\i (00:01:57) zoom out 1 
+\i (00:01:57) setwindow pcb
+\i (00:01:57) zoom out -3100.49 5403.63
+\i (00:01:57) trapsize 2970
+\i (00:01:57) zoom out 1 
+\i (00:01:57) setwindow pcb
+\i (00:01:57) zoom out -3100.50 5403.63
+\i (00:01:57) trapsize 5940
+\i (00:01:59) zoom in 1 
+\i (00:01:59) setwindow pcb
+\i (00:01:59) zoom in -760.26 7256.82
+\i (00:01:59) trapsize 2970
+\i (00:01:59) zoom in 1 
+\i (00:01:59) setwindow pcb
+\i (00:01:59) zoom in -760.26 7256.82
+\i (00:01:59) trapsize 1485
+\i (00:01:59) zoom in 1 
+\i (00:01:59) setwindow pcb
+\i (00:01:59) zoom in -760.26 7256.83
+\i (00:01:59) trapsize 742
+\i (00:02:00) pick grid -798.87 7256.83
+\t (00:02:00) last pick:  -798.87 7256.83
+\t (00:02:00) No DRC errors detected.
+\i (00:02:00) prepopup -798.87 7256.83
+\i (00:02:01) next 
+\t (00:02:01) Pick first element.
+\i (00:02:01) zoom out 1 
+\i (00:02:01) setwindow pcb
+\i (00:02:01) zoom out -825.59 7386.02
+\i (00:02:01) trapsize 1485
+\i (00:02:02) zoom in 1 
+\i (00:02:02) setwindow pcb
+\i (00:02:02) zoom in -733.53 7190.01
+\i (00:02:02) trapsize 742
+\i (00:02:02) zoom in 1 
+\i (00:02:02) setwindow pcb
+\i (00:02:02) zoom in -733.53 7190.02
+\i (00:02:02) trapsize 371
+\i (00:02:04) pick grid -737.99 7152.90
+\t (00:02:04) last pick:  -737.99 7152.90
+\t (00:02:04) last pick:  -740.53 7157.33
+\t (00:02:04) Target Symbol Pin is defined from TOP to BOTTOM.
+\t (00:02:04) last pick:  -740.53 7157.33
+\i (00:02:04) mouse_pos -928.80 7105.39
+\i (00:02:04) mouse_pos -871.63 7210.82
+\i (00:02:04) zoom out 1 
+\i (00:02:04) setwindow pcb
+\i (00:02:04) zoom out -827.09 7270.96
+\i (00:02:04) trapsize 742
+\i (00:02:04) zoom out 1 
+\i (00:02:04) setwindow pcb
+\i (00:02:04) zoom out -827.08 7270.95
+\i (00:02:04) trapsize 1485
+\i (00:02:04) mouse_pos -827.09 7270.95
+\i (00:02:04) zoom out 1 
+\i (00:02:04) setwindow pcb
+\i (00:02:04) zoom out -827.09 7270.95
+\i (00:02:04) trapsize 2970
+\i (00:02:05) mouse_pos -928.06 6962.09
+\i (00:02:05) zoom in 1 
+\i (00:02:05) setwindow pcb
+\i (00:02:05) zoom in -2650.58 4877.24
+\i (00:02:05) trapsize 1485
+\i (00:02:05) zoom in 1 
+\i (00:02:05) setwindow pcb
+\i (00:02:05) zoom in -2650.57 4883.19
+\i (00:02:05) trapsize 742
+\i (00:02:06) pick grid -2876.28 5031.69
+\t (00:02:06) last pick:  -2876.28 5031.69
+\t (00:02:06) DRC error(s) created.
+\i (00:02:07) zoom out 1 
+\i (00:02:07) setwindow pcb
+\i (00:02:07) zoom out -2705.51 5440.04
+\i (00:02:07) trapsize 1485
+\i (00:02:07) zoom out 1 
+\i (00:02:07) setwindow pcb
+\i (00:02:07) zoom out -2705.51 5440.05
+\i (00:02:07) trapsize 2970
+\i (00:02:07) mouse_pos -2693.63 5327.19
+\i (00:02:07) mouse_pos -2705.51 4810.43
+\i (00:02:07) zoom in 1 
+\i (00:02:07) setwindow pcb
+\i (00:02:07) zoom in -2747.09 2868.14
+\i (00:02:07) trapsize 1485
+\i (00:02:07) zoom in 1 
+\i (00:02:07) setwindow pcb
+\i (00:02:07) zoom in -2747.09 2868.14
+\i (00:02:07) trapsize 742
+\i (00:02:08) pick grid -2745.60 3190.38
+\t (00:02:08) last pick:  -2745.60 3190.38
+\t (00:02:08) DRC error(s) created.
+\i (00:02:08) zoom out 1 
+\i (00:02:08) setwindow pcb
+\i (00:02:08) zoom out -2738.17 3215.62
+\i (00:02:08) trapsize 1485
+\i (00:02:08) zoom out 1 
+\i (00:02:08) setwindow pcb
+\i (00:02:08) zoom out -2738.18 3215.62
+\i (00:02:08) trapsize 2970
+\i (00:02:09) zoom in 1 
+\i (00:02:09) setwindow pcb
+\i (00:02:09) zoom in -2815.40 2081.14
+\i (00:02:09) trapsize 1485
+\i (00:02:09) zoom in 1 
+\i (00:02:09) setwindow pcb
+\i (00:02:09) zoom in -2815.40 2081.14
+\i (00:02:09) trapsize 742
+\i (00:02:09) mouse_pos -2791.64 2346.94
+\i (00:02:09) mouse_pos -2791.64 2349.91
+\i (00:02:09) zoom in 1 
+\i (00:02:09) setwindow pcb
+\i (00:02:09) zoom in -2793.12 2376.64
+\i (00:02:09) trapsize 371
+\i (00:02:10) pick grid -2740.41 2577.85
+\t (00:02:10) last pick:  -2740.41 2577.85
+\t (00:02:10) DRC error(s) created.
+\t (00:02:10) last pick:  -2745.60 2583.04
+\i (00:02:11) prepopup -2740.41 2577.85
+\i (00:02:11) done 
+\i (00:02:11) placementedit 
+\i (00:02:11) zoom out 1 
+\i (00:02:11) setwindow pcb
+\i (00:02:11) zoom out -2626.81 2453.86
+\i (00:02:11) trapsize 742
+\i (00:02:13) zoom in 1 
+\i (00:02:13) setwindow pcb
+\i (00:02:13) zoom in -2720.36 2578.59
+\i (00:02:13) trapsize 371
+\i (00:02:17) zoom out 1 
+\i (00:02:17) setwindow pcb
+\i (00:02:17) zoom out -2791.63 2410.80
+\i (00:02:17) trapsize 742
+\i (00:02:17) zoom out 1 
+\i (00:02:17) setwindow pcb
+\i (00:02:17) zoom out -2791.63 2410.79
+\i (00:02:17) trapsize 1485
+\i (00:02:17) zoom out 1 
+\i (00:02:17) setwindow pcb
+\i (00:02:17) zoom out -2791.64 2410.80
+\i (00:02:17) trapsize 2970
+\i (00:02:17) zoom out 1 
+\i (00:02:17) setwindow pcb
+\i (00:02:17) zoom out -2791.64 2410.79
+\i (00:02:17) trapsize 5940
+\i (00:02:17) zoom out 1 
+\i (00:02:17) setwindow pcb
+\i (00:02:17) zoom out -2791.63 2410.80
+\i (00:02:17) trapsize 11879
+\i (00:02:21) zoom in 1 
+\i (00:02:21) setwindow pcb
+\i (00:02:21) zoom in -2649.08 2719.66
+\i (00:02:21) trapsize 5940
+\i (00:02:21) zoom in 1 
+\i (00:02:21) setwindow pcb
+\i (00:02:21) zoom in -2649.08 2719.66
+\i (00:02:21) trapsize 2970
+\i (00:02:22) zoom in 1 
+\i (00:02:22) setwindow pcb
+\i (00:02:22) zoom in -2649.08 2719.66
+\i (00:02:22) trapsize 1485
+\i (00:02:51) zoom out 1 
+\i (00:02:51) setwindow pcb
+\i (00:02:51) zoom out -2649.08 2719.67
+\i (00:02:51) trapsize 2970
+\i (00:02:51) zoom out 1 
+\i (00:02:51) setwindow pcb
+\i (00:02:51) zoom out -2649.08 2719.66
+\i (00:02:51) trapsize 5940
+\i (00:02:51) zoom in 1 
+\i (00:02:51) setwindow pcb
+\i (00:02:51) zoom in -2815.39 937.74
+\i (00:02:51) trapsize 2970
+\i (00:02:52) zoom out 1 
+\i (00:02:52) setwindow pcb
+\i (00:02:52) zoom out -2589.67 872.40
+\i (00:02:52) trapsize 5940
+\i (00:02:52) zoom out 1 
+\i (00:02:52) setwindow pcb
+\i (00:02:52) zoom out -2589.68 872.41
+\i (00:02:52) trapsize 11879
+\i (00:02:52) zoom in 1 
+\i (00:02:52) setwindow pcb
+\i (00:02:52) zoom in -2684.71 -268.02
+\i (00:02:52) trapsize 5940
+\i (00:02:52) zoom in 1 
+\i (00:02:52) setwindow pcb
+\i (00:02:52) zoom in -2684.71 -268.02
+\i (00:02:52) trapsize 2970
+\i (00:02:54) zoom in 1 
+\i (00:02:54) setwindow pcb
+\i (00:02:54) zoom in -2963.87 1038.73
+\i (00:02:54) trapsize 1485
+\i (00:02:54) zoom out 1 
+\i (00:02:54) setwindow pcb
+\i (00:02:54) zoom out -2859.92 985.28
+\i (00:02:54) trapsize 2970
+\i (00:02:54) zoom out 1 
+\i (00:02:54) setwindow pcb
+\i (00:02:54) zoom out -2824.28 937.75
+\i (00:02:54) trapsize 5940
+\i (00:02:55) zoom in 1 
+\i (00:02:55) setwindow pcb
+\i (00:02:55) zoom in -2907.44 1591.13
+\i (00:02:55) trapsize 2970
+\i (00:03:03) zoom out 1 
+\i (00:03:03) setwindow pcb
+\i (00:03:03) zoom out -3234.13 -458.08
+\i (00:03:03) trapsize 5940
+\i (00:03:03) zoom out 1 
+\i (00:03:03) setwindow pcb
+\i (00:03:03) zoom out -3234.12 -458.08
+\i (00:03:03) trapsize 11879
+\i (00:03:03) zoom out 1 
+\i (00:03:03) setwindow pcb
+\i (00:03:03) zoom out -3234.12 -458.07
+\i (00:03:03) trapsize 23759
+\i (00:03:04) zoom in 1 
+\i (00:03:04) setwindow pcb
+\i (00:03:04) zoom in -5087.32 1917.82
+\i (00:03:04) trapsize 11879
+\i (00:03:04) zoom in 1 
+\i (00:03:04) setwindow pcb
+\i (00:03:04) zoom in -5087.32 1917.82
+\i (00:03:04) trapsize 5940
+\i (00:03:05) zoom in 1 
+\i (00:03:05) setwindow pcb
+\i (00:03:05) zoom in -3436.07 4436.27
+\i (00:03:05) trapsize 2970
+\i (00:08:08) open 
+\e (00:08:08) Do you want to save the changes you made to 980K2-260817_261130-1.brd?
+\i (00:08:09) fillin no 
+\i (00:08:19) fillin "D:\iTest\homeoffice\Test Hardware\Gen_LB\ChatGPT\Project_Files\DSN_BRD\GEN-LB-20261108-G1.brd"
+\i (00:08:19) cd "D:\iTest\homeoffice\Test Hardware\Gen_LB\ChatGPT\Project_Files\DSN_BRD"
+\t (00:08:19) Opening existing design...
+\i (00:08:19) trapsize 10973
+\t (00:08:19)     Journal end - Mon Nov 30 10:17:17 2026
