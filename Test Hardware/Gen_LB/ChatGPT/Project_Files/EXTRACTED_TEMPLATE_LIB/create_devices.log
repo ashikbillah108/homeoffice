@@ -2,30 +2,54 @@
 (                                                                     )
 (    Create_devices LOG file                                          )
 (                                                                     )
-(    Drawing          : GEN-LB-20261108.brd                           )
+(    Drawing          : GEN-LB-20261130-1.brd                         )
 (    Software Version : 16.6-2015S060                                 )
-(    Date/Time        : Mon Nov 30 10:52:28 2026                      )
+(    Date/Time        : Wed Dec 02 09:38:03 2026                      )
 (                                                                     )
 (---------------------------------------------------------------------)
 
 
 
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g5d201_v93k_.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g5d202_v93k_.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g5d203_v93k_.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g5d204_v93k_.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g5d205_v93k_.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g5d206_v93k_.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g5d207_v93k_.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g5d208_v93k_.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g6d209_v93k_.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g6d210_v93k_.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g6d211_v93k_.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g6d212_v93k_.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g6d213_v93k_.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g6d214_v93k_.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g6d215_v93k_.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g6d216_v93k_.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_csdps_dps32_pg_vg93k_pf_dp.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_csdps_dps32_pg_vg93k_pf__1.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_csdps_dps32_pg_vg93k_pf__2.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_csdps_dps32_pg_vg93k_pf__3.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_csdps_dps32_pg_vg93k_pf__4.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_csdps_dps32_pg_vg93k_pf__5.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_csdps_dps32_pg_vg93k_pf__6.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_csdps_dps32_pg_vg93k_pf__7.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g1d101_v93k_.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g1d102_v93k_.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g1d105_v93k_.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g1d117_v93k_.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g1d118_v93k_.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g1d121_v93k_.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g1d122_v93k_.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hsm_g.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hsm_1.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hsm_2.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hsm_3.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hsm_4.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hsm_5.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hsm_6.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hsm_7.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hsm_8.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hsm_9.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_10.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_11.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_12.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_13.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_14.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_15.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_16.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_17.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_18.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_19.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_20.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_21.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_22.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_23.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_24.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_25.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_26.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_27.txt': written successfully.
@@ -50,35 +74,34 @@ Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTR
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_46.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_47.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_48.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_49.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_50.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_51.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_52.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_53.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_54.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_55.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_56.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/loadboard_connector_base_footpr.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g5d201_v93k_.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g5d202_v93k_.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g5d203_v93k_.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g5d204_v93k_.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g5d205_v93k_.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g5d206_v93k_.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g5d207_v93k_.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g5d208_v93k_.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g6d209_v93k_.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g6d210_v93k_.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g6d211_v93k_.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g6d212_v93k_.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g6d213_v93k_.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g6d214_v93k_.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g6d215_v93k_.txt': written successfully.
+Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g6d216_v93k_.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_dps_pg_vg93k_f_g5dps5_v93k.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_dps_pg_vg93k_f_g6dps6_v93k.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93kmfhole_pg_vg93k_f_fulloutli.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_utl_pg_vg93k_f_g5uti6_v93k.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_utl_pg_vg93k_f_g6uti7_v93k.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/ref-code-pcb_pcb_code_ref-code-.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/short_default_short_small_short.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/ref-code-chip_chip_code_ref-cod.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/01u-25-x-s6_c0603_01u-25-x-s6.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/10u-25-x7r-sa_c1206_10u-25-x7r-.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_csdps_dps32_pg_vg93k_pf_dp.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_csdps_dps32_pg_vg93k_pf__1.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_csdps_a_pg_vg93k_pf_dps32_.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_csdps_dps32_pg_vg93k_pf__2.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_csdps_dps32_pg_vg93k_pf__3.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hsm_g.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hsm_1.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g1d103_v93k_.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g1d104_v93k_.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hsm_2.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hsm_3.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g1d107_v93k_.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g1d108_v93k_.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g2d109_v93k_.txt': written successfully.
@@ -89,12 +112,8 @@ Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTR
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g2d114_v93k_.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g2d115_v93k_.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g2d116_v93k_.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hsm_4.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hsm_5.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g3d119_v93k_.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g3d120_v93k_.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hsm_6.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hsm_7.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g3d123_v93k_.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g3d124_v93k_.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g4d125_v93k_.txt': written successfully.
@@ -113,39 +132,18 @@ Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTR
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g7d222_v93k_.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g7d223_v93k_.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g7d224_v93k_.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g8d225_nd_v9.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hsm_8.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hsm_9.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g8d228_nd_v9.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g8d229_nd_v9.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_10.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g8d231_v93k_.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g8d232_nd_v9.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g1d301_v93k_.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g1d302_v93k_.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_11.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_12.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g1d305_v93k_.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g1d306_v93k_.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_13.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_14.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_15.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_16.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_17.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_18.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_19.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_20.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g3d317_v93k_.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g3d318_v93k_.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_21.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_22.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g3d321_v93k_.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g3d322_v93k_.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_23.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ps1600_hd_pg_vg93k_f_hs_24.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g8d425_nd_v9.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g8d428_nd_v9.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g8d429_nd_v9.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g8d431_v93k_.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_ch_pg_vg93k_f_g8d432_nd_v9.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_dps_pg_vg93k_f_g1dps1_v93k.txt': written successfully.
@@ -154,9 +152,6 @@ Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTR
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_dps_pg_vg93k_f_g4dps4_v93k.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_dps_pg_vg93k_f_g7dps7_v93k.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_dps_pg_vg93k_f_g8dps8_v93k.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/ref-code-socket_socket_code_ref.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/logo_kt_ksmt_logo_kt_ksmt_logo_.txt': written successfully.
-Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/logo_rd_rad_logo_rd_rad_logo_rd.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_utl_pg_vg93k_f_g3uti1_v93k.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_utl_pg_vg93k_f_g1uti2_v93k.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_utl_pg_vg93k_f_g2uti3_v93k.txt': written successfully.
@@ -164,5 +159,5 @@ Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTR
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_utl_pg_vg93k_f_g4uti5_v93k.txt': written successfully.
 Device file 'D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB/v93k_utl_pg_vg93k_f_g7uti8_v93k.txt': written successfully.
 
-  Created device files: 153
+  Created device files: 148
 

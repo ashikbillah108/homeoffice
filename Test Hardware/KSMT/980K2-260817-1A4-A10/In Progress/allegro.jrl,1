@@ -1,1361 +1,346 @@
-\t (00:00:02) allegro 16.6-2015 S060 (v16-6-112ET) Windows 32
-\t (00:00:02)     Journal start - Mon Nov 30 09:55:32 2026
-\t (00:00:02)         Host=D-ASHIK-ITEST User=Ashik-iTest Pid=20732 CPUs=20
-\t (00:00:02) CmdLine= C:\Cadence\SPB_16.6\tools\pcb\bin\allegro.exe
-\t (00:00:02) 
-\t (00:00:05) Opening existing design...
-\d (00:00:05) Design opened: D:/iTest/homeoffice/Test Hardware/KSMT/980K2-260817-1A4-A10/In Progress/980K2-260817_261130.brd
-\i (00:00:05) trapsize 11488
-\i (00:00:05) trapsize 11281
-\i (00:00:05) trapsize 11523
-\i (00:00:05) trapsize 11879
-\i (00:00:05) trapsize 11879
-\i (00:00:06) placementedit 
-\i (00:00:08) cmgr 
-\i (00:00:08) setwindow cmgr
-\i (00:00:08) cm newView ( worksheet 55:Physical "56:Physical Constraint Set" "57:All Layers" "58:All Layers" )
-\i (00:00:08) setwindow pcb
-\i (00:00:08) placementedit 
-\i (00:00:12) setwindow cmgr
-\i (00:00:12) cm newView ( worksheet 55:Physical 61:Net "62:All Layers" "63:All Layers" )
-\i (00:00:18) cm scope Design "980K2-260817_261130"
-\i (00:00:18) cm expand ( row ( "Net Class" "150V" ) )
-\i (00:00:21) cm collapse ( row ( "Net Class" "150V" ) )
-\i (00:01:12) setwindow pcb
-\i (00:01:12) xhilite 
-\i (00:01:12) xNet Sl01_Vi100_1_A_Hs 
-\i (00:01:12) xname_flush 
-\i (00:01:12) trapsize 3683
-\i (00:01:12) setwindow cmgr
-\i (00:01:12) cm expand ( row ( Design "980K2-260817_261130" ) )
-\i (00:01:12) cm expand ( row ( Design "980K2-260817_261130" ) )
-\i (00:01:12) cm expand ( row ( "Net Class" "150V" ) )
-\t (00:01:12) Net "Sl01_Vi100_1_A_Hs" highlighted.
-\i (00:01:12) setwindow pcb
-\i (00:01:12) done 
-\i (00:01:12) placementedit 
-\i (00:01:14) xdehilite 
-\i (00:01:14) xNet Sl01_Vi100_1_A_Hs 
-\i (00:01:14) xname_flush 
-\t (00:01:14) Net "Sl01_Vi100_1_A_Hs" dehighlighted.
-\i (00:01:14) done 
-\i (00:01:14) placementedit 
-\i (00:01:43) setwindow cmgr
-\i (00:01:43) cm exit
-\i (00:01:47) setwindow pcb
-\i (00:01:47) rats net 
-\i (00:01:51) xNet Sl01_Vi100_1_A_Hf 
-\i (00:01:51) xname_flush 
-\i (00:01:51) trapsize 3683
-\t (00:01:51) Ratsnest shown for net SL01_VI100_1_A_HF
-\i (00:01:52) xNet Sl01_Vi100_1_A_Hs 
-\i (00:01:52) xname_flush 
-\i (00:01:52) trapsize 3683
-\t (00:01:52) Ratsnest shown for net SL01_VI100_1_A_HS
-\i (00:01:57) xNet Sl02_Vi100_1_A_Hf 
-\i (00:01:57) xname_flush 
-\i (00:01:57) trapsize 4934
-\t (00:01:57) Ratsnest shown for net SL02_VI100_1_A_HF
-\i (00:01:58) xNet Sl02_Vi100_1_A_Hs 
-\i (00:01:58) xname_flush 
-\i (00:01:58) trapsize 4934
-\t (00:01:58) Ratsnest shown for net SL02_VI100_1_A_HS
-\i (00:02:00) zoom out 1 
-\i (00:02:00) setwindow pcb
-\i (00:02:00) zoom out -3657.12 -5840.00
-\i (00:02:00) trapsize 9869
-\i (00:02:00) zoom out 1 
-\i (00:02:00) setwindow pcb
-\i (00:02:00) zoom out -3657.13 -5840.01
-\i (00:02:00) trapsize 19738
-\i (00:02:00) zoom in 1 
-\i (00:02:00) setwindow pcb
-\i (00:02:00) zoom in -3183.42 -5958.43
-\i (00:02:00) trapsize 9869
-\i (00:02:01) zoom in 1 
-\i (00:02:01) setwindow pcb
-\i (00:02:01) zoom in -3282.10 -8109.82
-\i (00:02:01) trapsize 4934
+\t (00:00:03) allegro 16.6-2015 S060 (v16-6-112ET) Windows 32
+\t (00:00:03)     Journal start - Mon Nov 30 10:09:00 2026
+\t (00:00:03)         Host=D-ASHIK-ITEST User=Ashik-iTest Pid=9752 CPUs=20
+\t (00:00:03) CmdLine= C:\Cadence\SPB_16.6\tools\pcb\bin\allegro.exe
+\t (00:00:03) 
+\t (00:00:06) Opening existing design...
+\d (00:00:06) Design opened: D:/iTest/homeoffice/Test Hardware/KSMT/980K2-260817-1A4-A10/In Progress/980K2-260817_261130-1.brd
+\i (00:00:06) trapsize 11488
+\i (00:00:06) trapsize 11281
+\i (00:00:06) trapsize 11523
+\i (00:00:06) trapsize 11879
+\i (00:00:06) trapsize 11879
+\i (00:00:07) placementedit 
+\i (00:00:13) setwindow form.vf_vis
+\i (00:00:13) FORM vf_vis colorview_list Film: L06_GND 
+\i (00:00:16) FORM vf_vis colorview_list Film: L07_VI 
+\i (00:00:42) setwindow pcb
+\i (00:00:42) zoom in 1 
+\i (00:00:42) setwindow pcb
+\i (00:00:42) zoom in -2197.68 3243.07
+\i (00:00:42) trapsize 5940
+\i (00:00:42) zoom in 1 
+\i (00:00:42) setwindow pcb
+\i (00:00:42) zoom in -2197.68 3243.07
+\i (00:00:42) trapsize 2970
+\i (00:00:42) zoom in 1 
+\i (00:00:42) setwindow pcb
+\i (00:00:42) zoom in -2672.85 1924.46
+\i (00:00:42) trapsize 1485
+\i (00:00:42) zoom in 1 
+\i (00:00:42) setwindow pcb
+\i (00:00:42) zoom in -2690.67 1939.31
+\i (00:00:42) trapsize 742
+\i (00:00:43) add connect 
+\t (00:00:44) Pick first element.
+\i (00:00:44) pick grid -2852.52 2237.78
+\t (00:00:44) last pick:  -2852.52 2237.78
+\t (00:00:44) last pick:  -2862.99 2249.61
+\t (00:00:44) Target Symbol Pin is defined from TOP to BOTTOM.
+\t (00:00:44) last pick:  -2862.99 2249.61
+\i (00:00:44) zoom out 1 
+\i (00:00:44) setwindow pcb
+\i (00:00:44) zoom out -2854.01 2258.57
+\i (00:00:44) trapsize 1485
+\i (00:00:44) zoom out 1 
+\i (00:00:44) setwindow pcb
+\i (00:00:44) zoom out -2854.01 2258.57
+\i (00:00:44) trapsize 2970
+\i (00:00:45) zoom in 1 
+\i (00:00:45) setwindow pcb
+\i (00:00:45) zoom in -2949.04 3161.39
+\i (00:00:45) trapsize 1485
+\i (00:00:45) zoom in 1 
+\i (00:00:45) setwindow pcb
+\i (00:00:45) zoom in -2949.04 3161.39
+\i (00:00:45) trapsize 742
+\i (00:00:45) pick grid -2963.89 3234.16
+\t (00:00:45) last pick:  -2963.89 3234.16
+\t (00:00:45) No DRC errors detected.
+\i (00:00:46) prepopup -2963.89 3234.16
+\i (00:00:46) next 
+\t (00:00:47) Pick first element.
+\i (00:00:47) pick grid -2849.55 2243.71
+\t (00:00:47) last pick:  -2849.55 2243.71
+\t (00:00:47) last pick:  -2862.99 2249.61
+\t (00:00:47) Target Symbol Pin is defined from TOP to BOTTOM.
+\t (00:00:47) last pick:  -2862.99 2249.61
+\i (00:00:50) pick grid -2760.45 2349.14
+\t (00:00:50) last pick:  -2760.45 2349.14
+\t (00:00:50) No DRC errors detected.
+\i (00:00:51) pick grid -2756.00 2415.97
+\t (00:00:51) last pick:  -2756.00 2415.97
+\t (00:00:51) No DRC errors detected.
+\t (00:00:51) last pick:  -2760.45 2411.52
+\i (00:00:51) prepopup -2756.00 2415.97
+\i (00:00:52) next 
+\t (00:00:52) Pick first element.
+\i (00:00:53) pick grid -2757.48 2597.13
+\t (00:00:53) last pick:  -2757.48 2597.13
+\t (00:00:53) last pick:  -2757.48 2597.13
+\i (00:00:54) prepopup -2739.66 3201.49
+\i (00:00:55) cancel 
+\i (00:00:55) placementedit 
+\i (00:01:53) zoom out 1 
+\i (00:01:53) setwindow pcb
+\i (00:01:53) zoom out -2815.40 2478.33
+\i (00:01:53) trapsize 1485
+\i (00:01:53) zoom out 1 
+\i (00:01:53) setwindow pcb
+\i (00:01:53) zoom out -2815.39 2478.33
+\i (00:01:53) trapsize 2970
+\i (00:01:54) add connect 
+\t (00:01:55) Pick first element.
+\i (00:01:55) pick grid -2969.82 3214.86
+\t (00:01:55) last pick:  -2969.82 3214.86
+\t (00:01:55) last pick:  -2963.89 3234.16
+\t (00:01:55) Target Symbol Pin is defined from TOP to BOTTOM.
+\t (00:01:55) last pick:  -2963.89 3234.16
+\i (00:01:56) zoom out 1 
+\i (00:01:56) setwindow pcb
+\i (00:01:56) zoom out -3450.94 3298.02
+\i (00:01:56) trapsize 5940
+\i (00:01:56) zoom in 1 
+\i (00:01:56) setwindow pcb
+\i (00:01:56) zoom in -3736.04 6077.78
+\i (00:01:56) trapsize 2970
+\i (00:01:56) zoom in 1 
+\i (00:01:56) setwindow pcb
+\i (00:01:56) zoom in -3736.04 6077.78
+\i (00:01:56) trapsize 1485
+\i (00:01:57) zoom out 1 
+\i (00:01:57) setwindow pcb
+\i (00:01:57) zoom out -3100.49 5403.63
+\i (00:01:57) trapsize 2970
+\i (00:01:57) zoom out 1 
+\i (00:01:57) setwindow pcb
+\i (00:01:57) zoom out -3100.50 5403.63
+\i (00:01:57) trapsize 5940
+\i (00:01:59) zoom in 1 
+\i (00:01:59) setwindow pcb
+\i (00:01:59) zoom in -760.26 7256.82
+\i (00:01:59) trapsize 2970
+\i (00:01:59) zoom in 1 
+\i (00:01:59) setwindow pcb
+\i (00:01:59) zoom in -760.26 7256.82
+\i (00:01:59) trapsize 1485
+\i (00:01:59) zoom in 1 
+\i (00:01:59) setwindow pcb
+\i (00:01:59) zoom in -760.26 7256.83
+\i (00:01:59) trapsize 742
+\i (00:02:00) pick grid -798.87 7256.83
+\t (00:02:00) last pick:  -798.87 7256.83
+\t (00:02:00) No DRC errors detected.
+\i (00:02:00) prepopup -798.87 7256.83
+\i (00:02:01) next 
+\t (00:02:01) Pick first element.
 \i (00:02:01) zoom out 1 
 \i (00:02:01) setwindow pcb
-\i (00:02:01) zoom out -3361.05 -6590.03
-\i (00:02:01) trapsize 9869
-\i (00:02:01) zoom out 1 
-\i (00:02:01) setwindow pcb
-\i (00:02:01) zoom out -3479.48 -6728.19
-\i (00:02:01) trapsize 19738
+\i (00:02:01) zoom out -825.59 7386.02
+\i (00:02:01) trapsize 1485
 \i (00:02:02) zoom in 1 
 \i (00:02:02) setwindow pcb
-\i (00:02:02) zoom in -3084.73 -491.13
-\i (00:02:02) trapsize 9869
+\i (00:02:02) zoom in -733.53 7190.01
+\i (00:02:02) trapsize 742
 \i (00:02:02) zoom in 1 
 \i (00:02:02) setwindow pcb
-\i (00:02:02) zoom in -2847.87 -76.64
-\i (00:02:02) trapsize 4934
-\i (00:02:03) zoom out 1 
-\i (00:02:03) setwindow pcb
-\i (00:02:03) zoom out -3005.77 -303.62
-\i (00:02:03) trapsize 9869
-\i (00:02:03) zoom out 1 
-\i (00:02:03) setwindow pcb
-\i (00:02:03) zoom out -3222.89 -639.16
-\i (00:02:03) trapsize 19738
-\i (00:02:03) zoom in 1 
-\i (00:02:03) setwindow pcb
-\i (00:02:03) zoom in -1643.88 2360.94
-\i (00:02:03) trapsize 9869
+\i (00:02:02) zoom in -733.53 7190.02
+\i (00:02:02) trapsize 371
+\i (00:02:04) pick grid -737.99 7152.90
+\t (00:02:04) last pick:  -737.99 7152.90
+\t (00:02:04) last pick:  -740.53 7157.33
+\t (00:02:04) Target Symbol Pin is defined from TOP to BOTTOM.
+\t (00:02:04) last pick:  -740.53 7157.33
+\i (00:02:04) mouse_pos -928.80 7105.39
+\i (00:02:04) mouse_pos -871.63 7210.82
 \i (00:02:04) zoom out 1 
 \i (00:02:04) setwindow pcb
-\i (00:02:04) zoom out -4900.57 939.84
-\i (00:02:04) trapsize 19738
+\i (00:02:04) zoom out -827.09 7270.96
+\i (00:02:04) trapsize 742
 \i (00:02:04) zoom out 1 
 \i (00:02:04) setwindow pcb
-\i (00:02:04) zoom out -4900.56 939.84
-\i (00:02:04) trapsize 39475
+\i (00:02:04) zoom out -827.08 7270.95
+\i (00:02:04) trapsize 1485
+\i (00:02:04) mouse_pos -827.09 7270.95
+\i (00:02:04) zoom out 1 
+\i (00:02:04) setwindow pcb
+\i (00:02:04) zoom out -827.09 7270.95
+\i (00:02:04) trapsize 2970
+\i (00:02:05) mouse_pos -928.06 6962.09
 \i (00:02:05) zoom in 1 
 \i (00:02:05) setwindow pcb
-\i (00:02:05) zoom in 2994.44 1966.18
-\i (00:02:05) trapsize 19738
+\i (00:02:05) zoom in -2650.58 4877.24
+\i (00:02:05) trapsize 1485
 \i (00:02:05) zoom in 1 
 \i (00:02:05) setwindow pcb
-\i (00:02:05) zoom in 2994.44 1966.18
-\i (00:02:05) trapsize 9869
-\i (00:02:05) zoom in 1 
-\i (00:02:05) setwindow pcb
-\i (00:02:05) zoom in -2867.60 999.05
-\i (00:02:05) trapsize 4934
-\i (00:02:06) zoom out 1 
-\i (00:02:06) setwindow pcb
-\i (00:02:06) zoom out -2739.30 1719.47
-\i (00:02:06) trapsize 9869
-\i (00:02:06) zoom out 1 
-\i (00:02:06) setwindow pcb
-\i (00:02:06) zoom out -2739.31 1719.47
-\i (00:02:06) trapsize 19738
-\i (00:02:06) zoom in 1 
-\i (00:02:06) setwindow pcb
-\i (00:02:06) zoom in -2976.16 2745.81
-\i (00:02:06) trapsize 9869
-\i (00:02:07) zoom in 1 
-\i (00:02:07) setwindow pcb
-\i (00:02:07) zoom in -2680.09 1877.36
-\i (00:02:07) trapsize 4934
+\i (00:02:05) zoom in -2650.57 4883.19
+\i (00:02:05) trapsize 742
+\i (00:02:06) pick grid -2876.28 5031.69
+\t (00:02:06) last pick:  -2876.28 5031.69
+\t (00:02:06) DRC error(s) created.
 \i (00:02:07) zoom out 1 
 \i (00:02:07) setwindow pcb
-\i (00:02:07) zoom out -2680.09 1877.36
-\i (00:02:07) trapsize 9869
-\i (00:02:12) zoom in 1 
-\i (00:02:12) setwindow pcb
-\i (00:02:12) zoom in -2680.08 1877.36
-\i (00:02:12) trapsize 4934
-\i (00:03:06) zoom out 1 
-\i (00:03:06) setwindow pcb
-\i (00:03:06) zoom out -1239.24 1798.41
-\i (00:03:06) trapsize 9869
-\i (00:03:06) zoom out 1 
-\i (00:03:06) setwindow pcb
-\i (00:03:06) zoom out -1239.23 1798.41
-\i (00:03:06) trapsize 19738
-\i (00:03:06) zoom in 1 
-\i (00:03:06) setwindow pcb
-\i (00:03:06) zoom in -4120.92 -8346.67
-\i (00:03:06) trapsize 9869
-\i (00:03:07) zoom out 1 
-\i (00:03:07) setwindow pcb
-\i (00:03:07) zoom out -2936.66 -9254.60
-\i (00:03:07) trapsize 19738
-\i (00:03:08) zoom in 1 
-\i (00:03:08) setwindow pcb
-\i (00:03:08) zoom in -3015.61 2469.49
-\i (00:03:08) trapsize 9869
-\i (00:03:08) zoom in 1 
-\i (00:03:08) setwindow pcb
-\i (00:03:08) zoom in -2995.87 2469.50
-\i (00:03:08) trapsize 4934
-\i (00:03:08) zoom in 1 
-\i (00:03:08) setwindow pcb
-\i (00:03:08) zoom in -2818.23 2133.96
-\i (00:03:08) trapsize 2467
-\i (00:03:10) zoom in 1 
-\i (00:03:10) setwindow pcb
-\i (00:03:10) zoom in -2936.65 2050.08
-\i (00:03:10) trapsize 1234
-\i (00:03:10) zoom in 1 
-\i (00:03:10) setwindow pcb
-\i (00:03:10) zoom in -2936.65 2050.08
-\i (00:03:10) trapsize 617
-\i (00:03:10) zoom in 1 
-\i (00:03:10) setwindow pcb
-\i (00:03:10) zoom in -2990.93 2088.32
-\i (00:03:10) trapsize 308
-\i (00:03:13) zoom out 1 
-\i (00:03:13) setwindow pcb
-\i (00:03:13) zoom out -2990.92 2088.32
-\i (00:03:13) trapsize 617
-\i (00:03:13) zoom out 1 
-\i (00:03:13) setwindow pcb
-\i (00:03:13) zoom out -2990.93 2088.32
-\i (00:03:13) trapsize 1234
-\i (00:03:13) zoom out 1 
-\i (00:03:13) setwindow pcb
-\i (00:03:13) zoom out -2990.92 2088.33
-\i (00:03:13) trapsize 2467
-\i (00:03:13) zoom out 1 
-\i (00:03:13) setwindow pcb
-\i (00:03:13) zoom out -2990.92 2088.33
-\i (00:03:13) trapsize 4934
-\i (00:03:13) zoom out 1 
-\i (00:03:13) setwindow pcb
-\i (00:03:13) zoom out -2990.92 2088.32
-\i (00:03:13) trapsize 9869
-\i (00:03:15) zoom in 1 
-\i (00:03:15) setwindow pcb
-\i (00:03:15) zoom in -2990.92 2088.33
-\i (00:03:15) trapsize 4934
-\i (00:03:15) zoom in 1 
-\i (00:03:15) setwindow pcb
-\i (00:03:15) zoom in -2990.92 2088.33
-\i (00:03:15) trapsize 2467
-\i (00:03:15) zoom in 1 
-\i (00:03:15) setwindow pcb
-\i (00:03:15) zoom in -2990.92 2088.34
-\i (00:03:15) trapsize 1234
-\i (00:03:16) zoom out 1 
-\i (00:03:16) setwindow pcb
-\i (00:03:16) zoom out -2990.92 2088.34
-\i (00:03:16) trapsize 2467
-\i (00:03:16) zoom out 1 
-\i (00:03:16) setwindow pcb
-\i (00:03:16) zoom out -2990.92 2088.34
-\i (00:03:16) trapsize 4934
-\i (00:03:16) zoom in 1 
-\i (00:03:16) setwindow pcb
-\i (00:03:16) zoom in -2990.92 2088.33
-\i (00:03:16) trapsize 2467
-\i (00:03:16) zoom in 1 
-\i (00:03:16) setwindow pcb
-\i (00:03:16) zoom in -2990.92 2088.34
-\i (00:03:16) trapsize 1234
-\i (00:03:18) zoom out 1 
-\i (00:03:18) setwindow pcb
-\i (00:03:18) zoom out -2852.76 2068.60
-\i (00:03:18) trapsize 2467
-\i (00:03:18) zoom out 1 
-\i (00:03:18) setwindow pcb
-\i (00:03:18) zoom out -2852.76 2068.60
-\i (00:03:18) trapsize 4934
-\i (00:03:18) zoom out 1 
-\i (00:03:18) setwindow pcb
-\i (00:03:18) zoom out -4372.54 2660.73
-\i (00:03:18) trapsize 9869
-\i (00:03:19) zoom in 1 
-\i (00:03:19) setwindow pcb
-\i (00:03:19) zoom in -4115.94 7614.83
-\i (00:03:19) trapsize 4934
-\i (00:03:19) zoom in 1 
-\i (00:03:19) setwindow pcb
-\i (00:03:19) zoom in -4115.94 7614.83
-\i (00:03:19) trapsize 2467
-\i (00:03:19) zoom in 1 
-\i (00:03:19) setwindow pcb
-\i (00:03:19) zoom in -4323.18 7264.49
-\i (00:03:19) trapsize 1234
-\i (00:03:20) zoom in 1 
-\i (00:03:20) setwindow pcb
-\i (00:03:20) zoom in -4323.18 7264.49
-\i (00:03:20) trapsize 617
-\i (00:03:20) zoom out 1 
-\i (00:03:20) setwindow pcb
-\i (00:03:20) zoom out -4281.24 7300.27
-\i (00:03:20) trapsize 1234
-\i (00:03:20) zoom out 1 
-\i (00:03:20) setwindow pcb
-\i (00:03:20) zoom out -4281.24 7300.27
-\i (00:03:20) trapsize 2467
-\i (00:03:20) zoom out 1 
-\i (00:03:20) setwindow pcb
-\i (00:03:20) zoom out -4281.24 7300.28
-\i (00:03:20) trapsize 4934
-\i (00:03:20) zoom out 1 
-\i (00:03:20) setwindow pcb
-\i (00:03:20) zoom out -4281.23 7300.27
-\i (00:03:20) trapsize 9869
-\i (00:03:21) zoom in 1 
-\i (00:03:21) setwindow pcb
-\i (00:03:21) zoom in -3787.80 2938.30
-\i (00:03:21) trapsize 4934
-\i (00:03:21) zoom in 1 
-\i (00:03:21) setwindow pcb
-\i (00:03:21) zoom in -3787.79 2938.30
-\i (00:03:21) trapsize 2467
-\i (00:03:21) zoom out 1 
-\i (00:03:21) setwindow pcb
-\i (00:03:21) zoom out -3200.60 1660.30
-\i (00:03:21) trapsize 4934
-\i (00:03:21) zoom out 1 
-\i (00:03:21) setwindow pcb
-\i (00:03:21) zoom out -3200.59 1660.30
-\i (00:03:21) trapsize 9869
-\i (00:03:21) zoom out 1 
-\i (00:03:21) setwindow pcb
-\i (00:03:21) zoom out -3200.60 1660.30
-\i (00:03:21) trapsize 19737
-\i (00:03:22) zoom in 1 
-\i (00:03:22) setwindow pcb
-\i (00:03:22) zoom in -3990.10 2094.53
-\i (00:03:22) trapsize 9869
-\i (00:03:22) zoom in 1 
-\i (00:03:22) setwindow pcb
-\i (00:03:22) zoom in -3990.10 1916.90
-\i (00:03:22) trapsize 4934
-\i (00:03:24) drag_start grid -5963.85 5301.87
-\i (00:03:26) drag_stop -3792.72 5282.14
-\i (00:03:28) zoom in 1 
-\i (00:03:28) setwindow pcb
-\i (00:03:28) zoom in -4236.82 7502.60
-\i (00:03:28) trapsize 2467
-\i (00:03:28) zoom in 1 
-\i (00:03:28) setwindow pcb
-\i (00:03:28) zoom in -4236.81 7502.60
-\i (00:03:28) trapsize 1234
-\i (00:03:29) zoom out 1 
-\i (00:03:29) setwindow pcb
-\i (00:03:29) zoom out -4305.89 7342.24
-\i (00:03:29) trapsize 2467
-\i (00:03:29) zoom out 1 
-\i (00:03:29) setwindow pcb
-\i (00:03:29) zoom out -4305.89 7342.24
-\i (00:03:29) trapsize 4934
-\i (00:03:30) zoom in 1 
-\i (00:03:30) setwindow pcb
-\i (00:03:30) zoom in -2944.00 1717.06
-\i (00:03:30) trapsize 2467
-\i (00:03:30) zoom out 1 
-\i (00:03:30) setwindow pcb
-\i (00:03:30) zoom out -2840.37 2062.46
-\i (00:03:30) trapsize 4934
-\i (00:03:31) zoom in 1 
-\i (00:03:31) setwindow pcb
-\i (00:03:31) zoom in -2761.42 1401.26
-\i (00:03:31) trapsize 2467
-\i (00:03:35) assign color 
-\i (00:03:37) setwindow form.mini
-\i (00:03:37) FORM mini color_choose  
-\i (00:03:45) cvf_chooser -1 
-\i (00:03:46) setwindow pcb
-\i (00:03:46) zoom out 1 
-\i (00:03:46) setwindow pcb
-\i (00:03:46) zoom out -2366.67 1850.29
-\i (00:03:46) trapsize 4934
-\i (00:03:46) zoom out 1 
-\i (00:03:46) setwindow pcb
-\i (00:03:46) zoom out -2366.67 1850.29
-\i (00:03:46) trapsize 9869
-\i (00:03:46) zoom in 1 
-\i (00:03:46) setwindow pcb
-\i (00:03:46) zoom in -4340.41 7080.71
-\i (00:03:46) trapsize 4934
-\i (00:03:46) zoom in 1 
-\i (00:03:46) setwindow pcb
-\i (00:03:46) zoom in -4340.41 7080.71
-\i (00:03:46) trapsize 2467
-\i (00:03:49) zoom in 1 
-\i (00:03:49) setwindow pcb
-\i (00:03:49) zoom in -4212.11 7253.42
-\i (00:03:49) trapsize 1234
-\i (00:03:50) zoom out 1 
-\i (00:03:50) setwindow pcb
-\i (00:03:50) zoom out -4212.11 7253.42
-\i (00:03:50) trapsize 2467
-\i (00:03:51) zoom in 1 
-\i (00:03:51) setwindow pcb
-\i (00:03:51) zoom in -4226.90 7243.56
-\i (00:03:51) trapsize 1234
-\i (00:03:52) zoom out 1 
-\i (00:03:52) setwindow pcb
-\i (00:03:52) zoom out -4256.51 7544.55
-\i (00:03:52) trapsize 2467
-\i (00:03:52) zoom out 1 
-\i (00:03:52) setwindow pcb
-\i (00:03:52) zoom out -4256.50 7544.56
-\i (00:03:52) trapsize 4934
-\i (00:03:59) zoom in 1 
-\i (00:03:59) setwindow pcb
-\i (00:03:59) zoom in -3901.22 7228.77
-\i (00:03:59) trapsize 2467
-\i (00:03:59) zoom in 1 
-\i (00:03:59) setwindow pcb
-\i (00:03:59) zoom in -3901.22 7228.77
-\i (00:03:59) trapsize 1234
-\i (00:04:04) zoom out 1 
-\i (00:04:04) setwindow pcb
-\i (00:04:04) zoom out -3856.81 7130.09
-\i (00:04:04) trapsize 2467
-\i (00:04:05) zoom out 1 
-\i (00:04:05) setwindow pcb
-\i (00:04:05) zoom out -3856.80 7130.09
-\i (00:04:05) trapsize 4934
-\i (00:04:05) zoom out 1 
-\i (00:04:05) setwindow pcb
-\i (00:04:05) zoom out -3856.80 7130.09
-\i (00:04:05) trapsize 9869
-\i (00:04:05) zoom in 1 
-\i (00:04:06) setwindow pcb
-\i (00:04:06) zoom in -2455.44 1110.16
-\i (00:04:06) trapsize 4934
-\i (00:04:06) zoom out 1 
-\i (00:04:06) setwindow pcb
-\i (00:04:06) zoom out -3600.21 3162.86
-\i (00:04:06) trapsize 9869
-\i (00:04:06) zoom out 1 
-\i (00:04:06) setwindow pcb
-\i (00:04:06) zoom out -3600.22 3162.86
-\i (00:04:06) trapsize 19737
-\i (00:04:06) zoom in 1 
-\i (00:04:06) setwindow pcb
-\i (00:04:06) zoom in -1508.05 -192.51
-\i (00:04:06) trapsize 9869
-\i (00:04:07) zoom in 1 
-\i (00:04:07) setwindow pcb
-\i (00:04:07) zoom in -3323.90 2156.25
-\i (00:04:07) trapsize 4934
-\i (00:04:12) zoom out 1 
-\i (00:04:12) setwindow pcb
-\i (00:04:12) zoom out -3323.89 2156.26
-\i (00:04:12) trapsize 9869
-\i (00:04:12) zoom out 1 
-\i (00:04:12) setwindow pcb
-\i (00:04:12) zoom out -3323.90 2156.25
-\i (00:04:12) trapsize 19737
-\i (00:04:13) zoom in 1 
-\i (00:04:13) setwindow pcb
-\i (00:04:13) zoom in -3323.90 2156.26
-\i (00:04:13) trapsize 9869
-\i (00:04:19) prepopup -7449.03 7820.91
-\i (00:04:20) cancel 
-\i (00:04:20) placementedit 
-\i (00:04:21) cmgr 
-\i (00:04:21) setwindow cmgr
-\i (00:04:21) cm newView ( worksheet 55:Physical "56:Physical Constraint Set" "57:All Layers" "58:All Layers" )
-\i (00:04:21) setwindow pcb
-\i (00:04:21) placementedit 
-\i (00:04:24) setwindow cmgr
-\i (00:04:24) cm newView ( worksheet 55:Physical 61:Net "62:All Layers" "63:All Layers" )
-\i (00:04:28) cm scope Design "980K2-260817_261130"
-\i (00:04:28) cm expand ( row ( "Net Class" "25MIL" ) )
-\i (00:04:33) cm collapse ( row ( "Net Class" "25MIL" ) )
-\i (00:04:33) cm expand ( row ( "Net Class" "25MIL" ) )
-\i (00:04:33) cm startTransaction ( System "System" ) ( System "System" ) TS_XPROBE
-\i (00:04:33) cm commitTransaction ( System "System" ) ( System "System" ) TS_XPROBE
-\i (00:04:37) cm setColumnFilter ( column 55:Physical 61:Net "62:All Layers" "63:All Layers" 0:Objects 0:Name ) *HS*
-\i (00:04:52) cm startTransaction ( Design "980K2-260817_261130" ) ( "Net Class" "25MIL" ) TS_PERF
-\i (00:04:52) cm remove ( Net "SL01_VI100_2_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_2_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_3_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_3_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_4_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_4_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_5_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_6_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_6_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_7_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_7_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_8_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_8_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_9_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_9_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_10_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_10_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_11_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_11_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_12_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_12_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_13_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_13_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_14_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_14_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_15_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_15_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_16_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_16_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_18_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_18_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_19_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_19_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_20_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_20_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_21_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_22_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_22_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_23_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_23_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_24_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_24_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_25_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_25_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_26_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_26_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_27_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_27_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_28_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_28_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_29_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_29_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_30_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_30_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_31_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_31_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_32_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL01_VI100_32_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_2_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_2_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_3_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_3_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_4_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_4_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_5_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_6_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_6_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_7_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_7_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_8_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_8_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_9_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_9_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_10_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_10_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_11_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_11_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_12_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_12_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_13_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_13_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_14_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_14_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_15_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_15_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_16_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_16_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_18_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_18_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_19_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_19_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_20_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_20_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_21_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_22_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_22_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_23_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_23_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_24_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_24_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_25_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_25_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_26_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_26_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_27_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_27_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_28_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_28_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_29_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_29_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_30_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_30_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_31_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_31_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_32_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL02_VI100_32_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_1_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_2_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_3_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_4_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_10_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_11_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_12_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_13_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_14_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_15_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_16_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_17_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_18_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_19_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_20_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_21_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_22_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_23_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_24_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_25_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_26_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_27_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_28_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_29_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_30_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_31_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_32_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_33_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_34_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_35_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_36_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_37_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_38_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_39_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_40_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_41_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_42_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_43_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_44_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_45_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_46_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_47_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_48_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL05_PMVI_49_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL14_PMVI_1_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL14_PMVI_2_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:52) cm remove ( Net "SL14_PMVI_3_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_4_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_10_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_11_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_12_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_13_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_14_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_15_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_16_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_17_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_18_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_19_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_20_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_21_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_22_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_23_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_24_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_25_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_26_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_27_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_28_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_29_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_30_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_31_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_32_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_33_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_34_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_35_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_36_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_37_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_38_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_39_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_40_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_41_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_42_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_43_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_44_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_45_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_46_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_47_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_48_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL14_PMVI_49_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_2_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_2_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_3_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_3_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_4_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_4_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_5_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_6_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_6_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_7_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_7_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_8_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_8_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_9_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_9_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_10_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_10_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_11_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_11_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_12_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_12_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_13_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_13_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_14_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_14_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_15_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_15_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_16_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_16_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_18_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_18_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_19_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_19_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_20_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_20_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_21_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_22_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_22_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_23_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_23_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_24_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_24_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_25_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_25_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_26_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_26_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_27_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_27_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_28_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm remove ( Net "SL17_VI100_28_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:04:53) cm commitTransaction ( Design "980K2-260817_261130" ) ( "Net Class" "25MIL" ) TS_PERF
-\i (00:04:53) cm endUndoBlock
-\i (00:05:07) cm collapse ( row ( "Net Class" "25MIL" ) )
-\i (00:05:15) cm collapse ( row ( "Net Class" "150V" ) )
-\i (00:05:24) cm expand ( row ( "Net Class" "150V" ) )
-\i (00:05:26) cm collapse ( row ( "Net Class" "150V" ) )
-\i (00:05:26) cm expand ( row ( "Net Class" "25MIL" ) )
-\i (00:05:33) cm collapse ( row ( "Net Class" "25MIL" ) )
-\i (00:05:35) cm expand ( row ( "Net Class" "150V" ) )
-\i (00:05:35) cm collapse ( row ( "Net Class" "150V" ) )
-\i (00:05:36) cm expand ( row ( "Net Class" "25MIL" ) )
-\i (00:05:50) cm startTransaction ( Design "980K2-260817_261130" ) ( "Net Class" "25MIL" ) TS_PERF
-\i (00:05:50) cm remove ( Net "SL17_VI100_29_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:50) cm remove ( Net "SL17_VI100_29_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:50) cm remove ( Net "SL17_VI100_30_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:50) cm remove ( Net "SL17_VI100_30_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:50) cm remove ( Net "SL17_VI100_31_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:50) cm remove ( Net "SL17_VI100_31_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:50) cm remove ( Net "SL17_VI100_32_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:50) cm remove ( Net "SL17_VI100_32_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:50) cm remove ( Net "SL18_VI100_2_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:50) cm remove ( Net "SL18_VI100_2_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:50) cm remove ( Net "SL18_VI100_3_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:50) cm remove ( Net "SL18_VI100_3_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:50) cm remove ( Net "SL18_VI100_4_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:50) cm remove ( Net "SL18_VI100_4_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:50) cm remove ( Net "SL18_VI100_5_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:50) cm remove ( Net "SL18_VI100_6_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:50) cm remove ( Net "SL18_VI100_6_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:50) cm remove ( Net "SL18_VI100_7_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:50) cm remove ( Net "SL18_VI100_7_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:50) cm remove ( Net "SL18_VI100_8_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:50) cm remove ( Net "SL18_VI100_8_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_9_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_9_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_10_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_10_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_11_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_11_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_12_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_12_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_13_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_13_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_14_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_14_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_15_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_15_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_16_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_16_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_18_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_18_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_19_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_19_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_20_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_20_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_21_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_22_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_22_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_23_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_23_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_24_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_24_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_25_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_25_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_26_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_26_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_27_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_27_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_28_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_28_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_29_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_29_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_30_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_30_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_31_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_31_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_32_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm remove ( Net "SL18_VI100_32_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:05:51) cm commitTransaction ( Design "980K2-260817_261130" ) ( "Net Class" "25MIL" ) TS_PERF
-\i (00:05:51) cm endUndoBlock
-\i (00:05:56) cm expand ( row ( "Net Class" "150V" ) )
-\i (00:05:59) cm startTransaction ( Design "980K2-260817_261130" ) ( "Net Class" "150V" ) TS_PERF
-\i (00:05:59) cm remove ( Net "SL01_VI100_1_A_HS" ) from ( "Net Class" "150V" )
-\i (00:05:59) cm remove ( Net "SL01_VI100_17_A_HS" ) from ( "Net Class" "150V" )
-\i (00:05:59) cm remove ( Net "SL02_VI100_1_A_HS" ) from ( "Net Class" "150V" )
-\i (00:05:59) cm remove ( Net "SL02_VI100_17_A_HS" ) from ( "Net Class" "150V" )
-\i (00:05:59) cm remove ( Net "SL09_FPVI_1_A_HS" ) from ( "Net Class" "150V" )
-\i (00:05:59) cm remove ( Net "SL09_FPVI_2_A_HS" ) from ( "Net Class" "150V" )
-\i (00:05:59) cm remove ( Net "SL09_FPVI_5_A_HS" ) from ( "Net Class" "150V" )
-\i (00:05:59) cm remove ( Net "SL09_FPVI_6_A_HS" ) from ( "Net Class" "150V" )
-\i (00:05:59) cm remove ( Net "SL10_FPVI_1_A_HS" ) from ( "Net Class" "150V" )
-\i (00:05:59) cm remove ( Net "SL10_FPVI_2_A_HS" ) from ( "Net Class" "150V" )
-\i (00:05:59) cm remove ( Net "SL10_FPVI_5_A_HS" ) from ( "Net Class" "150V" )
-\i (00:05:59) cm remove ( Net "SL10_FPVI_6_A_HS" ) from ( "Net Class" "150V" )
-\i (00:05:59) cm remove ( Net "SL17_VI100_1_A_HS" ) from ( "Net Class" "150V" )
-\i (00:05:59) cm remove ( Net "SL17_VI100_17_A_HS" ) from ( "Net Class" "150V" )
-\i (00:05:59) cm remove ( Net "SL18_VI100_1_A_HS" ) from ( "Net Class" "150V" )
-\i (00:05:59) cm remove ( Net "SL18_VI100_17_A_HS" ) from ( "Net Class" "150V" )
-\i (00:05:59) cm commitTransaction ( Design "980K2-260817_261130" ) ( "Net Class" "150V" ) TS_PERF
-\i (00:05:59) cm endUndoBlock
-\i (00:06:03) cm setColumnFilter ( column 55:Physical 61:Net "62:All Layers" "63:All Layers" 0:Objects 0:Name ) *
-\i (00:06:04) cm collapse ( row ( Design "980K2-260817_261130" ) )
-\i (00:06:05) cm expand ( row ( Design "980K2-260817_261130" ) )
-\i (00:06:05) cm collapse ( row ( "Net Class" "25MIL" ) )
-\i (00:06:06) cm collapse ( row ( "Net Class" "150V" ) )
-\i (00:06:07) cm expand ( row ( "Net Class" "25MIL" ) )
-\i (00:06:11) cm collapse ( row ( "Net Class" "25MIL" ) )
-\i (00:06:12) cm expand ( row ( "Net Class" "150V" ) )
-\i (00:06:14) cm select ( worksheet 55:Physical 61:Net "62:All Layers" "63:All Layers" )
-\i (00:06:14) cm select ( worksheet 55:Physical 61:Net "62:All Layers" "63:All Layers" )
-\i (00:06:14) cm select ( worksheet 55:Physical 61:Net "62:All Layers" "63:All Layers" )
-\i (00:06:14) cm select ( worksheet 55:Physical 61:Net "62:All Layers" "63:All Layers" )
-\i (00:06:16) cm newView ( worksheet 78:Spacing 94:Net "95:All Layers" 96:Line )
-\i (00:06:18) cm expand ( row ( "Net Class" "25MIL" ) )
-\i (00:06:24) cm expand ( row ( "Net Class" "150V" ) )
-\i (00:07:17) setwindow pcb
-\i (00:07:17) rats net 
-\i (00:07:20) xNet S1_Srg_F 
-\i (00:07:20) xname_flush 
-\i (00:07:20) trapsize 11761
-\t (00:07:20) Ratsnest shown for net S1_SRG_F
-\i (00:07:30) xNet S1_Srg_F 
-\i (00:07:30) xname_flush 
-\i (00:07:30) trapsize 11761
-\t (00:07:30) Ratsnest shown for net S1_SRG_F
-\i (00:07:31) xNet Sl01_Vi100_4_A_Hs 
-\i (00:07:31) xname_flush 
-\i (00:07:31) trapsize 11761
-\t (00:07:31) Ratsnest shown for net SL01_VI100_4_A_HS
-\i (00:07:31) xNet S1_Srg_F 
-\i (00:07:31) xname_flush 
-\i (00:07:31) trapsize 11761
-\t (00:07:31) Ratsnest shown for net S1_SRG_F
-\i (00:07:32) xNet Sl01_Vi100_4_A_Hs 
-\i (00:07:32) xname_flush 
-\i (00:07:32) trapsize 11761
-\t (00:07:32) Ratsnest shown for net SL01_VI100_4_A_HS
-\i (00:07:32) xNet S1_Srg_F 
-\i (00:07:32) xname_flush 
-\i (00:07:32) trapsize 11761
-\t (00:07:32) Ratsnest shown for net S1_SRG_F
-\i (00:07:35) xNet Sl01_Vi100_4_A_Hs 
-\i (00:07:35) xname_flush 
-\i (00:07:35) trapsize 11761
-\t (00:07:35) Ratsnest shown for net SL01_VI100_4_A_HS
-\i (00:08:02) setwindow cmgr
-\i (00:08:02) cm exit
-\i (00:08:03) setwindow pcb
-\i (00:08:03) open 
-\e (00:08:03) Do you want to save the changes you made to 980K2-260817_261130.brd?
-\i (00:08:04) fillin no 
-\i (00:08:05) fillin "980K2-260817_261130.brd"
-\t (00:08:05) Opening existing design...
-\i (00:08:05) trapsize 11879
-\d (00:08:06) Design opened: D:/iTest/homeoffice/Test Hardware/KSMT/980K2-260817-1A4-A10/In Progress/980K2-260817_261130.brd
-\i (00:08:06) placementedit 
-\i (00:08:07) cmgr 
-\i (00:08:07) setwindow cmgr
-\i (00:08:07) cm newView ( worksheet 55:Physical "56:Physical Constraint Set" "57:All Layers" "58:All Layers" )
-\i (00:08:07) setwindow pcb
-\i (00:08:07) placementedit 
-\i (00:08:11) setwindow cmgr
-\i (00:08:11) cm newView ( worksheet 55:Physical 61:Net "62:All Layers" "63:All Layers" )
-\i (00:08:17) cm scope Design "980K2-260817_261130"
-\i (00:08:17) cm collapse ( row ( "Net Class" "25MIL" ) )
-\i (00:08:18) cm collapse ( row ( "Net Class" "150V" ) )
-\i (00:08:22) cm setColumnFilter ( column 55:Physical 61:Net "62:All Layers" "63:All Layers" 0:Objects 0:Name ) *HS*
-\i (00:08:33) cm startTransaction ( Design "980K2-260817_261130" ) ( "Net Class" "25MIL" ) TS_PERF
-\i (00:08:33) cm remove ( Net "SL01_VI100_2_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_2_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_3_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_3_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_4_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_4_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_5_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_6_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_6_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_7_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_7_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_8_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_8_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_9_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_9_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_10_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_10_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_11_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_11_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_12_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_12_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_13_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_13_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_14_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_14_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_15_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_15_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_16_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_16_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_18_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_18_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_19_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_19_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_20_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_20_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_21_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_22_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_22_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_23_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_23_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_24_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_24_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_25_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_25_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_26_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_26_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_27_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_27_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_28_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_28_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_29_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_29_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_30_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_30_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_31_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_31_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_32_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL01_VI100_32_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_2_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_2_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_3_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_3_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_4_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_4_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_5_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_6_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_6_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_7_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_7_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_8_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_8_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_9_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_9_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_10_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_10_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_11_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_11_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_12_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_12_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_13_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_13_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_14_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_14_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_15_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_15_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_16_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_16_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_18_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_18_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_19_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_19_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_20_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_20_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_21_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_22_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_22_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_23_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_23_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_24_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_24_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_25_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_25_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_26_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_26_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_27_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_27_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_28_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_28_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_29_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_29_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_30_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_30_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_31_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_31_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_32_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL02_VI100_32_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_1_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_2_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_3_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_4_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_10_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_11_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_12_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_13_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_14_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_15_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_16_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_17_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_18_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_19_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_20_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_21_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_22_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_23_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_24_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_25_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_26_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_27_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_28_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_29_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_30_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_31_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_32_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_33_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_34_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_35_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_36_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_37_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_38_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_39_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_40_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_41_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_42_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_43_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_44_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_45_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_46_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_47_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_48_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL05_PMVI_49_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL14_PMVI_1_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL14_PMVI_2_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL14_PMVI_3_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL14_PMVI_4_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL14_PMVI_10_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL14_PMVI_11_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL14_PMVI_12_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:33) cm remove ( Net "SL14_PMVI_13_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_14_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_15_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_16_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_17_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_18_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_19_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_20_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_21_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_22_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_23_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_24_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_25_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_26_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_27_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_28_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_29_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_30_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_31_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_32_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_33_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_34_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_35_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_36_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_37_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_38_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_39_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_40_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_41_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_42_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_43_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_44_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_45_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_46_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_47_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_48_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL14_PMVI_49_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_2_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_2_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_3_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_3_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_4_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_4_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_5_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_6_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_6_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_7_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_7_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_8_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_8_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_9_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_9_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_10_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_10_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_11_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_11_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_12_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_12_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_13_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_13_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_14_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_14_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_15_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_15_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_16_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_16_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_18_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_18_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_19_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_19_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_20_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_20_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_21_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_22_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_22_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_23_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_23_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_24_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_24_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_25_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_25_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_26_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_26_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_27_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_27_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_28_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_28_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_29_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_29_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_30_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_30_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_31_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_31_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_32_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL17_VI100_32_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_2_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_2_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_3_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_3_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_4_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_4_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_5_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_6_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_6_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_7_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_7_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_8_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_8_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_9_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_9_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_10_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_10_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_11_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_11_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_12_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_12_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_13_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_13_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_14_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_14_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_15_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_15_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_16_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_16_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_18_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_18_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_19_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_19_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_20_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_20_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_21_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_22_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_22_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_23_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_23_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_24_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_24_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_25_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_25_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_26_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_26_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_27_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_27_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_28_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_28_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_29_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_29_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_30_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_30_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_31_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_31_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_32_A_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm remove ( Net "SL18_VI100_32_B_HS" ) from ( "Net Class" "25MIL" )
-\i (00:08:34) cm commitTransaction ( Design "980K2-260817_261130" ) ( "Net Class" "25MIL" ) TS_PERF
-\i (00:08:34) cm endUndoBlock
-\i (00:08:47) cm startTransaction ( Design "980K2-260817_261130" ) ( "Net Class" "150V" ) TS_PERF
-\i (00:08:47) cm remove ( Net "SL01_VI100_1_A_HS" ) from ( "Net Class" "150V" )
-\i (00:08:47) cm remove ( Net "SL01_VI100_17_A_HS" ) from ( "Net Class" "150V" )
-\i (00:08:47) cm remove ( Net "SL02_VI100_1_A_HS" ) from ( "Net Class" "150V" )
-\i (00:08:47) cm remove ( Net "SL02_VI100_17_A_HS" ) from ( "Net Class" "150V" )
-\i (00:08:47) cm remove ( Net "SL09_FPVI_1_A_HS" ) from ( "Net Class" "150V" )
-\i (00:08:47) cm remove ( Net "SL09_FPVI_2_A_HS" ) from ( "Net Class" "150V" )
-\i (00:08:47) cm remove ( Net "SL09_FPVI_5_A_HS" ) from ( "Net Class" "150V" )
-\i (00:08:47) cm remove ( Net "SL09_FPVI_6_A_HS" ) from ( "Net Class" "150V" )
-\i (00:08:47) cm remove ( Net "SL10_FPVI_1_A_HS" ) from ( "Net Class" "150V" )
-\i (00:08:47) cm remove ( Net "SL10_FPVI_2_A_HS" ) from ( "Net Class" "150V" )
-\i (00:08:47) cm remove ( Net "SL10_FPVI_5_A_HS" ) from ( "Net Class" "150V" )
-\i (00:08:47) cm remove ( Net "SL10_FPVI_6_A_HS" ) from ( "Net Class" "150V" )
-\i (00:08:47) cm remove ( Net "SL17_VI100_1_A_HS" ) from ( "Net Class" "150V" )
-\i (00:08:47) cm remove ( Net "SL17_VI100_17_A_HS" ) from ( "Net Class" "150V" )
-\i (00:08:47) cm remove ( Net "SL18_VI100_1_A_HS" ) from ( "Net Class" "150V" )
-\i (00:08:47) cm remove ( Net "SL18_VI100_17_A_HS" ) from ( "Net Class" "150V" )
-\i (00:08:47) cm commitTransaction ( Design "980K2-260817_261130" ) ( "Net Class" "150V" ) TS_PERF
-\i (00:08:47) cm endUndoBlock
-\i (00:08:51) cm setColumnFilter ( column 55:Physical 61:Net "62:All Layers" "63:All Layers" 0:Objects 0:Name ) *
-\i (00:08:54) cm exit
-\i (00:08:55) setwindow pcb
-\i (00:08:55) zoom fit 
-\i (00:08:55) trapsize 11879
-\i (00:08:56) save 
-\i (00:08:57) fillin no 
-\i (00:09:00) fillin "980K2-260817_261130-1.brd"
-\i (00:09:00) placementedit 
-\i (00:09:06) setwindow form.vf_vis
-\i (00:09:06) FORM vf_vis colorview_list Film: L07_VI 
-\i (00:09:16) setwindow pcb
-\i (00:09:16) xdehilite 
-\i (00:09:16) xNet Sl01_Vi100_4_A_Hs 
-\i (00:09:16) xname_flush 
-\i (00:09:16) done 
-\i (00:09:16) xhilite 
-\i (00:09:16) xNet Sl01_Vi100_1_A_Hf 
-\i (00:09:16) xname_flush 
-\i (00:09:16) trapsize 3683
-\t (00:09:16) Net "Sl01_Vi100_1_A_Hf" highlighted.
-\i (00:09:16) done 
-\i (00:09:16) placementedit 
-\i (00:09:17) xdehilite 
-\i (00:09:17) xNet Sl01_Vi100_1_A_Hf 
-\i (00:09:17) xname_flush 
-\t (00:09:17) Net "Sl01_Vi100_1_A_Hf" dehighlighted.
-\i (00:09:17) done 
-\i (00:09:17) xhilite 
-\i (00:09:17) xNet Sl01_Vi100_1_A_Hs 
-\i (00:09:17) xname_flush 
-\i (00:09:17) trapsize 3683
-\t (00:09:17) Net "Sl01_Vi100_1_A_Hs" highlighted.
-\i (00:09:17) done 
-\i (00:09:17) placementedit 
-\i (00:10:00) xdehilite 
-\i (00:10:00) xNet Sl01_Vi100_1_A_Hs 
-\i (00:10:00) xname_flush 
-\t (00:10:00) Net "Sl01_Vi100_1_A_Hs" dehighlighted.
-\i (00:10:00) done 
-\i (00:10:00) placementedit 
-\i (00:12:01) zoom out 1 
-\i (00:12:01) setwindow pcb
-\i (00:12:01) zoom out -4741.53 4570.84
-\i (00:12:01) trapsize 7366
-\i (00:12:01) zoom out 1 
-\i (00:12:01) setwindow pcb
-\i (00:12:01) zoom out -4741.53 4570.84
-\i (00:12:01) trapsize 14732
-\i (00:12:01) zoom in 1 
-\i (00:12:01) setwindow pcb
-\i (00:12:01) zoom in -1912.90 -644.46
-\i (00:12:01) trapsize 7366
-\i (00:12:01) zoom in 1 
-\i (00:12:01) setwindow pcb
-\i (00:12:01) zoom in -2148.61 416.28
-\i (00:12:01) trapsize 3683
-\i (00:12:02) zoom in 1 
-\i (00:12:02) setwindow pcb
-\i (00:12:02) zoom in -2531.66 1123.44
-\i (00:12:02) trapsize 1842
-\i (00:12:02) zoom in 1 
-\i (00:12:02) setwindow pcb
-\i (00:12:02) zoom in -2457.99 1145.54
-\i (00:12:02) trapsize 921
-\i (00:12:02) zoom in 1 
-\i (00:12:02) setwindow pcb
-\i (00:12:02) zoom in -2386.17 1160.27
-\i (00:12:02) trapsize 460
-\i (00:12:03) zoom out 1 
-\i (00:12:03) setwindow pcb
-\i (00:12:03) zoom out -2390.76 1183.29
-\i (00:12:03) trapsize 921
-\i (00:12:03) zoom out 1 
-\i (00:12:03) setwindow pcb
-\i (00:12:03) zoom out -2390.77 1183.30
-\i (00:12:03) trapsize 1842
-\i (00:12:04) zoom in 1 
-\i (00:12:04) setwindow pcb
-\i (00:12:04) zoom in -2633.85 1175.93
-\i (00:12:04) trapsize 921
-\i (00:12:04) zoom in 1 
-\i (00:12:04) setwindow pcb
-\i (00:12:04) zoom in -2633.85 1175.93
-\i (00:12:04) trapsize 460
-\i (00:12:04) zoom in 1 
-\i (00:12:04) setwindow pcb
-\i (00:12:04) zoom in -2591.49 1179.61
-\i (00:12:04) trapsize 230
-\i (00:12:04) zoom in 1 
-\i (00:12:04) setwindow pcb
-\i (00:12:04) zoom in -2588.27 1180.99
-\i (00:12:04) trapsize 115
-\i (00:12:09) zoom out 1 
-\i (00:12:09) setwindow pcb
-\i (00:12:09) zoom out -2540.62 1115.39
-\i (00:12:09) trapsize 230
-\i (00:12:09) zoom out 1 
-\i (00:12:09) setwindow pcb
-\i (00:12:09) zoom out -2540.61 1115.38
-\i (00:12:09) trapsize 460
-\i (00:12:09) zoom out 1 
-\i (00:12:09) setwindow pcb
-\i (00:12:09) zoom out -2540.62 1115.39
-\i (00:12:09) trapsize 921
-\i (00:12:09) zoom out 1 
-\i (00:12:09) setwindow pcb
-\i (00:12:09) zoom out -2540.62 1117.23
-\i (00:12:09) trapsize 1842
-\i (00:12:09) zoom out 1 
-\i (00:12:09) setwindow pcb
-\i (00:12:09) zoom out -2533.25 1120.91
-\i (00:12:09) trapsize 3683
-\i (00:12:14) zoom out 1 
-\i (00:12:14) setwindow pcb
-\i (00:12:14) zoom out -4330.67 2144.84
-\i (00:12:14) trapsize 7366
-\i (00:12:14) zoom out 1 
-\i (00:12:14) setwindow pcb
-\i (00:12:14) zoom out -4315.93 2203.78
-\i (00:12:14) trapsize 14733
-\i (00:12:14) zoom out 1 
-\i (00:12:14) setwindow pcb
-\i (00:12:14) zoom out -4315.94 2203.77
-\i (00:12:14) trapsize 29466
-\i (00:12:15) zoom in 1 
-\i (00:12:15) setwindow pcb
-\i (00:12:15) zoom in -1664.01 -507.09
-\i (00:12:15) trapsize 14733
-\i (00:12:18) zoom fit 
-\i (00:12:18) trapsize 11879
-\i (00:12:19) open 
-\e (00:12:19) Do you want to save the changes you made to D:/iTest/homeoffice/Test Hardware/KSMT/980K2-260817-1A4-A10/In Progress/980K2-260817_261130-1.brd?
-\i (00:12:20) fillin no 
-\i (00:12:21) fillin "980K2-260817_261130-1.brd"
-\t (00:12:21) Opening existing design...
-\i (00:12:22) trapsize 11879
-\d (00:12:22) Design opened: D:/iTest/homeoffice/Test Hardware/KSMT/980K2-260817-1A4-A10/In Progress/980K2-260817_261130-1.brd
-\i (00:12:22) placementedit 
-\i (00:12:26) setwindow form.vf_vis
-\i (00:12:26) FORM vf_vis all_etch_visible YES 
-\i (00:12:26) FORM vf_vis all_etch_visible NO 
-\i (00:12:28) FORM vf_vis colorview_list Film: L07_VI 
-\i (00:12:29) setwindow pcb
-\i (00:12:29) prepopup 9372.82 5595.18
-\i (00:12:31) exit 
-\t (00:12:31)     Journal end - Mon Nov 30 10:08:02 2026
+\i (00:02:07) zoom out -2705.51 5440.04
+\i (00:02:07) trapsize 1485
+\i (00:02:07) zoom out 1 
+\i (00:02:07) setwindow pcb
+\i (00:02:07) zoom out -2705.51 5440.05
+\i (00:02:07) trapsize 2970
+\i (00:02:07) mouse_pos -2693.63 5327.19
+\i (00:02:07) mouse_pos -2705.51 4810.43
+\i (00:02:07) zoom in 1 
+\i (00:02:07) setwindow pcb
+\i (00:02:07) zoom in -2747.09 2868.14
+\i (00:02:07) trapsize 1485
+\i (00:02:07) zoom in 1 
+\i (00:02:07) setwindow pcb
+\i (00:02:07) zoom in -2747.09 2868.14
+\i (00:02:07) trapsize 742
+\i (00:02:08) pick grid -2745.60 3190.38
+\t (00:02:08) last pick:  -2745.60 3190.38
+\t (00:02:08) DRC error(s) created.
+\i (00:02:08) zoom out 1 
+\i (00:02:08) setwindow pcb
+\i (00:02:08) zoom out -2738.17 3215.62
+\i (00:02:08) trapsize 1485
+\i (00:02:08) zoom out 1 
+\i (00:02:08) setwindow pcb
+\i (00:02:08) zoom out -2738.18 3215.62
+\i (00:02:08) trapsize 2970
+\i (00:02:09) zoom in 1 
+\i (00:02:09) setwindow pcb
+\i (00:02:09) zoom in -2815.40 2081.14
+\i (00:02:09) trapsize 1485
+\i (00:02:09) zoom in 1 
+\i (00:02:09) setwindow pcb
+\i (00:02:09) zoom in -2815.40 2081.14
+\i (00:02:09) trapsize 742
+\i (00:02:09) mouse_pos -2791.64 2346.94
+\i (00:02:09) mouse_pos -2791.64 2349.91
+\i (00:02:09) zoom in 1 
+\i (00:02:09) setwindow pcb
+\i (00:02:09) zoom in -2793.12 2376.64
+\i (00:02:09) trapsize 371
+\i (00:02:10) pick grid -2740.41 2577.85
+\t (00:02:10) last pick:  -2740.41 2577.85
+\t (00:02:10) DRC error(s) created.
+\t (00:02:10) last pick:  -2745.60 2583.04
+\i (00:02:11) prepopup -2740.41 2577.85
+\i (00:02:11) done 
+\i (00:02:11) placementedit 
+\i (00:02:11) zoom out 1 
+\i (00:02:11) setwindow pcb
+\i (00:02:11) zoom out -2626.81 2453.86
+\i (00:02:11) trapsize 742
+\i (00:02:13) zoom in 1 
+\i (00:02:13) setwindow pcb
+\i (00:02:13) zoom in -2720.36 2578.59
+\i (00:02:13) trapsize 371
+\i (00:02:17) zoom out 1 
+\i (00:02:17) setwindow pcb
+\i (00:02:17) zoom out -2791.63 2410.80
+\i (00:02:17) trapsize 742
+\i (00:02:17) zoom out 1 
+\i (00:02:17) setwindow pcb
+\i (00:02:17) zoom out -2791.63 2410.79
+\i (00:02:17) trapsize 1485
+\i (00:02:17) zoom out 1 
+\i (00:02:17) setwindow pcb
+\i (00:02:17) zoom out -2791.64 2410.80
+\i (00:02:17) trapsize 2970
+\i (00:02:17) zoom out 1 
+\i (00:02:17) setwindow pcb
+\i (00:02:17) zoom out -2791.64 2410.79
+\i (00:02:17) trapsize 5940
+\i (00:02:17) zoom out 1 
+\i (00:02:17) setwindow pcb
+\i (00:02:17) zoom out -2791.63 2410.80
+\i (00:02:17) trapsize 11879
+\i (00:02:21) zoom in 1 
+\i (00:02:21) setwindow pcb
+\i (00:02:21) zoom in -2649.08 2719.66
+\i (00:02:21) trapsize 5940
+\i (00:02:21) zoom in 1 
+\i (00:02:21) setwindow pcb
+\i (00:02:21) zoom in -2649.08 2719.66
+\i (00:02:21) trapsize 2970
+\i (00:02:22) zoom in 1 
+\i (00:02:22) setwindow pcb
+\i (00:02:22) zoom in -2649.08 2719.66
+\i (00:02:22) trapsize 1485
+\i (00:02:51) zoom out 1 
+\i (00:02:51) setwindow pcb
+\i (00:02:51) zoom out -2649.08 2719.67
+\i (00:02:51) trapsize 2970
+\i (00:02:51) zoom out 1 
+\i (00:02:51) setwindow pcb
+\i (00:02:51) zoom out -2649.08 2719.66
+\i (00:02:51) trapsize 5940
+\i (00:02:51) zoom in 1 
+\i (00:02:51) setwindow pcb
+\i (00:02:51) zoom in -2815.39 937.74
+\i (00:02:51) trapsize 2970
+\i (00:02:52) zoom out 1 
+\i (00:02:52) setwindow pcb
+\i (00:02:52) zoom out -2589.67 872.40
+\i (00:02:52) trapsize 5940
+\i (00:02:52) zoom out 1 
+\i (00:02:52) setwindow pcb
+\i (00:02:52) zoom out -2589.68 872.41
+\i (00:02:52) trapsize 11879
+\i (00:02:52) zoom in 1 
+\i (00:02:52) setwindow pcb
+\i (00:02:52) zoom in -2684.71 -268.02
+\i (00:02:52) trapsize 5940
+\i (00:02:52) zoom in 1 
+\i (00:02:52) setwindow pcb
+\i (00:02:52) zoom in -2684.71 -268.02
+\i (00:02:52) trapsize 2970
+\i (00:02:54) zoom in 1 
+\i (00:02:54) setwindow pcb
+\i (00:02:54) zoom in -2963.87 1038.73
+\i (00:02:54) trapsize 1485
+\i (00:02:54) zoom out 1 
+\i (00:02:54) setwindow pcb
+\i (00:02:54) zoom out -2859.92 985.28
+\i (00:02:54) trapsize 2970
+\i (00:02:54) zoom out 1 
+\i (00:02:54) setwindow pcb
+\i (00:02:54) zoom out -2824.28 937.75
+\i (00:02:54) trapsize 5940
+\i (00:02:55) zoom in 1 
+\i (00:02:55) setwindow pcb
+\i (00:02:55) zoom in -2907.44 1591.13
+\i (00:02:55) trapsize 2970
+\i (00:03:03) zoom out 1 
+\i (00:03:03) setwindow pcb
+\i (00:03:03) zoom out -3234.13 -458.08
+\i (00:03:03) trapsize 5940
+\i (00:03:03) zoom out 1 
+\i (00:03:03) setwindow pcb
+\i (00:03:03) zoom out -3234.12 -458.08
+\i (00:03:03) trapsize 11879
+\i (00:03:03) zoom out 1 
+\i (00:03:03) setwindow pcb
+\i (00:03:03) zoom out -3234.12 -458.07
+\i (00:03:03) trapsize 23759
+\i (00:03:04) zoom in 1 
+\i (00:03:04) setwindow pcb
+\i (00:03:04) zoom in -5087.32 1917.82
+\i (00:03:04) trapsize 11879
+\i (00:03:04) zoom in 1 
+\i (00:03:04) setwindow pcb
+\i (00:03:04) zoom in -5087.32 1917.82
+\i (00:03:04) trapsize 5940
+\i (00:03:05) zoom in 1 
+\i (00:03:05) setwindow pcb
+\i (00:03:05) zoom in -3436.07 4436.27
+\i (00:03:05) trapsize 2970
+\i (00:08:08) open 
+\e (00:08:08) Do you want to save the changes you made to 980K2-260817_261130-1.brd?
+\i (00:08:09) fillin no 
+\i (00:08:19) fillin "D:\iTest\homeoffice\Test Hardware\Gen_LB\ChatGPT\Project_Files\DSN_BRD\GEN-LB-20261108-G1.brd"
+\i (00:08:19) cd "D:\iTest\homeoffice\Test Hardware\Gen_LB\ChatGPT\Project_Files\DSN_BRD"
+\t (00:08:19) Opening existing design...
+\i (00:08:19) trapsize 10973
+\t (00:08:19)     Journal end - Mon Nov 30 10:17:17 2026

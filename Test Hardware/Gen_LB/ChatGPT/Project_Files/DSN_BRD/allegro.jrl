@@ -1,47 +1,19 @@
-\t (00:00:02) allegro 16.6-2015 S060 (v16-6-112ET) Windows 32
-\t (00:00:02)     Journal start - Mon Nov 30 17:14:17 2026
-\t (00:00:02)         Host=D-ASHIK-ITEST User=Ashik-iTest Pid=2888 CPUs=20
-\t (00:00:02) CmdLine= C:\Cadence\SPB_16.6\tools\pcb\bin\allegro.exe -mpssession Ashik-iTest D:\iTest\homeoffice\Test Hardware\Gen_LB\ChatGPT\Project_Files\DSN_BRD\genlb-1.brd
-\t (00:00:02) 
-\t (00:00:05) Opening existing design...
-\d (00:00:05) Design opened: D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/DSN_BRD/genlb-1.brd
+\t (00:00:03) allegro 16.6-2015 S060 (v16-6-112ET) Windows 32
+\t (00:00:03)     Journal start - Wed Dec 02 14:58:23 2026
+\t (00:00:03)         Host=D-ASHIK-ITEST User=Ashik-iTest Pid=27272 CPUs=20
+\t (00:00:03) CmdLine= C:\Cadence\SPB_16.6\tools\pcb\bin\allegro.exe
+\t (00:00:03) 
+\t (00:00:04) Opening existing design...
+\d (00:00:04) Design opened: D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/DSN_BRD/genLBv2_20261202-2.brd
 \i (00:00:05) trapsize 10382
 \i (00:00:05) trapsize 10196
 \i (00:00:05) trapsize 10414
 \i (00:00:05) trapsize 10736
 \i (00:00:05) trapsize 10736
 \i (00:00:06) placementedit 
-\i (00:00:14) zoom out 1 
-\i (00:00:14) setwindow pcb
-\i (00:00:14) zoom out -2716.18 -955.49
-\i (00:00:14) trapsize 21472
-\i (00:00:15) zoom in 1 
-\i (00:00:15) setwindow pcb
-\i (00:00:15) zoom in -2157.91 6860.23
-\i (00:00:15) trapsize 10736
-\i (00:00:15) zoom out 1 
-\i (00:00:15) setwindow pcb
-\i (00:00:15) zoom out -2157.91 6860.23
-\i (00:00:15) trapsize 21472
-\i (00:00:16) zoom in 1 
-\i (00:00:16) setwindow pcb
-\i (00:00:16) zoom in -1299.03 -2630.30
-\i (00:00:16) trapsize 10736
-\i (00:00:16) zoom out 1 
-\i (00:00:16) setwindow pcb
-\i (00:00:16) zoom out -1299.03 -2630.29
-\i (00:00:16) trapsize 21472
-\i (00:00:17) zoom in 1 
-\i (00:00:17) setwindow pcb
-\i (00:00:17) zoom in -1341.98 -5636.34
-\i (00:00:17) trapsize 10736
-\i (00:00:17) zoom out 1 
-\i (00:00:17) setwindow pcb
-\i (00:00:17) zoom out -1341.97 -5636.34
-\i (00:00:17) trapsize 21472
-\i (00:00:17) zoom in 1 
-\i (00:00:17) setwindow pcb
-\i (00:00:17) zoom in -2286.73 -1599.64
-\i (00:00:17) trapsize 10736
-\i (00:09:37) exit 
-\t (00:09:37)     Journal end - Mon Nov 30 17:23:52 2026
+\i (00:00:07) open 
+\i (00:00:22) fillin "D:\iTest\homeoffice\Test Hardware\KSMT\980FY-AS003A-1AG-A10-261116\AS003A_20261202.brd"
+\i (00:00:22) cd "D:\iTest\homeoffice\Test Hardware\KSMT\980FY-AS003A-1AG-A10-261116"
+\t (00:00:22) Opening existing design...
+\i (00:00:23) trapsize 10736
+\t (00:00:23)     Journal end - Wed Dec 02 14:58:43 2026

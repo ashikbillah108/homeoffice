@@ -45,12 +45,25 @@
       (Path "Design Resources")
       (Path "Design Resources" ".\980fy-as003a-1ag-a10_261122.dsn")
       (Path "Design Resources" ".\980fy-as003a-1ag-a10_261122.dsn" "SCHEMATIC1")
-      (Path "Outputs"))
+      (Path "Outputs")
+      (Select "Design Resources" ".\980fy-as003a-1ag-a10_261122.dsn"
+         "SCHEMATIC1" "P0011_S1_POWER"))
     (HierarchyView)
     (Doc
       (Type "COrCapturePMDoc")
       (Frame
         (Placement "44 2 3 -1 -1 -8 -31 0 200 0 409"))
-      (Tab 0)))
+      (Tab 0))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 156 1821 156 608")
+        (Scroll "987 1090")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "D:\ITEST\HOMEOFFICE\TEST HARDWARE\KSMT\980FY-AS003A-1AG-A10-261116\980FY-AS003A-1AG-A10_261122.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "P0011_S1_POWER")))
   (MPSSessionName "Ashik-iTest")
   (ISPCBBASICLICENSE "false"))

@@ -3,12 +3,12 @@
 (    Dump Library Log                                                 )
 (                                                                     )
 (    Software Version : 16.6-2015S060                                 )
-(    Date/Time        : Mon Nov 30 10:52:27 2026                      )
+(    Date/Time        : Wed Dec 02 09:38:03 2026                      )
 (                                                                     )
 (---------------------------------------------------------------------)
 
 
-*** file: D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/DSN_BRD/GEN-LB-20261108.brd ***
+*** file: D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/DSN_BRD/GEN-LB-20261130-1.brd ***
 
 
 
@@ -46,6 +46,8 @@
   045X075V being dumped.
 
   048X056V being dumped.
+
+  MOUNT_102_220 being dumped.
 
   VRD020_012_S22 being dumped.
 
@@ -117,6 +119,8 @@
 
   0402_SQ024 being dumped.
 
+  ALIGN_065 being dumped.
+
   VRD020_010P01_M2 being dumped.
 
   012X014V_M014X016 being dumped.
@@ -134,6 +138,8 @@
   PG_RD070_B being dumped.
 
   TP040 being dumped.
+
+  PP035 being dumped.
 
   SQ035 being dumped.
 
@@ -196,8 +202,6 @@
 
   pg_vg93k_f_hsm_g6d412_812_nd being dumped.
 
-  pg_vg93k_f_hsm_g3d117_517_nd being dumped.
-
   pg_vg93k_f_hsm_g3d324_724_nd being dumped.
 
   pg_vg93k_f_hsm_g1d307_707_nd being dumped.
@@ -209,8 +213,6 @@
   pg_vg93k_f_hsm_g2d316_716_nd being dumped.
 
   pg_vg93k_f_hsm_g6d413_813_nd being dumped.
-
-  pg_vg93k_f_hsm_g3d118_518_nd being dumped.
 
   pg_vg93k_f_hsm_g1d308_708_nd being dumped.
 
@@ -260,8 +262,6 @@
 
   pg_vg93k_f_hsm_g7d419_819_nd being dumped.
 
-  socket_code being dumped.
-
   pg_vg93k_f_g1dps1 being dumped.
 
   pg_vg93k_f_g2dps2 being dumped.
@@ -284,8 +284,6 @@
 
   pg_vg93k_f_g2uti3 being dumped.
 
-  logo_rd_rad being dumped.
-
   pg_vg93k_f_g4uti5 being dumped.
 
   pg_vg93k_f_g5uti6 being dumped.
@@ -306,43 +304,45 @@
 
   pg_vg93k_pf_dps32_g8d426 being dumped.
 
-  logo_kt_ksmt being dumped.
+  pg_vg93k_pf_dps128_g8d225 being dumped.
 
-  pcb_code being dumped.
+  pg_vg93k_pf_dps128_g8d425 being dumped.
+
+  pg_vg93k_pf_dps128_g8d229 being dumped.
+
+  pg_vg93k_pf_dps128_g8d429 being dumped.
 
   pg_vg93k_f_g8d232_nd being dumped.
 
-  pg_vg93k_f_g8d225_nd being dumped.
-
   pg_vg93k_f_g8d432_nd being dumped.
-
-  pg_vg93k_f_g8d425_nd being dumped.
 
   pg_vg93k_f_g8d228_nd being dumped.
 
-  pg_vg93k_f_g8d229_nd being dumped.
-
   pg_vg93k_f_g8d428_nd being dumped.
-
-  pg_vg93k_f_g8d429_nd being dumped.
 
   c0603 being dumped.
 
   c1206 being dumped.
 
-  chip_code being dumped.
-
   default_short_small being dumped.
+
+  base_footprint being dumped.
 
   pg_vg93k_pf_dps32_g8d427_nd being dumped.
 
+  pg_vg93k_f_g1d101 being dumped.
+
   pg_vg93k_f_g2d110 being dumped.
+
+  pg_vg93k_f_g1d102 being dumped.
 
   pg_vg93k_f_g1d103 being dumped.
 
   pg_vg93k_f_g2d111 being dumped.
 
   pg_vg93k_f_g1d301 being dumped.
+
+  pg_vg93k_f_g1d121 being dumped.
 
   pg_vg93k_f_g1d104 being dumped.
 
@@ -352,7 +352,11 @@
 
   pg_vg93k_f_g1d302 being dumped.
 
+  pg_vg93k_f_g1d122 being dumped.
+
   pg_vg93k_f_g2d113 being dumped.
+
+  pg_vg93k_f_g1d105 being dumped.
 
   pg_vg93k_f_g2d114 being dumped.
 
@@ -392,11 +396,15 @@
 
   pg_vg93k_f_g6d211 being dumped.
 
+  pg_vg93k_f_g1d117 being dumped.
+
   pg_vg93k_f_g7d220 being dumped.
 
   pg_vg93k_f_g5d204 being dumped.
 
   pg_vg93k_f_g6d212 being dumped.
+
+  pg_vg93k_f_g1d118 being dumped.
 
   pg_vg93k_f_g2d109 being dumped.
 
@@ -424,8 +432,6 @@
 
   pg_vg93k_f_g4d127 being dumped.
 
-  pg_vg93k_f_hsm_g1d101_501_nd being dumped.
-
   pg_vg93k_f_g7d223 being dumped.
 
   pg_vg93k_f_g6d215 being dumped.
@@ -446,8 +452,6 @@
 
   pg_vg93k_f_g4d129 being dumped.
 
-  pg_vg93k_f_hsm_g1d102_502_nd being dumped.
-
   pg_vg93k_f_g7d217 being dumped.
 
   pg_vg93k_f_g6d209 being dumped.
@@ -456,21 +460,13 @@
 
   pg_vg93k_f_g7d219 being dumped.
 
-  pg_vg93k_f_hsm_g3d121_521_nd being dumped.
-
   pg_vg93k_f_hsm_g2d311_711_nd being dumped.
-
-  pg_vg93k_f_hsm_g3d122_522_nd being dumped.
-
-  pg_vg93k_f_hsm_g1d105_505_nd being dumped.
 
   pg_vg93k_f_hsm_g3d320_720_nd being dumped.
 
   pg_vg93k_f_hsm_g1d303_703_nd being dumped.
 
   pg_vg93k_f_hsm_g2d312_712_nd being dumped.
-
-  pg_vg93k_f_hsm_g1d106_506_nd being dumped.
 
   pg_vg93k_f_hsm_g1d304_704_nd being dumped.
 
@@ -487,11 +483,11 @@
 *********************** Summary *********************
 ERRORs reported:                           0
 
-Number of padstacks dumped:               70
-Number of package symbols dumped:        153
+Number of padstacks dumped:               73
+Number of package symbols dumped:        148
 Number of shape symbols dumped:            4
 Number of flash symbols dumped:            1
 
-Total number of symbols dumped:          158
+Total number of symbols dumped:          153
 *****************************************************
 

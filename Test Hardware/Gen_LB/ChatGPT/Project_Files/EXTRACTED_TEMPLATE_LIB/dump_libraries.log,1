@@ -3,13 +3,16 @@
 (    Dump Library Log                                                 )
 (                                                                     )
 (    Software Version : 16.6-2015S060                                 )
-(    Date/Time        : Sun Nov 08 16:00:56 2026                      )
+(    Date/Time        : Wed Dec 02 09:27:35 2026                      )
 (                                                                     )
 (---------------------------------------------------------------------)
 
 
-*** file: D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/DSN_BRD/GEN-LB-20261108.brd ***
+*** file: D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/DSN_BRD/genLBv2_20261202.brd ***
 
+
+
+  *** Creating all device files (see create_devices.log) ***
 
 
   *** Creating padstacks. ***
@@ -18,9 +21,9 @@
 
   SQ064_060_041 being dumped.
 
-  SQ060_050_028 being dumped.
-
   SQ070_050_028 being dumped.
+
+  SQ060_042_028 being dumped.
 
   FD_RD040_M100 being dumped.
 
@@ -31,6 +34,16 @@
   RD070_B being dumped.
 
   RD064_B being dumped.
+
+  037X045H being dumped.
+
+  032X100V being dumped.
+
+  043X100V being dumped.
+
+  032X124V being dumped.
+
+  032X071V being dumped.
 
   030X075V being dumped.
 
@@ -44,87 +57,43 @@
 
   048X056V being dumped.
 
+  079X098V being dumped.
+
   VRD020_012_S22 being dumped.
 
-  XPINL20DIGML2 being dumped.
-
-  XPINL03DIGML2 being dumped.
-
-  XPINL22DIGML2 being dumped.
-
-  XPINL05DIGML2 being dumped.
-
-  XPINL24DIGML2 being dumped.
-
-  XPINL07DIGML2 being dumped.
-
-  XPINL09DIGML2 being dumped.
-
-  XPINL11DPSML2 being dumped.
-
-  XPINL15DPSML2 being dumped.
-
-  XPINL16DPSML2 being dumped.
-
-  XPINL18DPSML2 being dumped.
+  RD060_040 being dumped.
 
   SHORT_1 being dumped.
 
-  RD060_041 being dumped.
-
-  SK_NPTH1P61MM being dumped.
+  SQ060_040 being dumped.
 
   PG_SC_NPTH126 being dumped.
 
-  SQ060_041 being dumped.
-
-  XPINL10DGNDML2 being dumped.
-
-  XPINL02DGNDML2 being dumped.
-
-  XPINL12DGNDML2 being dumped.
-
-  XPINL21DGNDML2 being dumped.
-
-  XPINL04DGNDML2 being dumped.
-
-  XPINL14DGNDML2 being dumped.
-
-  XPINL23DGNDML2 being dumped.
-
-  XPINL06DGNDML2 being dumped.
-
-  XPINL25DGNDML2 being dumped.
-
-  XPINL08DGNDML2 being dumped.
-
-  XPINL17DGNDML2 being dumped.
-
-  SK_0P5MM being dumped.
-
-  XPINL19DGNDML2 being dumped.
-
-  SK_0P6MM being dumped.
-
-  XPINBOTTOMML2 being dumped.
-
-  R0201_012X014V_M014X016 being dumped.
-
-  IN4-40_RD256_169 being dumped.
+  SK_3X0P28MM_V being dumped.
 
   0402_SQ024 being dumped.
 
-  VRD020_010P01_M2 being dumped.
+  SK_OB0P28X3MMV being dumped.
+
+  VRD022_012 being dumped.
 
   012X014V_M014X016 being dumped.
 
-  VRD016_008P01_M2 being dumped.
+  RD060_050_070_012 being dumped.
+
+  RD060_050_070_028 being dumped.
 
   RD050_036_064_026 being dumped.
 
+  RD_220_118 being dumped.
+
   PG_93K_NPTH6MM being dumped.
 
+  SQ060_050_070_028 being dumped.
+
   SQ050_036_064_026 being dumped.
+
+  SK_VRD024_012P01 being dumped.
 
   RD002 being dumped.
 
@@ -132,15 +101,21 @@
 
   TP040 being dumped.
 
+  SQ060 being dumped.
+
   SQ035 being dumped.
+
+  SK_NPTH064 being dumped.
 
   PG_SQ070_B being dumped.
 
-  XPINL13CBIT5VML2 being dumped.
+  SK_SQ8_MM being dumped.
 
   TP040_014P01 being dumped.
 
-  XPINTOPML2 being dumped.
+  SK_SQ7P1MM being dumped.
+
+  M5_RD434_276 being dumped.
 
   M3_RD276_169 being dumped.
 
@@ -150,7 +125,11 @@
 
   RD060_050_028 being dumped.
 
+  M5_RD398_276 being dumped.
+
   RD070_050_028 being dumped.
+
+  RD060_042_028 being dumped.
 
   RD060_028_016 being dumped.
 
@@ -161,103 +140,25 @@
 
   m_sq028 being dumped.
 
-  paste_r0201_012x014v being dumped.
+  ate_clearance being dumped.
 
   p_sh being dumped.
 
 
   *** Creating flash symbols (.dra and .fsm) ***
 
-  thrr4x206x186x083x0 being dumped.
+  thrr4x042x028x015x0 being dumped.
+
+  thrr4x058x044x020x0 being dumped.
 
 
   *** Creating package symbols (.dra and .psm) ***
 
-  pg_vg93k_f_hsm_g5d402_802_nd being dumped.
+  pg_vg93k_f_hsm_g1d305_705_nd being dumped.
 
-  pg_vg93k_f_hsm_g8d230_630_nd being dumped.
+  pg_vg93k_f_hsm_g1d306_706_nd being dumped.
 
-  pg_vg93k_f_hsm_g6d411_811_nd being dumped.
-
-  pg_vg93k_f_hsm_g4d331_731_nd being dumped.
-
-  pg_vg93k_f_hsm_g3d323_723_nd being dumped.
-
-  pg_vg93k_f_hsm_g5d403_803_nd being dumped.
-
-  pg_vg93k_f_hsm_g7d420_820_nd being dumped.
-
-  pg_vg93k_f_hsm_g2d315_715_nd being dumped.
-
-  pg_vg93k_f_hsm_g4d332_732_nd being dumped.
-
-  pg_vg93k_f_hsm_g6d412_812_nd being dumped.
-
-  pg_vg93k_f_hsm_g3d117_517_nd being dumped.
-
-  pg_vg93k_f_hsm_g3d324_724_nd being dumped.
-
-  pg_vg93k_f_hsm_g1d307_707_nd being dumped.
-
-  pg_vg93k_f_hsm_g5d404_804_nd being dumped.
-
-  pg_vg93k_f_hsm_g7d421_821_nd being dumped.
-
-  pg_vg93k_f_hsm_g2d316_716_nd being dumped.
-
-  pg_vg93k_f_hsm_g6d413_813_nd being dumped.
-
-  pg_vg93k_f_hsm_g3d118_518_nd being dumped.
-
-  pg_vg93k_f_hsm_g1d308_708_nd being dumped.
-
-  pg_vg93k_f_hsm_g7d422_822_nd being dumped.
-
-  pg_vg93k_f_hsm_g5d405_805_nd being dumped.
-
-  pg_vg93k_f_hsm_g6d414_814_nd being dumped.
-
-  pg_vg93k_f_hsm_g4d325_725_nd being dumped.
-
-  pg_vg93k_f_hsm_g5d406_806_nd being dumped.
-
-  pg_vg93k_f_hsm_g7d423_823_nd being dumped.
-
-  pg_vg93k_f_hsm_g2d309_709_nd being dumped.
-
-  pg_vg93k_f_hsm_g6d415_815_nd being dumped.
-
-  pg_vg93k_f_hsm_g4d326_726_nd being dumped.
-
-  pg_vg93k_f_hsm_g7d424_824_nd being dumped.
-
-  pg_vg93k_f_hsm_g5d407_807_nd being dumped.
-
-  pg_vg93k_f_hsm_g8d226_626_nd being dumped.
-
-  pg_vg93k_f_hsm_g6d416_816_nd being dumped.
-
-  pg_vg93k_f_hsm_g4d327_727_nd being dumped.
-
-  pg_vg93k_f_hsm_g3d319_719_nd being dumped.
-
-  pg_vg93k_f_hsm_g5d408_808_nd being dumped.
-
-  pg_vg93k_f_hsm_g8d227_627_nd being dumped.
-
-  pg_vg93k_f_hsm_g4d328_728_nd being dumped.
-
-  pg_vg93k_f_hsm_g7d417_817_nd being dumped.
-
-  pg_vg93k_f_hsm_g4d329_729_nd being dumped.
-
-  pg_vg93k_f_hsm_g6d409_809_nd being dumped.
-
-  pg_vg93k_f_hsm_g7d418_818_nd being dumped.
-
-  pg_vg93k_f_hsm_g7d419_819_nd being dumped.
-
-  socket_code being dumped.
+  code_a being dumped.
 
   pg_vg93k_f_g1dps1 being dumped.
 
@@ -265,23 +166,13 @@
 
   pg_vg93k_f_g3dps3 being dumped.
 
-  pg_vg93k_f_g4dps4 being dumped.
-
-  pg_vg93k_f_g5dps5 being dumped.
-
-  pg_vg93k_f_g6dps6 being dumped.
-
   pg_vg93k_f_g1uti2 being dumped.
-
-  pg_vg93k_f_g7dps7 being dumped.
 
   pg_vg93k_f_g3uti1 being dumped.
 
   pg_vg93k_f_g8dps8 being dumped.
 
   pg_vg93k_f_g2uti3 being dumped.
-
-  logo_rd_rad being dumped.
 
   pg_vg93k_f_g4uti5 being dumped.
 
@@ -293,45 +184,25 @@
 
   pg_vg93k_f_g7uti8 being dumped.
 
-  pg_vg93k_pf_dps32_g2d310 being dumped.
-
-  pg_vg93k_pf_dps32_g2d314 being dumped.
-
   pg_vg93k_f_fulloutline being dumped.
 
-  pg_vg93k_pf_dps32_g8d430 being dumped.
+  pg_vg93k_pf_dps32_g8d225 being dumped.
 
-  pg_vg93k_pf_dps32_g8d426 being dumped.
+  pg_vg93k_pf_dps32_g8d425 being dumped.
 
-  logo_kt_ksmt being dumped.
+  pg_vg93k_pf_dps32_g8d229 being dumped.
 
-  pcb_code being dumped.
-
-  pg_vg93k_f_g8d232_nd being dumped.
-
-  pg_vg93k_f_g8d225_nd being dumped.
-
-  pg_vg93k_f_g8d432_nd being dumped.
-
-  pg_vg93k_f_g8d425_nd being dumped.
-
-  pg_vg93k_f_g8d228_nd being dumped.
-
-  pg_vg93k_f_g8d229_nd being dumped.
-
-  pg_vg93k_f_g8d428_nd being dumped.
-
-  pg_vg93k_f_g8d429_nd being dumped.
+  pg_vg93k_pf_dps32_g8d429 being dumped.
 
   c0603 being dumped.
 
   c1206 being dumped.
 
-  chip_code being dumped.
-
   default_short_small being dumped.
 
-  pg_vg93k_pf_dps32_g8d427_nd being dumped.
+  pg_vg93k_f_g1d101 being dumped.
+
+  pg_vg93k_f_g1d102 being dumped.
 
   pg_vg93k_f_g2d110 being dumped.
 
@@ -339,19 +210,23 @@
 
   pg_vg93k_f_g2d111 being dumped.
 
-  pg_vg93k_f_g1d301 being dumped.
-
   pg_vg93k_f_g1d104 being dumped.
 
   pg_vg93k_f_g2d112 being dumped.
 
   pg_vg93k_f_g3d120 being dumped.
 
-  pg_vg93k_f_g1d302 being dumped.
-
   pg_vg93k_f_g2d113 being dumped.
 
+  pg_vg93k_f_g1d105 being dumped.
+
+  pg_vg93k_f_g3d121 being dumped.
+
+  pg_vg93k_f_g1d106 being dumped.
+
   pg_vg93k_f_g2d114 being dumped.
+
+  pg_vg93k_f_g3d122 being dumped.
 
   pg_vg93k_f_g4d130 being dumped.
 
@@ -365,13 +240,9 @@
 
   pg_vg93k_f_g4d131 being dumped.
 
-  pg_vg93k_f_g1d305 being dumped.
-
-  pg_vg93k_f_g3d321 being dumped.
+  pg_vg93k_f_g5d202 being dumped.
 
   pg_vg93k_f_g6d210 being dumped.
-
-  pg_vg93k_f_g5d202 being dumped.
 
   pg_vg93k_f_g1d108 being dumped.
 
@@ -381,114 +252,104 @@
 
   pg_vg93k_f_g4d132 being dumped.
 
-  pg_vg93k_f_g1d306 being dumped.
-
-  pg_vg93k_f_g3d322 being dumped.
-
   pg_vg93k_f_g5d203 being dumped.
 
   pg_vg93k_f_g6d211 being dumped.
-
-  pg_vg93k_f_g7d220 being dumped.
 
   pg_vg93k_f_g5d204 being dumped.
 
   pg_vg93k_f_g6d212 being dumped.
 
+  pg_vg93k_f_g7d220 being dumped.
+
   pg_vg93k_f_g2d109 being dumped.
 
   pg_vg93k_f_g4d125 being dumped.
 
-  pg_vg93k_f_g7d221 being dumped.
+  pg_vg93k_f_g3d117 being dumped.
 
   pg_vg93k_f_g5d205 being dumped.
 
   pg_vg93k_f_g6d213 being dumped.
 
+  pg_vg93k_f_g7d221 being dumped.
+
+  pg_vg93k_f_g3d118 being dumped.
+
   pg_vg93k_f_g4d126 being dumped.
-
-  pg_vg93k_f_g7d222 being dumped.
-
-  pg_vg93k_f_g6d214 being dumped.
 
   pg_vg93k_f_g5d206 being dumped.
 
+  pg_vg93k_f_g6d214 being dumped.
+
+  pg_vg93k_f_g7d222 being dumped.
+
+  pg_vg93k_f_g8d230 being dumped.
+
   pg_vg93k_f_g3d119 being dumped.
-
-  pg_vg93k_f_g8d231 being dumped.
-
-  pg_vg93k_f_g3d317 being dumped.
 
   pg_vg93k_f_g4d127 being dumped.
 
-  pg_vg93k_f_hsm_g1d101_501_nd being dumped.
-
-  pg_vg93k_f_g7d223 being dumped.
-
-  pg_vg93k_f_g6d215 being dumped.
+  pg_vg93k_f_g8d231 being dumped.
 
   pg_vg93k_f_g5d207 being dumped.
 
-  pg_vg93k_f_g3d318 being dumped.
+  pg_vg93k_f_g6d215 being dumped.
+
+  pg_vg93k_f_g7d223 being dumped.
 
   pg_vg93k_f_g4d128 being dumped.
 
-  pg_vg93k_f_g7d224 being dumped.
+  pg_vg93k_f_g5d208 being dumped.
 
   pg_vg93k_f_g6d216 being dumped.
 
-  pg_vg93k_f_g5d208 being dumped.
+  pg_vg93k_f_g7d224 being dumped.
 
-  pg_vg93k_f_g8d431 being dumped.
+  pg_vg93k_f_g8d232 being dumped.
+
+  pg_vg93k_f_g8d430 being dumped.
 
   pg_vg93k_f_g4d129 being dumped.
 
-  pg_vg93k_f_hsm_g1d102_502_nd being dumped.
-
-  pg_vg93k_f_g7d217 being dumped.
+  pg_vg93k_f_g8d431 being dumped.
 
   pg_vg93k_f_g6d209 being dumped.
 
+  pg_vg93k_f_g7d217 being dumped.
+
+  pg_vg93k_f_g8d432 being dumped.
+
   pg_vg93k_f_g7d218 being dumped.
+
+  pg_vg93k_f_g8d226 being dumped.
+
+  pg_vg93k_f_hsm_g1d301_701_nd being dumped.
 
   pg_vg93k_f_g7d219 being dumped.
 
-  pg_vg93k_f_hsm_g3d121_521_nd being dumped.
+  pg_vg93k_f_g8d227 being dumped.
 
-  pg_vg93k_f_hsm_g2d311_711_nd being dumped.
+  pg_vg93k_f_g8d228 being dumped.
 
-  pg_vg93k_f_hsm_g3d122_522_nd being dumped.
+  pg_vg93k_f_hsm_g1d302_702_nd being dumped.
 
-  pg_vg93k_f_hsm_g1d105_505_nd being dumped.
+  pg_vg93k_f_g8d426 being dumped.
 
-  pg_vg93k_f_hsm_g3d320_720_nd being dumped.
+  pg_vg93k_f_g8d427 being dumped.
 
-  pg_vg93k_f_hsm_g1d303_703_nd being dumped.
-
-  pg_vg93k_f_hsm_g2d312_712_nd being dumped.
-
-  pg_vg93k_f_hsm_g1d106_506_nd being dumped.
-
-  pg_vg93k_f_hsm_g1d304_704_nd being dumped.
-
-  pg_vg93k_f_hsm_g5d401_801_nd being dumped.
-
-  pg_vg93k_f_hsm_g2d313_713_nd being dumped.
-
-  pg_vg93k_f_hsm_g4d330_730_nd being dumped.
-
-  pg_vg93k_f_hsm_g6d410_810_nd being dumped.
+  pg_vg93k_f_g8d428 being dumped.
 
 
 
 *********************** Summary *********************
 ERRORs reported:                           0
 
-Number of padstacks dumped:               70
-Number of package symbols dumped:        153
+Number of padstacks dumped:               58
+Number of package symbols dumped:         93
 Number of shape symbols dumped:            4
-Number of flash symbols dumped:            1
+Number of flash symbols dumped:            2
 
-Total number of symbols dumped:          158
+Total number of symbols dumped:           99
 *****************************************************
 
