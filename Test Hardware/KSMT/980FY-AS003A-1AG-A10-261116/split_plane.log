@@ -2,13 +2,13 @@
 (                                                                     )
 (    Split Plane Create                                               )
 (                                                                     )
-(    Drawing          : AS003A_20261201-2.brd                         )
+(    Drawing          : AS003A_20261206-2.brd                         )
 (    Software Version : 16.6-2015S060                                 )
-(    Date/Time        : Tue Dec 01 12:43:53 2026                      )
+(    Date/Time        : Sun Dec 06 11:14:39 2026                      )
 (                                                                     )
 (---------------------------------------------------------------------)
 
 
-Creating Dynamic split plane on layer "L03_DIG"
+Creating Dynamic split plane on layer "L18_5V"
 
 Split Plane Session Completed.

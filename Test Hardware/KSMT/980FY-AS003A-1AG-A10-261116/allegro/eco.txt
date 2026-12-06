@@ -2,167 +2,108 @@
 |                                 ECO   REPORT                                 |
 |                                                                    Page   1  |
 |------------------------------------------------------------------------------|
-|  D:.../Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261123.brd    |
-|                                                    Tue Dec 01 10:49:00 2026  |
+|  D:.../Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261206-2.brd  |
+|                                                    Sun Dec 06 11:54:51 2026  |
 |------------------------------------------------------------------------------|
 | NET CHANGES                                                                  |
 |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
 |   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
 |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-  DGND         pins MOVED FROM this net (to net name listed on right)
-                                 R81.1           -2655.0 1095.00
-                                                                      N20578060
-                                 R209.1          3450.20 1680.00
-                                                                      N20564427
-                                 R229.1          -2650.0 -615.00
-                                                                      N20571316
-                - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
-               pins ADDED TO this existing net (pins not previously on any net)
-                                 SHORT1.1                       
-                                 SHORT2.1                       
-                                 SHORT3.1                       
+  S1_CBIT001   pins MOVED FROM this net (to net name listed on right)
+                                 DV2.2           1225.00  460.50
+                                                                      UT4_URW05
+                                 K1.9            1347.98  457.72
+                                                                      UT4_URW05
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  N20564427    pins ADDED TO this new net
-                                 R287.1                         
-                                 R289.2                         
-                                 SHORT1.2                       
+  S1_CBIT002   pins MOVED FROM this net (to net name listed on right)
+                                 DV3.2           1225.00 1140.50
+                                                                      UT4_URW03
+                                 K2.9            1347.98 1137.72
+                                                                      UT4_URW03
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  N20571016    pins ADDED TO this new net
-                                 R287.2                         
-                                 R290.2                         
+  S1_CBIT003   pins MOVED FROM this net (to net name listed on right)
+                                 DV4.2             60.01 1462.12
+                                                                       UT4_UW07
+                                 K3.8              67.01 1361.73
+                                                                       UT4_UW07
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  N20571316    pins ADDED TO this new net
-                                 R291.1                         
-                                 R292.2                         
-                                 SHORT2.2                       
+  S1_CBIT004   pins MOVED FROM this net (to net name listed on right)
+                                 DV5.2           -374.99 1462.12
+                                                                       UT4_UW08
+                                 K4.8            -367.99 1361.73
+                                                                       UT4_UW08
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  N20571330    pins ADDED TO this new net
-                                 R291.2                         
-                                 R293.2                         
+  S1_CBIT005   pins MOVED FROM this net (to net name listed on right)
+                                 DV6.2           -1462.1 -379.99
+                                                                      UT2_URW02
+                                 K5.8            -1361.7 -372.99
+                                                                      UT2_URW02
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  N20578060    pins ADDED TO this new net
-                                 R295.1                         
-                                 R296.2                         
-                                 SHORT3.2                       
+  S1_CBIT006   pins MOVED FROM this net (to net name listed on right)
+                                 DV7.2           1577.12  119.99
+                                                                      UT4_URW01
+                                 K6.8            1476.73  112.99
+                                                                      UT4_URW01
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  N20578078    pins ADDED TO this new net
-                                 R295.2                         
-                                 R297.2                         
+  S1_CBIT007   pins MOVED FROM this net (to net name listed on right)
+                                 DV8.2            349.99 -1452.1
+                                                                      UT2_URW01
+                                 K7.8             342.99 -1351.7
+                                                                      UT2_URW01
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_UHC4_1CMON pins ADDED TO this new net
-                                 R297.1                         
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_UHC4_1DS+ pins ADDED TO this new net
-                                 R298.1                         
+  S1_CBIT008   pins MOVED FROM this net (to net name listed on right)
+                                 DV9.2           1577.12 -560.01
+                                                                      UT2_URW03
 |------------------------------------------------------------------------------|
 |                                 ECO   REPORT                                 |
 |                                                                    Page   2  |
 |------------------------------------------------------------------------------|
-|  D:.../Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261123.brd    |
-|                                                    Tue Dec 01 10:49:00 2026  |
+|  D:.../Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261206-2.brd  |
+|                                                    Sun Dec 06 11:54:51 2026  |
 |------------------------------------------------------------------------------|
 | NET CHANGES                                                                  |
 |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
 |   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
 |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-  S1_UHC4_1DS- pins ADDED TO this new net
-                                 R296.1                         
+                                 K8.8            1476.73 -567.01
+                                                                      UT2_URW03
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_UHC4_1S   pins ADDED TO this existing net (pins not previously on any net)
-                                 R298.2                         
+  S1_CBIT009   pins MOVED FROM this net (to net name listed on right)
+                                 DV10.2          -130.01 -1452.1
+                                                                      UT2_URW00
+                                 K9.8            -137.01 -1351.7
+                                                                      UT2_URW00
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_UHC4_2CMON pins ADDED TO this new net
-                                 R290.1                         
+  S1_CBIT010   pins MOVED FROM this net (to net name listed on right)
+                                 DV11.2          2527.12  629.99
+                                                                      UT4_URW02
+                                 K10.8           2426.73  622.99
+                                                                      UT4_URW02
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_UHC4_2DS+ pins ADDED TO this new net
-                                 R288.1                         
+  S1_CBIT011   pins MOVED FROM this net (to net name listed on right)
+                                 DV12.2          2527.12 1309.99
+                                                                      UT4_URW00
+                                 K11.8           2426.73 1302.99
+                                                                      UT4_URW00
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_UHC4_2DS- pins ADDED TO this new net
-                                 R289.1                         
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_UHC4_2S   pins ADDED TO this existing net (pins not previously on any net)
-                                 R288.2                         
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_UHC4_3CMON pins ADDED TO this new net
-                                 R293.1                         
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_UHC4_3DS+ pins ADDED TO this new net
-                                 R294.1                         
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_UHC4_3DS- pins ADDED TO this new net
-                                 R292.1                         
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_UHC4_3S   pins ADDED TO this existing net (pins not previously on any net)
-                                 R294.2                         
+  S1_CBIT012   pins MOVED FROM this net (to net name listed on right)
+                                 DV13.2          3207.12 1089.99
+                                                                      UT4_URW04
+                                 K12.8           3106.73 1082.99
+                                                                      UT4_URW04
 |------------------------------------------------------------------------------|
 |                                 ECO   REPORT                                 |
 |                                                                    Page   3  |
 |------------------------------------------------------------------------------|
-|  D:.../Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261123.brd    |
-|                                                    Tue Dec 01 10:49:00 2026  |
+|  D:.../Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261206-2.brd  |
+|                                                    Sun Dec 06 11:54:51 2026  |
 |------------------------------------------------------------------------------|
-| COMPONENT DEFINITION added to design                                         |
+| NET CHANGES                                                                  |
 |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-|    device type                                                               |
+|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
 |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
- 2.32K-1-S6-YA_R0603_2.32K-1-S6-
-|------------------------------------------------------------------------------|
-|                                 ECO   REPORT                                 |
-|                                                                    Page   4  |
 |------------------------------------------------------------------------------|
-|  D:.../Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261123.brd    |
-|                                                    Tue Dec 01 10:49:00 2026  |
-|------------------------------------------------------------------------------|
-| COMPONENTS ADDED to design                                                   |
-|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-|    ref des        |    device type                                           |
-|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
- R287                2.32K-1-S6-YA_R0603_2.32K-1-S6- 
- R288                0-1-S8-YA_R0805_0-1-S8-YA 
- R289                0-1-S8-YA_R0805_0-1-S8-YA 
- R290                0-1-S8-YA_R0805_0-1-S8-YA 
- R291                2.32K-1-S6-YA_R0603_2.32K-1-S6- 
- R292                0-1-S8-YA_R0805_0-1-S8-YA 
- R293                0-1-S8-YA_R0805_0-1-S8-YA 
- R294                0-1-S8-YA_R0805_0-1-S8-YA 
- R295                2.32K-1-S6-YA_R0603_2.32K-1-S6- 
- R296                0-1-S8-YA_R0805_0-1-S8-YA 
- R297                0-1-S8-YA_R0805_0-1-S8-YA 
- R298                0-1-S8-YA_R0805_0-1-S8-YA 
- SHORT1              SHORT_DEFAULT_SHORT_SMALL_SHORT 
- SHORT2              SHORT_DEFAULT_SHORT_SMALL_SHORT 
- SHORT3              SHORT_DEFAULT_SHORT_SMALL_SHORT 
-|------------------------------------------------------------------------------|
-|                                 ECO   REPORT                                 |
-|                                                                    Page   5  |
-|------------------------------------------------------------------------------|
-|  D:.../Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261123.brd    |
-|                                                    Tue Dec 01 10:49:00 2026  |
-|------------------------------------------------------------------------------|
-| SLOT PROPERTIES added to design                                              |
-|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-|   slot_id    |   x   |   y   |   property   |             value              |
-|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
- R287.2                         PRIM_FILE      .\pstchip.dat
- R288.2                         PRIM_FILE      .\pstchip.dat
- R289.2                         PRIM_FILE      .\pstchip.dat
- R290.2                         PRIM_FILE      .\pstchip.dat
- R291.2                         PRIM_FILE      .\pstchip.dat
- R292.2                         PRIM_FILE      .\pstchip.dat
- R293.2                         PRIM_FILE      .\pstchip.dat
- R294.2                         PRIM_FILE      .\pstchip.dat
- R295.2                         PRIM_FILE      .\pstchip.dat
- R296.2                         PRIM_FILE      .\pstchip.dat
- R297.2                         PRIM_FILE      .\pstchip.dat
- R298.2                         PRIM_FILE      .\pstchip.dat
- SHORT1.2                       PRIM_FILE      .\pstchip.dat
- SHORT2.2                       PRIM_FILE      .\pstchip.dat
- SHORT3.2                       PRIM_FILE      .\pstchip.dat
-|------------------------------------------------------------------------------|
-|       Nets changed          :      33                                        |
-|       Comp definitions added:       1                                        |
-|       Components added      :      15                                        |
-|       Slot property added   :      15                                        |
+|       Nets changed          :      24                                        |
 |                                                                              |
-|   Total ECO changes reported:      64                                        |
+|   Total ECO changes reported:      24                                        |
 |------------------------------------------------------------------------------|
