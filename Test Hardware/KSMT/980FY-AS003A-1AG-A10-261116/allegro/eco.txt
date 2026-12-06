@@ -2,108 +2,151 @@
 |                                 ECO   REPORT                                 |
 |                                                                    Page   1  |
 |------------------------------------------------------------------------------|
-|  D:.../Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261206-2.brd  |
-|                                                    Sun Dec 06 11:54:51 2026  |
+|  D:.../Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261207-1.brd  |
+|                                                    Mon Dec 07 02:56:27 2026  |
 |------------------------------------------------------------------------------|
 | NET CHANGES                                                                  |
 |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
 |   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
 |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-  S1_CBIT001   pins MOVED FROM this net (to net name listed on right)
-                                 DV2.2           1225.00  460.50
-                                                                      UT4_URW05
-                                 K1.9            1347.98  457.72
-                                                                      UT4_URW05
+  S1_UHC4_1CMON pins MOVED FROM this net (to net name listed on right)
+                                 R297.1          -3472.6 3127.26
+                                                                  UHC230A_CMON3
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CBIT002   pins MOVED FROM this net (to net name listed on right)
-                                 DV3.2           1225.00 1140.50
-                                                                      UT4_URW03
-                                 K2.9            1347.98 1137.72
-                                                                      UT4_URW03
+  S1_UHC4_1DS+ pins MOVED FROM this net (to net name listed on right)
+                                 R298.1          -2673.4 1114.98
+                                                                   UHC230A_DS3+
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CBIT003   pins MOVED FROM this net (to net name listed on right)
-                                 DV4.2             60.01 1462.12
-                                                                       UT4_UW07
-                                 K3.8              67.01 1361.73
-                                                                       UT4_UW07
+  S1_UHC4_1DS- pins MOVED FROM this net (to net name listed on right)
+                                 R296.1          -3469.6 3041.15
+                                                                   UHC230A_DS3-
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CBIT004   pins MOVED FROM this net (to net name listed on right)
-                                 DV5.2           -374.99 1462.12
-                                                                       UT4_UW08
-                                 K4.8            -367.99 1361.73
-                                                                       UT4_UW08
+  S1_UHC4_1F   pins MOVED FROM this net (to net name listed on right)
+                                 R80.2           -2729.8  915.00
+                                                                     UHC230A_P3
+                                 R165.2          -2729.8  825.00
+                                                                     UHC230A_P3
+                                 R166.2          -2729.8  645.00
+                                                                     UHC230A_P3
+                                 R167.2          -2729.8  735.00
+                                                                     UHC230A_P3
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CBIT005   pins MOVED FROM this net (to net name listed on right)
-                                 DV6.2           -1462.1 -379.99
-                                                                      UT2_URW02
-                                 K5.8            -1361.7 -372.99
-                                                                      UT2_URW02
+  S1_UHC4_1GS  pins MOVED FROM this net (to net name listed on right)
+                                 R81.2           -3469.8 2957.81
+                                                                    UHC230A_GS3
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CBIT006   pins MOVED FROM this net (to net name listed on right)
-                                 DV7.2           1577.12  119.99
-                                                                      UT4_URW01
-                                 K6.8            1476.73  112.99
-                                                                      UT4_URW01
+  S1_UHC4_1S   pins MOVED FROM this net (to net name listed on right)
+                                 R79.2           -2729.8 1005.00
+                                                                    UHC230A_PS3
+                                 R298.2          -2748.2 1114.98
+                                                                    UHC230A_PS3
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CBIT007   pins MOVED FROM this net (to net name listed on right)
-                                 DV8.2            349.99 -1452.1
-                                                                      UT2_URW01
-                                 K7.8             342.99 -1351.7
-                                                                      UT2_URW01
+  S1_UHC4_2CMON pins MOVED FROM this net (to net name listed on right)
+                                 R290.1          -3852.1 3126.05
+                                                                  UHC430B_CMON1
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CBIT008   pins MOVED FROM this net (to net name listed on right)
-                                 DV9.2           1577.12 -560.01
-                                                                      UT2_URW03
+  S1_UHC4_2DS+ pins MOVED FROM this net (to net name listed on right)
+                                 R288.1          3450.41 1659.45
+                                                                   UHC430B_DS1+
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  S1_UHC4_2DS- pins MOVED FROM this net (to net name listed on right)
+                                 R289.1          -3849.1 3039.94
+                                                                   UHC430B_DS1-
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  S1_UHC4_2F   pins MOVED FROM this net (to net name listed on right)
 |------------------------------------------------------------------------------|
 |                                 ECO   REPORT                                 |
 |                                                                    Page   2  |
 |------------------------------------------------------------------------------|
-|  D:.../Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261206-2.brd  |
-|                                                    Sun Dec 06 11:54:51 2026  |
+|  D:.../Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261207-1.brd  |
+|                                                    Mon Dec 07 02:56:27 2026  |
 |------------------------------------------------------------------------------|
 | NET CHANGES                                                                  |
 |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
 |   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
 |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-                                 K8.8            1476.73 -567.01
-                                                                      UT2_URW03
+                                 R201.2          3525.00 1230.00
+                                                                     UHC430B_P1
+                                 R202.2          3525.00 1320.00
+                                                                     UHC430B_P1
+                                 R203.2          3525.00 1410.00
+                                                                     UHC430B_P1
+                                 R208.2          3525.00 1500.00
+                                                                     UHC430B_P1
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CBIT009   pins MOVED FROM this net (to net name listed on right)
-                                 DV10.2          -130.01 -1452.1
-                                                                      UT2_URW00
-                                 K9.8            -137.01 -1351.7
-                                                                      UT2_URW00
+  S1_UHC4_2GS  pins MOVED FROM this net (to net name listed on right)
+                                 R209.2          -3849.3 2956.60
+                                                                    UHC430B_GS1
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CBIT010   pins MOVED FROM this net (to net name listed on right)
-                                 DV11.2          2527.12  629.99
-                                                                      UT4_URW02
-                                 K10.8           2426.73  622.99
-                                                                      UT4_URW02
+  S1_UHC4_2S   pins MOVED FROM this net (to net name listed on right)
+                                 R207.2          3525.00 1590.00
+                                                                    UHC430B_PS1
+                                 R288.2          3525.21 1659.45
+                                                                    UHC430B_PS1
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CBIT011   pins MOVED FROM this net (to net name listed on right)
-                                 DV12.2          2527.12 1309.99
-                                                                      UT4_URW00
-                                 K11.8           2426.73 1302.99
-                                                                      UT4_URW00
+  S1_UHC4_3CMON pins MOVED FROM this net (to net name listed on right)
+                                 R293.1          -3462.7 2741.99
+                                                                  UHC230A_CMON4
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CBIT012   pins MOVED FROM this net (to net name listed on right)
-                                 DV13.2          3207.12 1089.99
-                                                                      UT4_URW04
-                                 K12.8           3106.73 1082.99
-                                                                      UT4_URW04
+  S1_UHC4_3DS+ pins MOVED FROM this net (to net name listed on right)
+                                 R294.1          -2650.0 -604.03
+                                                                   UHC230A_DS4+
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  S1_UHC4_3DS- pins MOVED FROM this net (to net name listed on right)
+                                 R292.1          -3459.8 2655.88
+                                                                   UHC230A_DS4-
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  S1_UHC4_3F   pins MOVED FROM this net (to net name listed on right)
+                                 R221.2          -2724.8 -795.00
+                                                                     UHC230A_P4
+                                 R222.2          -2724.8 -885.00
+                                                                     UHC230A_P4
+                                 R223.2          -2724.8 -975.00
+                                                                     UHC230A_P4
+                                 R228.2          -2724.8 -1065.0
+                                                                     UHC230A_P4
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  S1_UHC4_3GS  pins MOVED FROM this net (to net name listed on right)
+                                 R229.2          -3460.0 2572.54
+                                                                    UHC230A_GS4
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
 |------------------------------------------------------------------------------|
 |                                 ECO   REPORT                                 |
 |                                                                    Page   3  |
 |------------------------------------------------------------------------------|
-|  D:.../Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261206-2.brd  |
-|                                                    Sun Dec 06 11:54:51 2026  |
+|  D:.../Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261207-1.brd  |
+|                                                    Mon Dec 07 02:56:27 2026  |
 |------------------------------------------------------------------------------|
 | NET CHANGES                                                                  |
 |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
 |   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
 |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+  S1_UHC4_3S   pins MOVED FROM this net (to net name listed on right)
+                                 R227.2          -2724.8 -705.00
+                                                                    UHC230A_PS4
+                                 R294.2          -2724.8 -604.03
+                                                                    UHC230A_PS4
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   4  |
 |------------------------------------------------------------------------------|
-|       Nets changed          :      24                                        |
+|  D:.../Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261207-1.brd  |
+|                                                    Mon Dec 07 02:56:27 2026  |
+|------------------------------------------------------------------------------|
+| SHAPE MOVED TO DUMMY NET                                                    |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|     net  name                  |   layer      |    first point on shape      |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ S1_UHC4_1CMON                    L07_DIG        (-3726.36 5330.98)
+ S1_UHC4_1F                       L26_POWER      (-4033.74 595.74)
+ S1_UHC4_2CMON                    L09_DIG        (-3681.88 5729.58)
+ S1_UHC4_2F                       L25_POWER      (3501.81 1182.67)
+ S1_UHC4_3DS+                     L32_DIG        (-3709.72 5218.98)
+ S1_UHC4_3F                       L23_POWER      (-4060.75 -1109.86)
+ S1_UHC4_3GS                      L23_POWER      (-3609.25 5228.69)
+|------------------------------------------------------------------------------|
+|       Nets changed          :      30                                        |
+|       Shapes to dummy net   :       7                                        |
 |                                                                              |
-|   Total ECO changes reported:      24                                        |
+|   Total ECO changes reported:      37                                        |
 |------------------------------------------------------------------------------|

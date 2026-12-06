@@ -1,5 +1,5 @@
 FILE_TYPE=LIBRARY_PARTS;
-{ Using PSTWRITER 16.6.0 d001Nov-22-2026 at 16:39:27}
+{ Using PSTWRITER 16.6.0 d001Dec-01-2026 at 10:48:58}
 primitive 'REF-CODE-PCB_PCB_CODE_REF-CODE-';
   pin
     '1':
@@ -17151,6 +17151,21 @@ primitive '4.7K-1-S4-WA_R0402_NC/4.7K-1-S4';
     PART_NAME='4.7K-1-S4-WA';
     JEDEC_TYPE='R0402';
     VALUE='NC/4.7K-1-S4-WA';
+  end_body;
+end_primitive;
+primitive '2.32K-1-S6-YA_R0603_2.32K-1-S6-';
+  pin
+    '1':
+      PIN_NUMBER='(1)';
+      PINUSE='UNSPEC';
+    '2':
+      PIN_NUMBER='(2)';
+      PINUSE='UNSPEC';
+  end_pin;
+  body
+    PART_NAME='2.32K-1-S6-YA';
+    JEDEC_TYPE='R0603';
+    VALUE='2.32K-1-S6-YA';
   end_body;
 end_primitive;
 primitive '10K-1-S6_R0603_10K-1-S6';

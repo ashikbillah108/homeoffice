@@ -2,9 +2,9 @@
 (                                                                     )
 (    Allegro Netrev Import Logic                                      )
 (                                                                     )
-(    Drawing          : AS003A_20261206-2.brd                         )
+(    Drawing          : AS003A_20261207-1.brd                         )
 (    Software Version : 16.6-2015S060                                 )
-(    Date/Time        : Sun Dec 06 11:54:51 2026                      )
+(    Date/Time        : Mon Dec 07 02:56:27 2026                      )
 (                                                                     )
 (---------------------------------------------------------------------)
 
@@ -19,19 +19,19 @@ Missing symbol has error:    No
 DRC update:                  Yes
 Schematic directory:         'D:\ITEST\HOMEOFFICE\TEST HARDWARE\KSMT\980FY-AS003A-1AG-A10-261116\allegro'
 Design Directory:            'D:/iTest/homeoffice/Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116'
-Old design name:             'D:/iTest/homeoffice/Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261206-2.brd'
-New design name:             'D:/iTest/homeoffice/Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261206-3.brd'
+Old design name:             'D:/iTest/homeoffice/Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261207-1.brd'
+New design name:             'D:/iTest/homeoffice/Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261207-2.brd'
 
-CmdLine: netrev.exe -y 1 -z -i D:\ITEST\HOMEOFFICE\TEST HARDWARE\KSMT\980FY-AS003A-1AG-A10-261116\allegro D:\iTest\homeoffice\Test Hardware\KSMT\980FY-AS003A-1AG-A10-261116\AS003A_20261206-2.brd D:\iTest\homeoffice\Test Hardware\KSMT\980FY-AS003A-1AG-A10-261116\AS003A_20261206-3.brd
+CmdLine: netrev.exe -y 1 -z -i D:\ITEST\HOMEOFFICE\TEST HARDWARE\KSMT\980FY-AS003A-1AG-A10-261116\allegro D:\iTest\homeoffice\Test Hardware\KSMT\980FY-AS003A-1AG-A10-261116\AS003A_20261207-1.brd D:\iTest\homeoffice\Test Hardware\KSMT\980FY-AS003A-1AG-A10-261116\AS003A_20261207-2.brd
 
 ------ Preparing to read pst files ------
 
 Starting to read D:/ITEST/HOMEOFFICE/TEST HARDWARE/KSMT/980FY-AS003A-1AG-A10-261116/allegro/pstchip.dat 
-   Finished reading D:/ITEST/HOMEOFFICE/TEST HARDWARE/KSMT/980FY-AS003A-1AG-A10-261116/allegro/pstchip.dat (00:00:00.04)
+   Finished reading D:/ITEST/HOMEOFFICE/TEST HARDWARE/KSMT/980FY-AS003A-1AG-A10-261116/allegro/pstchip.dat (00:00:00.07)
 Starting to read D:/ITEST/HOMEOFFICE/TEST HARDWARE/KSMT/980FY-AS003A-1AG-A10-261116/allegro/pstxprt.dat 
    Finished reading D:/ITEST/HOMEOFFICE/TEST HARDWARE/KSMT/980FY-AS003A-1AG-A10-261116/allegro/pstxprt.dat (00:00:00.02)
 Starting to read D:/ITEST/HOMEOFFICE/TEST HARDWARE/KSMT/980FY-AS003A-1AG-A10-261116/allegro/pstxnet.dat 
-   Finished reading D:/ITEST/HOMEOFFICE/TEST HARDWARE/KSMT/980FY-AS003A-1AG-A10-261116/allegro/pstxnet.dat (00:00:00.03)
+   Finished reading D:/ITEST/HOMEOFFICE/TEST HARDWARE/KSMT/980FY-AS003A-1AG-A10-261116/allegro/pstxnet.dat (00:00:00.04)
 
 ------ Oversights/Warnings/Errors ------
 
@@ -40,18 +40,18 @@ Starting to read D:/ITEST/HOMEOFFICE/TEST HARDWARE/KSMT/980FY-AS003A-1AG-A10-261
 MODULEPATH =  . 
            C:/Cadence/SPB_16.6/share/local/pcb/modules 
 
-PSMPATH =  D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB 
-           D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/PACKAGE_SYMBOLS 
+PSMPATH =  D:/iTest/homeoffice/Test Hardware/KSMT/980RT-8730CN-18K-A10/LIB/ 
+           D:/iTest/homeoffice/Test Hardware/KSMT/980K2-260817-1A4-A10/In Progress/LIB/ 
 
-PADPATH =  D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/PADSTACK 
-           D:/iTest/homeoffice/Test Hardware/Gen_LB/ChatGPT/Project_Files/EXTRACTED_TEMPLATE_LIB 
+PADPATH =  D:/iTest/homeoffice/Test Hardware/KSMT/980RT-8730CN-18K-A10/LIB/ 
+           D:/iTest/homeoffice/Test Hardware/KSMT/980K2-260817-1A4-A10/In Progress/LIB/ 
 
 
 ------ Summary Statistics ------
 
 
-netrev run on Dec 6 11:54:51 2026
-   DESIGN NAME : '980FY-AS003A-1AG-A10_261206'
+netrev run on Dec 7 2:56:27 2026
+   DESIGN NAME : '980FY-AS003A-1AG-A10_261207'
    PACKAGING ON Aug  3 2015 18:16:55
 
    COMPILE 'logic'
@@ -75,6 +75,6 @@ netrev run on Dec 6 11:54:51 2026
  No oversight detected
  No warning detected
 
-cpu time      0:36:14
-elapsed time  0:00:21
+cpu time      1:03:16
+elapsed time  0:00:38
 

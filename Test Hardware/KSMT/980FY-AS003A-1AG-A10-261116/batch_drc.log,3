@@ -2,9 +2,9 @@
 (                                                                     )
 (    DRC Update                                                       )
 (                                                                     )
-(    Drawing          : AS003A_20261201-2.brd                         )
+(    Drawing          : AS003A_20261206-3.brd                         )
 (    Software Version : 16.6-2015S060                                 )
-(    Date/Time        : Tue Dec 01 12:30:49 2026                      )
+(    Date/Time        : Mon Dec 07 01:37:44 2026                      )
 (                                                                     )
 (---------------------------------------------------------------------)
 
@@ -20,8 +20,8 @@
  ========= check standalone text              0:00:00
  ========= check standalone rectangles        0:00:00
 
- ..... Total number of DRC errors  3373
+ ..... Total number of DRC errors  3451
 
- ..... DRC update completed, total CPU time   0:00:11
+ ..... DRC update completed, total CPU time   0:00:17
  *************************************************************************
 

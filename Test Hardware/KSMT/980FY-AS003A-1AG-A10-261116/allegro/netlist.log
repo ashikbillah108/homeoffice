@@ -1,4 +1,4 @@
-{ Using PSTWRITER 16.6.0 d001Dec-06-2026 at 11:54:47 }
+{ Using PSTWRITER 16.6.0 d001Dec-07-2026 at 02:56:23 }
 
 #1 WARNING(ORCAP-36038): "No_connect" property on Pin "UTL3.B05" ignored for UTL3: SCHEMATIC1, T02.GROUP2.U3 (26.10, 10.30). Connecting pin to net "UT3_URW05".
 #2 WARNING(ORCAP-36038): "No_connect" property on Pin "UTL3.A01" ignored for UTL3: SCHEMATIC1, T02.GROUP2.U3 (26.10, 10.30). Connecting pin to net "UT3_URW00".

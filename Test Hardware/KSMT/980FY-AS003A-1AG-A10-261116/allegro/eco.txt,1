@@ -2,842 +2,108 @@
 |                                 ECO   REPORT                                 |
 |                                                                    Page   1  |
 |------------------------------------------------------------------------------|
-|  D:.../Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261205-1.brd  |
-|                                                    Sun Dec 06 09:46:25 2026  |
+|  D:.../Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261206-2.brd  |
+|                                                    Sun Dec 06 11:54:51 2026  |
 |------------------------------------------------------------------------------|
 | NET CHANGES                                                                  |
 |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
 |   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
 |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-  CSDPS225GS2  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS225.A1     -650.00 4750.00
-                                                                    CSDPS225GS1
+  S1_CBIT001   pins MOVED FROM this net (to net name listed on right)
+                                 DV2.2           1225.00  460.50
+                                                                      UT4_URW05
+                                 K1.9            1347.98  457.72
+                                                                      UT4_URW05
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS225GS3  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS225.D4     -950.00 4450.00
-                                                                    CSDPS225GS1
+  S1_CBIT002   pins MOVED FROM this net (to net name listed on right)
+                                 DV3.2           1225.00 1140.50
+                                                                      UT4_URW03
+                                 K2.9            1347.98 1137.72
+                                                                      UT4_URW03
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS225GS4  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS225.A3     -850.00 4750.00
-                                                                    CSDPS225GS1
+  S1_CBIT003   pins MOVED FROM this net (to net name listed on right)
+                                 DV4.2             60.01 1462.12
+                                                                       UT4_UW07
+                                 K3.8              67.01 1361.73
+                                                                       UT4_UW07
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS225GS5  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS225.D6     -1150.0 4450.00
-                                                                    CSDPS225GS1
+  S1_CBIT004   pins MOVED FROM this net (to net name listed on right)
+                                 DV5.2           -374.99 1462.12
+                                                                       UT4_UW08
+                                 K4.8            -367.99 1361.73
+                                                                       UT4_UW08
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS225GS6  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS225.A5     -1050.0 4750.00
-                                                                    CSDPS225GS1
+  S1_CBIT005   pins MOVED FROM this net (to net name listed on right)
+                                 DV6.2           -1462.1 -379.99
+                                                                      UT2_URW02
+                                 K5.8            -1361.7 -372.99
+                                                                      UT2_URW02
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS225GS7  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS225.D8     -1350.0 4450.00
-                                                                    CSDPS225GS1
+  S1_CBIT006   pins MOVED FROM this net (to net name listed on right)
+                                 DV7.2           1577.12  119.99
+                                                                      UT4_URW01
+                                 K6.8            1476.73  112.99
+                                                                      UT4_URW01
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS225GS8  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS225.A7     -1250.0 4750.00
-                                                                    CSDPS225GS1
+  S1_CBIT007   pins MOVED FROM this net (to net name listed on right)
+                                 DV8.2            349.99 -1452.1
+                                                                      UT2_URW01
+                                 K7.8             342.99 -1351.7
+                                                                      UT2_URW01
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS225GS11 pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS225.D12    -1750.0 4450.00
-                                                                   CSDPS225GS10
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS225GS12 pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS225.A11    -1650.0 4750.00
-                                                                   CSDPS225GS10
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS225GS14 pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS225.A13    -1850.0 4750.00
-                                                                   CSDPS225GS13
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS225GS15 pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS225.D16    -2150.0 4450.00
-                                                                   CSDPS225GS13
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS225P2   pins MOVED FROM this net (to net name listed on right)
+  S1_CBIT008   pins MOVED FROM this net (to net name listed on right)
+                                 DV9.2           1577.12 -560.01
+                                                                      UT2_URW03
 |------------------------------------------------------------------------------|
 |                                 ECO   REPORT                                 |
 |                                                                    Page   2  |
 |------------------------------------------------------------------------------|
-|  D:.../Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261205-1.brd  |
-|                                                    Sun Dec 06 09:46:25 2026  |
+|  D:.../Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261206-2.brd  |
+|                                                    Sun Dec 06 11:54:51 2026  |
 |------------------------------------------------------------------------------|
 | NET CHANGES                                                                  |
 |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
 |   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
 |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-                                 CSDPS225.C2     -750.00 4550.00
-                                                                     CSDPS225P1
+                                 K8.8            1476.73 -567.01
+                                                                      UT2_URW03
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS225P3   pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS225.B3     -850.00 4650.00
-                                                                     CSDPS225P1
+  S1_CBIT009   pins MOVED FROM this net (to net name listed on right)
+                                 DV10.2          -130.01 -1452.1
+                                                                      UT2_URW00
+                                 K9.8            -137.01 -1351.7
+                                                                      UT2_URW00
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS225P4   pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS225.C4     -950.00 4550.00
-                                                                     CSDPS225P1
+  S1_CBIT010   pins MOVED FROM this net (to net name listed on right)
+                                 DV11.2          2527.12  629.99
+                                                                      UT4_URW02
+                                 K10.8           2426.73  622.99
+                                                                      UT4_URW02
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS225P5   pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS225.B5     -1050.0 4650.00
-                                                                     CSDPS225P1
+  S1_CBIT011   pins MOVED FROM this net (to net name listed on right)
+                                 DV12.2          2527.12 1309.99
+                                                                      UT4_URW00
+                                 K11.8           2426.73 1302.99
+                                                                      UT4_URW00
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS225P6   pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS225.C6     -1150.0 4550.00
-                                                                     CSDPS225P1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS225P7   pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS225.B7     -1250.0 4650.00
-                                                                     CSDPS225P1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS225P8   pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS225.C8     -1350.0 4550.00
-                                                                     CSDPS225P1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS225P11  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS225.B11    -1650.0 4650.00
-                                                                    CSDPS225P10
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS225P12  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS225.C12    -1750.0 4550.00
-                                                                    CSDPS225P10
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS225P14  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS225.C14    -1950.0 4550.00
-                                                                    CSDPS225P13
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS225P15  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS225.B15    -2050.0 4650.00
-                                                                    CSDPS225P13
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS225PS2  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS225.A2     -750.00 4750.00
+  S1_CBIT012   pins MOVED FROM this net (to net name listed on right)
+                                 DV13.2          3207.12 1089.99
+                                                                      UT4_URW04
+                                 K12.8           3106.73 1082.99
+                                                                      UT4_URW04
 |------------------------------------------------------------------------------|
 |                                 ECO   REPORT                                 |
 |                                                                    Page   3  |
 |------------------------------------------------------------------------------|
-|  D:.../Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261205-1.brd  |
-|                                                    Sun Dec 06 09:46:25 2026  |
+|  D:.../Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261206-2.brd  |
+|                                                    Sun Dec 06 11:54:51 2026  |
 |------------------------------------------------------------------------------|
 | NET CHANGES                                                                  |
 |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
 |   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
 |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-                                                                    CSDPS225PS1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS225PS3  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS225.D3     -850.00 4450.00
-                                                                    CSDPS225PS1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS225PS4  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS225.A4     -950.00 4750.00
-                                                                    CSDPS225PS1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS225PS5  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS225.D5     -1050.0 4450.00
-                                                                    CSDPS225PS1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS225PS6  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS225.A6     -1150.0 4750.00
-                                                                    CSDPS225PS1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS225PS7  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS225.D7     -1250.0 4450.00
-                                                                    CSDPS225PS1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS225PS8  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS225.A8     -1350.0 4750.00
-                                                                    CSDPS225PS1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS225PS11 pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS225.D11    -1650.0 4450.00
-                                                                   CSDPS225PS10
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS225PS12 pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS225.A12    -1750.0 4750.00
-                                                                   CSDPS225PS10
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS225PS14 pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS225.A14    -1950.0 4750.00
-                                                                   CSDPS225PS13
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS225PS15 pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS225.D15    -2050.0 4450.00
-                                                                   CSDPS225PS13
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229GS2  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.A1     -3550.0 4750.00
-                                                                    CSDPS229GS1
-|------------------------------------------------------------------------------|
-|                                 ECO   REPORT                                 |
-|                                                                    Page   4  |
 |------------------------------------------------------------------------------|
-|  D:.../Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261205-1.brd  |
-|                                                    Sun Dec 06 09:46:25 2026  |
-|------------------------------------------------------------------------------|
-| NET CHANGES                                                                  |
-|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
-|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-  CSDPS229GS3  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.D4     -3850.0 4450.00
-                                                                    CSDPS229GS1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229GS4  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.A3     -3750.0 4750.00
-                                                                    CSDPS229GS1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229GS5  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.D6     -4050.0 4450.00
-                                                                    CSDPS229GS1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229GS6  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.A5     -3950.0 4750.00
-                                                                    CSDPS229GS1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229GS7  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.D8     -4250.0 4450.00
-                                                                    CSDPS229GS1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229GS8  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.A7     -4150.0 4750.00
-                                                                    CSDPS229GS1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229GS9  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.D10    -4450.0 4450.00
-                                                                   CSDPS229GS10
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229GS11 pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.D12    -4650.0 4450.00
-                                                                   CSDPS229GS10
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229GS12 pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.A11    -4550.0 4750.00
-                                                                   CSDPS229GS10
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229GS13 pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.D14    -4850.0 4450.00
-                                                                   CSDPS229GS10
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229GS14 pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.A13    -4750.0 4750.00
-                                                                   CSDPS229GS10
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229GS15 pins MOVED FROM this net (to net name listed on right)
-|------------------------------------------------------------------------------|
-|                                 ECO   REPORT                                 |
-|                                                                    Page   5  |
-|------------------------------------------------------------------------------|
-|  D:.../Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261205-1.brd  |
-|                                                    Sun Dec 06 09:46:25 2026  |
-|------------------------------------------------------------------------------|
-| NET CHANGES                                                                  |
-|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
-|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-                                 CSDPS229.D16    -5050.0 4450.00
-                                                                   CSDPS229GS10
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229GS16 pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.A15    -4950.0 4750.00
-                                                                   CSDPS229GS10
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229P2   pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.C2     -3650.0 4550.00
-                                                                     CSDPS229P1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229P3   pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.B3     -3750.0 4650.00
-                                                                     CSDPS229P1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229P4   pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.C4     -3850.0 4550.00
-                                                                     CSDPS229P1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229P5   pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.B5     -3950.0 4650.00
-                                                                     CSDPS229P1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229P6   pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.C6     -4050.0 4550.00
-                                                                     CSDPS229P1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229P7   pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.B7     -4150.0 4650.00
-                                                                     CSDPS229P1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229P8   pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.C8     -4250.0 4550.00
-                                                                     CSDPS229P1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229P9   pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.B9     -4350.0 4650.00
-                                                                    CSDPS229P10
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229P11  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.B11    -4550.0 4650.00
-                                                                    CSDPS229P10
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229P12  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.C12    -4650.0 4550.00
-|------------------------------------------------------------------------------|
-|                                 ECO   REPORT                                 |
-|                                                                    Page   6  |
-|------------------------------------------------------------------------------|
-|  D:.../Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261205-1.brd  |
-|                                                    Sun Dec 06 09:46:25 2026  |
-|------------------------------------------------------------------------------|
-| NET CHANGES                                                                  |
-|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
-|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-                                                                    CSDPS229P10
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229P13  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.B13    -4750.0 4650.00
-                                                                    CSDPS229P10
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229P14  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.C14    -4850.0 4550.00
-                                                                    CSDPS229P10
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229P15  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.B15    -4950.0 4650.00
-                                                                    CSDPS229P10
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229P16  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.C16    -5050.0 4550.00
-                                                                    CSDPS229P10
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229PS2  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.A2     -3650.0 4750.00
-                                                                    CSDPS229PS1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229PS3  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.D3     -3750.0 4450.00
-                                                                    CSDPS229PS1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229PS4  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.A4     -3850.0 4750.00
-                                                                    CSDPS229PS1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229PS5  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.D5     -3950.0 4450.00
-                                                                    CSDPS229PS1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229PS6  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.A6     -4050.0 4750.00
-                                                                    CSDPS229PS1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229PS7  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.D7     -4150.0 4450.00
-                                                                    CSDPS229PS1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229PS8  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.A8     -4250.0 4750.00
-                                                                    CSDPS229PS1
-|------------------------------------------------------------------------------|
-|                                 ECO   REPORT                                 |
-|                                                                    Page   7  |
-|------------------------------------------------------------------------------|
-|  D:.../Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261205-1.brd  |
-|                                                    Sun Dec 06 09:46:25 2026  |
-|------------------------------------------------------------------------------|
-| NET CHANGES                                                                  |
-|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
-|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-  CSDPS229PS9  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.D9     -4350.0 4450.00
-                                                                   CSDPS229PS10
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229PS11 pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.D11    -4550.0 4450.00
-                                                                   CSDPS229PS10
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229PS12 pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.A12    -4650.0 4750.00
-                                                                   CSDPS229PS10
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229PS13 pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.D13    -4750.0 4450.00
-                                                                   CSDPS229PS10
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229PS14 pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.A14    -4850.0 4750.00
-                                                                   CSDPS229PS10
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229PS15 pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.D15    -4950.0 4450.00
-                                                                   CSDPS229PS10
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS229PS16 pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS229.A16    -5050.0 4750.00
-                                                                   CSDPS229PS10
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS425GS6  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS425.A5     -1050.0 5150.00
-                                                                    CSDPS425GS5
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS425GS14 pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS425.A13    -1850.0 5150.00
-                                                                   CSDPS425GS13
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS425GS15 pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS425.D16    -2150.0 4850.00
-                                                                   CSDPS425GS13
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS425GS16 pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS425.A15    -2050.0 5150.00
-                                                                   CSDPS425GS13
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS425P6   pins MOVED FROM this net (to net name listed on right)
-|------------------------------------------------------------------------------|
-|                                 ECO   REPORT                                 |
-|                                                                    Page   8  |
-|------------------------------------------------------------------------------|
-|  D:.../Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261205-1.brd  |
-|                                                    Sun Dec 06 09:46:25 2026  |
-|------------------------------------------------------------------------------|
-| NET CHANGES                                                                  |
-|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
-|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-                                 CSDPS425.C6     -1150.0 4950.00
-                                                                     CSDPS425P5
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS425P14  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS425.C14    -1950.0 4950.00
-                                                                    CSDPS425P13
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS425P15  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS425.B15    -2050.0 5050.00
-                                                                    CSDPS425P13
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS425P16  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS425.C16    -2150.0 4950.00
-                                                                    CSDPS425P13
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS425PS6  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS425.A6     -1150.0 5150.00
-                                                                    CSDPS425PS5
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS425PS14 pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS425.A14    -1950.0 5150.00
-                                                                   CSDPS425PS13
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS425PS15 pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS425.D15    -2050.0 4850.00
-                                                                   CSDPS425PS13
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS425PS16 pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS425.A16    -2150.0 5150.00
-                                                                   CSDPS425PS13
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS429GS2  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS429.A1     -3550.0 5150.00
-                                                                    CSDPS429GS1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS429GS12 pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS429.A11    -4550.0 5150.00
-                                                                   CSDPS429GS11
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS429GS13 pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS429.D14    -4850.0 4850.00
-                                                                   CSDPS429GS11
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS429GS14 pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS429.A13    -4750.0 5150.00
-|------------------------------------------------------------------------------|
-|                                 ECO   REPORT                                 |
-|                                                                    Page   9  |
-|------------------------------------------------------------------------------|
-|  D:.../Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261205-1.brd  |
-|                                                    Sun Dec 06 09:46:25 2026  |
-|------------------------------------------------------------------------------|
-| NET CHANGES                                                                  |
-|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
-|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-                                                                   CSDPS429GS11
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS429GS16 pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS429.A15    -4950.0 5150.00
-                                                                   CSDPS429GS15
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS429P2   pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS429.C2     -3650.0 4950.00
-                                                                     CSDPS429P1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS429P12  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS429.C12    -4650.0 4950.00
-                                                                    CSDPS429P11
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS429P13  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS429.B13    -4750.0 5050.00
-                                                                    CSDPS429P11
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS429P14  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS429.C14    -4850.0 4950.00
-                                                                    CSDPS429P11
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS429P16  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS429.C16    -5050.0 4950.00
-                                                                    CSDPS429P15
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS429PS2  pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS429.A2     -3650.0 5150.00
-                                                                    CSDPS429PS1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS429PS12 pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS429.A12    -4650.0 5150.00
-                                                                   CSDPS429PS11
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS429PS13 pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS429.D13    -4750.0 4850.00
-                                                                   CSDPS429PS11
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS429PS14 pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS429.A14    -4850.0 5150.00
-                                                                   CSDPS429PS11
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  CSDPS429PS16 pins MOVED FROM this net (to net name listed on right)
-                                 CSDPS429.A16    -5050.0 5150.00
-                                                                   CSDPS429PS15
-|------------------------------------------------------------------------------|
-|                                 ECO   REPORT                                 |
-|                                                                    Page  10  |
-|------------------------------------------------------------------------------|
-|  D:.../Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261205-1.brd  |
-|                                                    Sun Dec 06 09:46:25 2026  |
-|------------------------------------------------------------------------------|
-| NET CHANGES                                                                  |
-|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
-|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-  S1_CSDPS001F pins MOVED FROM this net (to net name listed on right)
-                                 R2.2            2705.00 -2032.4
-                                                                    CSDPS225P16
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS001GS pins MOVED FROM this net (to net name listed on right)
-                                 R3.2            2525.00 -2032.4
-                                                                   CSDPS225GS16
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS001S pins MOVED FROM this net (to net name listed on right)
-                                 R1.2            2615.00 -2032.4
-                                                                   CSDPS225PS16
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS002F pins MOVED FROM this net (to net name listed on right)
-                                 R9.2            1880.00 -2032.4
-                                                                     CSDPS429P3
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS002GS pins MOVED FROM this net (to net name listed on right)
-                                 R8.2            1700.00 -2032.4
-                                                                    CSDPS429GS3
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS002S pins MOVED FROM this net (to net name listed on right)
-                                 R12.2           1790.00 -2032.4
-                                                                    CSDPS429PS3
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS003-1F pins MOVED FROM this net (to net name listed on right)
-                                 R15.2           4257.40  350.00
-                                                                    CSDPS225P10
-                                 R153.2          4257.40  440.00
-                                                                    CSDPS225P10
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS003-1GS pins MOVED FROM this net (to net name listed on right)
-                                 R14.2           4257.40  260.00
-                                                                   CSDPS225GS10
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS003-1S pins MOVED FROM this net (to net name listed on right)
-                                 R18.2           4257.40  170.00
-                                                                   CSDPS225PS10
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS004-1F pins MOVED FROM this net (to net name listed on right)
-                                 R21.2           4257.40 1300.00
-                                                                    CSDPS225P13
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS004-1GS pins MOVED FROM this net (to net name listed on right)
-                                 R19.2           4257.40 1210.00
-                                                                   CSDPS225GS13
-|------------------------------------------------------------------------------|
-|                                 ECO   REPORT                                 |
-|                                                                    Page  11  |
-|------------------------------------------------------------------------------|
-|  D:.../Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261205-1.brd  |
-|                                                    Sun Dec 06 09:46:25 2026  |
-|------------------------------------------------------------------------------|
-| NET CHANGES                                                                  |
-|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
-|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-  S1_CSDPS004-1S pins MOVED FROM this net (to net name listed on right)
-                                 R24.2           4257.40 1120.00
-                                                                   CSDPS225PS13
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS005-1F pins MOVED FROM this net (to net name listed on right)
-                                 R27.2           -1125.0 -2637.4
-                                                                    CSDPS429P11
-                                 R154.2          -1035.0 -2637.4
-                                                                    CSDPS429P11
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS005-1GS pins MOVED FROM this net (to net name listed on right)
-                                 R25.2           -1305.0 -2637.4
-                                                                   CSDPS429GS11
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS005-1S pins MOVED FROM this net (to net name listed on right)
-                                 R30.2           -1215.0 -2637.4
-                                                                   CSDPS429PS11
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS006-1F pins MOVED FROM this net (to net name listed on right)
-                                 R33.2           -1645.0 -2637.4
-                                                                    CSDPS425P13
-                                 R155.2          -1735.0 -2637.4
-                                                                    CSDPS425P13
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS006-1GS pins MOVED FROM this net (to net name listed on right)
-                                 R31.2           -1915.0 -2637.4
-                                                                   CSDPS425GS13
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS006-1S pins MOVED FROM this net (to net name listed on right)
-                                 R36.2           -1825.0 -2637.4
-                                                                   CSDPS425PS13
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS007-1F pins MOVED FROM this net (to net name listed on right)
-                                 R39.2           -245.00 -2637.4
-                                                                    CSDPS429P15
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS007-1GS pins MOVED FROM this net (to net name listed on right)
-                                 R37.2           -425.00 -2637.4
-                                                                   CSDPS429GS15
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS007-1S pins MOVED FROM this net (to net name listed on right)
-                                 R42.2           -335.00 -2637.4
-                                                                   CSDPS429PS15
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS008-1F pins MOVED FROM this net (to net name listed on right)
-|------------------------------------------------------------------------------|
-|                                 ECO   REPORT                                 |
-|                                                                    Page  12  |
-|------------------------------------------------------------------------------|
-|  D:.../Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261205-1.brd  |
-|                                                    Sun Dec 06 09:46:25 2026  |
-|------------------------------------------------------------------------------|
-| NET CHANGES                                                                  |
-|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
-|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-                                 R45.2           1075.00 -2637.4
-                                                                     CSDPS425P5
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS008-1GS pins MOVED FROM this net (to net name listed on right)
-                                 R43.2            895.00 -2637.4
-                                                                    CSDPS425GS5
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS008-1S pins MOVED FROM this net (to net name listed on right)
-                                 R48.2            985.00 -2637.4
-                                                                    CSDPS425PS5
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS009F pins MOVED FROM this net (to net name listed on right)
-                                 R51.2           3512.40 -665.00
-                                                                     CSDPS425P4
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS009GS pins MOVED FROM this net (to net name listed on right)
-                                 R49.2           3512.40 -845.00
-                                                                    CSDPS425GS4
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS009S pins MOVED FROM this net (to net name listed on right)
-                                 R54.2           3512.40 -755.00
-                                                                    CSDPS425PS4
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS010-1F pins MOVED FROM this net (to net name listed on right)
-                                 R57.2            405.00 -2637.4
-                                                                     CSDPS429P1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS010-1GS pins MOVED FROM this net (to net name listed on right)
-                                 R55.2            225.00 -2637.4
-                                                                    CSDPS429GS1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS010-1S pins MOVED FROM this net (to net name listed on right)
-                                 R60.2            315.00 -2637.4
-                                                                    CSDPS429PS1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS011F pins MOVED FROM this net (to net name listed on right)
-                                 R63.2           3512.40 -1315.0
-                                                                     CSDPS425P3
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS011GS pins MOVED FROM this net (to net name listed on right)
-                                 R61.2           3512.40 -1495.0
-                                                                    CSDPS425GS3
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS011S pins MOVED FROM this net (to net name listed on right)
-                                 R66.2           3512.40 -1405.0
-|------------------------------------------------------------------------------|
-|                                 ECO   REPORT                                 |
-|                                                                    Page  13  |
-|------------------------------------------------------------------------------|
-|  D:.../Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261205-1.brd  |
-|                                                    Sun Dec 06 09:46:25 2026  |
-|------------------------------------------------------------------------------|
-| NET CHANGES                                                                  |
-|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
-|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-                                                                    CSDPS425PS3
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS012F pins MOVED FROM this net (to net name listed on right)
-                                 R69.2           1105.00 -2032.4
-                                                                     CSDPS429P9
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS012GS pins MOVED FROM this net (to net name listed on right)
-                                 R68.2            925.00 -2032.4
-                                                                    CSDPS429GS9
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS012S pins MOVED FROM this net (to net name listed on right)
-                                 R72.2           1015.00 -2032.4
-                                                                    CSDPS429PS9
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS013-1F pins MOVED FROM this net (to net name listed on right)
-                                 R75.2           -2729.8  105.00
-                                                                     CSDPS229P1
-                                 R156.2          -2729.8  195.00
-                                                                     CSDPS229P1
-                                 R157.2          -2729.8  375.00
-                                                                     CSDPS229P1
-                                 R158.2          -2729.8  285.00
-                                                                     CSDPS229P1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS013-1GS pins MOVED FROM this net (to net name listed on right)
-                                 R74.2           -2729.8 -435.00
-                                                                    CSDPS229GS1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS013-1S pins MOVED FROM this net (to net name listed on right)
-                                 R78.2           -2729.8 -345.00
-                                                                    CSDPS229PS1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS014-1F pins MOVED FROM this net (to net name listed on right)
-                                 R198.2          3525.00  330.00
-                                                                     CSDPS225P1
-                                 R199.2          3525.00  420.00
-                                                                     CSDPS225P1
-                                 R200.2          3525.00  510.00
-                                                                     CSDPS225P1
-                                 R210.2          3525.00  600.00
-                                                                     CSDPS225P1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS014-1GS pins MOVED FROM this net (to net name listed on right)
-                                 R196.2          3525.00  150.00
-                                                                    CSDPS225GS1
-|------------------------------------------------------------------------------|
-|                                 ECO   REPORT                                 |
-|                                                                    Page  14  |
-|------------------------------------------------------------------------------|
-|  D:.../Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261205-1.brd  |
-|                                                    Sun Dec 06 09:46:25 2026  |
-|------------------------------------------------------------------------------|
-| NET CHANGES                                                                  |
-|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
-|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-                                 R217.2          -2724.8 -2145.0
-                                                                   CSDPS229GS10
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS014-1S pins MOVED FROM this net (to net name listed on right)
-                                 R213.2          3525.00  240.00
-                                                                    CSDPS225PS1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS015-1F pins MOVED FROM this net (to net name listed on right)
-                                 R218.2          -2724.8 -1515.0
-                                                                    CSDPS229P10
-                                 R219.2          -2724.8 -1425.0
-                                                                    CSDPS229P10
-                                 R220.2          -2724.8 -1335.0
-                                                                    CSDPS229P10
-                                 R230.2          -2724.8 -1605.0
-                                                                    CSDPS229P10
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS015-1S pins MOVED FROM this net (to net name listed on right)
-                                 R233.2          -2724.8 -2055.0
-                                                                   CSDPS229PS10
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS016F pins MOVED FROM this net (to net name listed on right)
-                                 R187.2          3512.40 -205.00
-                                                                     CSDPS425P2
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS016GS pins MOVED FROM this net (to net name listed on right)
-                                 R188.2          3512.40 -385.00
-                                                                    CSDPS425GS2
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS016S pins MOVED FROM this net (to net name listed on right)
-                                 R190.2          3512.40 -295.00
-                                                                    CSDPS425PS2
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS017F pins MOVED FROM this net (to net name listed on right)
-                                 R192.2          3512.40 -1845.0
-                                                                     CSDPS425P1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS017GS pins MOVED FROM this net (to net name listed on right)
-                                 R193.2          3512.40 -2025.0
-                                                                    CSDPS425GS1
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  S1_CSDPS017S pins MOVED FROM this net (to net name listed on right)
-                                 R195.2          3512.40 -1935.0
-                                                                    CSDPS425PS1
-|------------------------------------------------------------------------------|
-|                                 ECO   REPORT                                 |
-|                                                                    Page  15  |
-|------------------------------------------------------------------------------|
-|  D:.../Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261205-1.brd  |
-|                                                    Sun Dec 06 09:46:25 2026  |
-|------------------------------------------------------------------------------|
-| SHAPE MOVED TO DUMMY NET                                                    |
-|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-|     net  name                  |   layer      |    first point on shape      |
-|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
- S1_CSDPS001F                     L15_POWER      (2695.08 -2187.45)
- S1_CSDPS002F                     L15_POWER      (-3587.97 5308.74)
- S1_CSDPS002F                     L15_POWER      (-3587.97 5377.64)
- S1_CSDPS002F                     L15_POWER      (-3587.97 5446.54)
- S1_CSDPS002F                     L15_POWER      (-3587.97 5708.74)
- S1_CSDPS002F                     L15_POWER      (-3587.97 5777.64)
- S1_CSDPS002F                     L15_POWER      (-3656.87 5308.74)
- S1_CSDPS002F                     L15_POWER      (-3656.87 5377.64)
- S1_CSDPS002F                     L15_POWER      (-3656.87 5446.54)
- S1_CSDPS002F                     L15_POWER      (-3656.87 5708.74)
- S1_CSDPS002F                     L15_POWER      (-3656.87 5777.64)
- S1_CSDPS002F                     L15_POWER      (-3725.77 5308.74)
- S1_CSDPS002F                     L15_POWER      (-3725.77 5377.64)
- S1_CSDPS002F                     L15_POWER      (-3725.77 5446.54)
- S1_CSDPS002F                     L15_POWER      (-3725.77 5708.74)
- S1_CSDPS002F                     L15_POWER      (-3725.77 5777.64)
- S1_CSDPS002F                     L15_POWER      (-4376.77 -3793.81)
- S1_CSDPS003-1F                   L11_POWER      (4222.97 606.10)
- S1_CSDPS004-1F                   L12_POWER      (3806.10 1255.34)
- S1_CSDPS005-1F                   L12_POWER      (-4281.84 4858.81)
- S1_CSDPS006-1F                   L14_POWER      (-1781.26 -2478.99)
- S1_CSDPS007-1F                   L14_POWER      (-4563.97 4879.92)
- S1_CSDPS008-1F                   L14_POWER      (5089.27 4846.30)
- S1_CSDPS009F                     L15_POWER      (3496.53 -704.35)
- S1_CSDPS010-1F                   L20_POWER      (359.45 -2432.62)
- S1_CSDPS011F                     L20_POWER      (5353.99 4987.83)
- S1_CSDPS012F                     L20_POWER      (-5197.89 -4263.23)
- S1_CSDPS013-1F                   L22_POWER      (-4800.42 -297.83)
- S1_CSDPS014-1F                   L22_POWER      (3327.41 289.52)
- S1_CSDPS015-1F                   L25_POWER      (-2586.78 912.83)
- S1_CSDPS016F                     L23_POWER      (2746.78 -248.63)
- S1_CSDPS017F                     L25_POWER      (3147.37 -1882.46)
-|------------------------------------------------------------------------------|
-|                                 ECO   REPORT                                 |
-|                                                                    Page  16  |
-|------------------------------------------------------------------------------|
-|  D:.../Test Hardware/KSMT/980FY-AS003A-1AG-A10-261116/AS003A_20261205-1.brd  |
-|                                                    Sun Dec 06 09:46:25 2026  |
-|------------------------------------------------------------------------------|
-| SHAPE MOVED TO DUMMY NET                                                    |
-|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-|     net  name                  |   layer      |    first point on shape      |
-|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-|------------------------------------------------------------------------------|
-|       Nets changed          :     165                                        |
-|       Shapes to dummy net   :      32                                        |
+|       Nets changed          :      24                                        |
 |                                                                              |
-|   Total ECO changes reported:     197                                        |
+|   Total ECO changes reported:      24                                        |
 |------------------------------------------------------------------------------|
