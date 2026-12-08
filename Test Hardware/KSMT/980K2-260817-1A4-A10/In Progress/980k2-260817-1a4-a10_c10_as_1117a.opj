@@ -48,34 +48,238 @@
          "SCHEMATIC1")
       (Path "Outputs")
       (Select "Design Resources" ".\980k2-260817-1a4-a10_c10_as_1117a.dsn"
-         "SCHEMATIC1" "P0011_S1_DUT"))
+         "SCHEMATIC1" "P0011_S1_DUT")
+      (Select "Design Resources" ".\980k2-260817-1a4-a10_c10_as_1117a.dsn"
+         "SCHEMATIC1" "P0012_S1_DUT")
+      (Select "Design Resources" ".\980k2-260817-1a4-a10_c10_as_1117a.dsn"
+         "SCHEMATIC1" "P0013_S1_DUT")
+      (Select "Design Resources" ".\980k2-260817-1a4-a10_c10_as_1117a.dsn"
+         "SCHEMATIC1" "P0014_S1_DUT"))
     (HierarchyView)
     (Doc
       (Type "COrCapturePMDoc")
       (Frame
-        (Placement "44 2 3 -1 -1 -8 -31 0 200 0 409"))
+        (Placement "44 0 1 -1 -1 -8 -31 0 200 0 409"))
       (Tab 0))
     (Doc
       (Type "COrSchematicDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -8 -31 52 1717 52 504")
-        (Scroll "0 0")
+        (Placement "44 0 1 -1 -1 -8 -31 104 1460 104 330")
+        (Scroll "481 726")
         (Zoom "100")
         (Occurrence "/"))
       (Path
          "D:\ITEST\HOMEOFFICE\TEST HARDWARE\KSMT\980K2-260817-1A4-A10\IN PROGRESS\980K2-260817-1A4-A10_C10_AS_1117A.DSN")
       (Schematic "SCHEMATIC1")
-      (Page "P0014_S1_DUT"))
+      (Page "P0012_S1_DUT"))
     (Doc
       (Type "COrSchematicDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -8 -31 78 1743 78 530")
-        (Scroll "0 0")
+        (Placement "44 0 1 -1 -1 -8 -31 0 1356 0 226")
+        (Scroll "471 522")
         (Zoom "100")
         (Occurrence "/"))
       (Path
          "D:\ITEST\HOMEOFFICE\TEST HARDWARE\KSMT\980K2-260817-1A4-A10\IN PROGRESS\980K2-260817-1A4-A10_C10_AS_1117A.DSN")
       (Schematic "SCHEMATIC1")
-      (Page "P0011_S1_DUT")))
-  (MPSSessionName "Ashik-iTest")
+      (Page "T01.SLOT01_VI100"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 26 1382 26 252")
+        (Scroll "0 166")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "D:\ITEST\HOMEOFFICE\TEST HARDWARE\KSMT\980K2-260817-1A4-A10\IN PROGRESS\980K2-260817-1A4-A10_C10_AS_1117A.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "P0013_S1_DUT"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 52 1408 52 278")
+        (Scroll "582 726")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "D:\ITEST\HOMEOFFICE\TEST HARDWARE\KSMT\980K2-260817-1A4-A10\IN PROGRESS\980K2-260817-1A4-A10_C10_AS_1117A.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "P0032_S3_DUT"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 78 1434 78 304")
+        (Scroll "0 166")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "D:\ITEST\HOMEOFFICE\TEST HARDWARE\KSMT\980K2-260817-1A4-A10\IN PROGRESS\980K2-260817-1A4-A10_C10_AS_1117A.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "P0033_S3_DUT"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 104 1460 104 330")
+        (Scroll "0 237")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "D:\ITEST\HOMEOFFICE\TEST HARDWARE\KSMT\980K2-260817-1A4-A10\IN PROGRESS\980K2-260817-1A4-A10_C10_AS_1117A.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "P0053_S5_DUT"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 0 1356 0 226")
+        (Scroll "411 451")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "D:\ITEST\HOMEOFFICE\TEST HARDWARE\KSMT\980K2-260817-1A4-A10\IN PROGRESS\980K2-260817-1A4-A10_C10_AS_1117A.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "T17.SLOT17_VI100"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 26 1382 26 252")
+        (Scroll "0 237")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "D:\ITEST\HOMEOFFICE\TEST HARDWARE\KSMT\980K2-260817-1A4-A10\IN PROGRESS\980K2-260817-1A4-A10_C10_AS_1117A.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "P0073_S7_DUT"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 52 1408 52 278")
+        (Scroll "582 726")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "D:\ITEST\HOMEOFFICE\TEST HARDWARE\KSMT\980K2-260817-1A4-A10\IN PROGRESS\980K2-260817-1A4-A10_C10_AS_1117A.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "P0052_S5_DUT"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 78 1434 78 304")
+        (Scroll "702 797")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "D:\ITEST\HOMEOFFICE\TEST HARDWARE\KSMT\980K2-260817-1A4-A10\IN PROGRESS\980K2-260817-1A4-A10_C10_AS_1117A.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "P0072_S7_DUT"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 104 1460 104 330")
+        (Scroll "471 522")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "D:\ITEST\HOMEOFFICE\TEST HARDWARE\KSMT\980K2-260817-1A4-A10\IN PROGRESS\980K2-260817-1A4-A10_C10_AS_1117A.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "T02.SLOT02_VI100"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 0 1356 0 226")
+        (Scroll "0 166")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "D:\ITEST\HOMEOFFICE\TEST HARDWARE\KSMT\980K2-260817-1A4-A10\IN PROGRESS\980K2-260817-1A4-A10_C10_AS_1117A.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "P0023_S2_DUT"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 26 1382 26 252")
+        (Scroll "582 726")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "D:\ITEST\HOMEOFFICE\TEST HARDWARE\KSMT\980K2-260817-1A4-A10\IN PROGRESS\980K2-260817-1A4-A10_C10_AS_1117A.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "P0022_S2_DUT"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 52 1408 52 278")
+        (Scroll "582 726")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "D:\ITEST\HOMEOFFICE\TEST HARDWARE\KSMT\980K2-260817-1A4-A10\IN PROGRESS\980K2-260817-1A4-A10_C10_AS_1117A.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "P0042_S4_DUT"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 78 1434 78 304")
+        (Scroll "471 522")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "D:\ITEST\HOMEOFFICE\TEST HARDWARE\KSMT\980K2-260817-1A4-A10\IN PROGRESS\980K2-260817-1A4-A10_C10_AS_1117A.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "T18.SLOT18_VI100"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 104 1460 104 330")
+        (Scroll "582 726")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "D:\ITEST\HOMEOFFICE\TEST HARDWARE\KSMT\980K2-260817-1A4-A10\IN PROGRESS\980K2-260817-1A4-A10_C10_AS_1117A.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "P0062_S6_DUT"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 0 1356 0 226")
+        (Scroll "702 797")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "D:\ITEST\HOMEOFFICE\TEST HARDWARE\KSMT\980K2-260817-1A4-A10\IN PROGRESS\980K2-260817-1A4-A10_C10_AS_1117A.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "P0082_S8_DUT"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 26 1382 26 252")
+        (Scroll "0 166")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "D:\ITEST\HOMEOFFICE\TEST HARDWARE\KSMT\980K2-260817-1A4-A10\IN PROGRESS\980K2-260817-1A4-A10_C10_AS_1117A.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "P0083_S8_DUT"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 52 1408 52 278")
+        (Scroll "0 166")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "D:\ITEST\HOMEOFFICE\TEST HARDWARE\KSMT\980K2-260817-1A4-A10\IN PROGRESS\980K2-260817-1A4-A10_C10_AS_1117A.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "P0063_S6_DUT"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 2 3 -1 -1 -8 -31 78 1434 78 304")
+        (Scroll "0 166")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "D:\ITEST\HOMEOFFICE\TEST HARDWARE\KSMT\980K2-260817-1A4-A10\IN PROGRESS\980K2-260817-1A4-A10_C10_AS_1117A.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "P0043_S4_DUT")))
+  (MPSSessionName "Ashik-HomeOffice")
   (PartMRUSelector))
