@@ -1,0 +1,22 @@
+\t (00:00:06) allegro 16.6-2015 S060 (v16-6-112ET) Windows 32
+\t (00:00:06)     Journal start - Tue Dec 08 22:28:48 2026
+\t (00:00:06)         Host=ASHIK-HOMEOFFIC User=Ashik-HomeOffice Pid=26992 CPUs=16
+\t (00:00:06) CmdLine= C:\Cadence\SPB_16.6\tools\pcb\bin\allegro.exe
+\t (00:00:06) 
+\t (00:00:08) Opening existing design...
+\w (00:00:08) WARNING(SPMHDB-212): This design has functionality disabled due to the current product plus options selected. The following features are disabled: Embedded Layers present.  [help]
+\i (00:00:09) fillin confirm
+\d (00:00:09) Design opened: D:/iTest/homeoffice/Test Hardware/KSMT/980K2-260817-1A4-A10/In Progress/980K2-260817_261208-6.brd
+\i (00:00:10) trapsize 15003
+\i (00:00:10) trapsize 14653
+\i (00:00:10) trapsize 15063
+\i (00:00:11) trapsize 16311
+\i (00:00:12) placementedit 
+\i (00:00:12) open 
+\i (00:00:20) fillin "C:\Users\Ashik-HomeOffice\Downloads\980K2-260817_261208_Ashik.brd"
+\i (00:00:20) cd "C:\Users\Ashik-HomeOffice\Downloads"
+\t (00:00:20) Opening existing design...
+\w (00:00:20) WARNING(SPMHDB-212): This design has functionality disabled due to the current product plus options selected. The following features are disabled: Embedded Layers present.  [help]
+\i (00:00:21) fillin confirm
+\i (00:00:22) trapsize 16311
+\t (00:00:22)     Journal end - Tue Dec 08 22:29:03 2026
