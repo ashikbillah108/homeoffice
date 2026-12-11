@@ -4,7 +4,7 @@
 (                                                                     )
 (    Drawing          : 980K2-260817_261209-6.brd                     )
 (    Software Version : 16.6-2015S060                                 )
-(    Date/Time        : Wed Dec 09 12:45:17 2026                      )
+(    Date/Time        : Wed Dec 09 12:50:58 2026                      )
 (                                                                     )
 (---------------------------------------------------------------------)
 
@@ -20,7 +20,7 @@
  ========= check standalone text              0:00:00
  ========= check standalone rectangles        0:00:00
 
- ..... Total number of DRC errors  4874
+ ..... Total number of DRC errors  3219
 
  ..... DRC update completed, total CPU time   0:00:23
  *************************************************************************
