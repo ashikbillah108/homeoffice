@@ -1,0 +1,134 @@
+\t (01:08:20) allegro 16.6-2015 S060 (v16-6-112ET) Windows 32
+\t (01:08:20)     Journal start - Sat Dec 12 06:19:30 2026
+\t (01:08:20)         Host=ASHIK-HOMEOFFIC User=Ashik-HomeOffice Pid=23924 CPUs=16
+\t (01:08:20) CmdLine= C:\Cadence\SPB_16.6\tools\pcb\bin\allegro.exe
+\t (01:08:20) 
+\d (01:08:20) Design opened: D:/iTest/homeoffice/Test Hardware/Gen_LB/Cadence/Project_Files/PACKAGE_SYMBOLS/BASE_FOOTPRINT.dra
+\i (01:08:21) zoom in 1 
+\i (01:08:21) setwindow pcb
+\i (01:08:21) zoom in -2.95 10.31
+\i (01:08:21) trapsize 736
+\i (01:08:22) zoom in 1 
+\i (01:08:22) setwindow pcb
+\i (01:08:22) zoom in 2.94 8.84
+\i (01:08:22) trapsize 368
+\i (01:08:22) zoom in 1 
+\i (01:08:22) setwindow pcb
+\i (01:08:22) zoom in 2.94 8.85
+\i (01:08:22) trapsize 184
+\i (01:08:22) zoom out 1 
+\i (01:08:22) setwindow pcb
+\i (01:08:22) zoom out 6.62 9.59
+\i (01:08:22) trapsize 368
+\i (01:08:22) zoom out 1 
+\i (01:08:22) setwindow pcb
+\i (01:08:22) zoom out 6.62 9.58
+\i (01:08:22) trapsize 736
+\i (01:08:24) setwindow form.mini
+\i (01:08:24) FORM mini subcolor 0 
+\i (01:08:26) FORM mini class REF DES 
+\i (01:08:27) FORM mini subcolor 0 
+\i (01:08:27) FORM mini subcolor 1 
+\i (01:08:28) FORM mini subcolor 0 
+\i (01:08:29) FORM mini subclass ASSEMBLY_BOTTOM 
+\i (01:08:30) FORM mini subcolor 0 
+\i (01:08:30) FORM mini subcolor 1 
+\i (01:08:31) FORM mini subcolor 0 
+\i (01:08:32) FORM mini subclass SILKSCREEN_TOP 
+\i (01:08:33) FORM mini subcolor 0 
+\i (01:08:33) FORM mini subcolor 1 
+\i (01:08:33) FORM mini subcolor 0 
+\i (01:08:34) setwindow pcb
+\i (01:08:34) zoom out 1 
+\i (01:08:34) setwindow pcb
+\i (01:08:34) zoom out 105.29 43.46
+\i (01:08:34) trapsize 1473
+\i (01:08:34) zoom out 1 
+\i (01:08:34) setwindow pcb
+\i (01:08:34) zoom out 105.29 43.45
+\i (01:08:34) trapsize 2945
+\i (01:08:37) setwindow form.vf_vis
+\i (01:08:37) FORM vf_vis all_all_visible YES 
+\i (01:08:37) FORM vf_vis all_all_visible NO 
+\i (01:08:38) FORM vf_vis all_all_visible_pln NO 
+\i (01:08:41) FORM vf_vis colorview_list Last View 
+\i (01:08:45) setwindow form.mini
+\i (01:08:45) FORM mini class BOARD GEOMETRY 
+\i (01:08:45) FORM mini subcolor 0 
+\i (01:08:47) FORM mini subclass OUTLINE 
+\i (01:08:48) FORM mini subcolor 0 
+\i (01:08:49) FORM mini class PACKAGE GEOMETRY 
+\i (01:08:50) FORM mini subcolor 0 
+\i (01:08:52) FORM mini subclass PLACE_BOUND_TOP 
+\i (01:08:52) FORM mini subcolor 0 
+\i (01:08:54) FORM mini subclass SILKSCREEN_TOP 
+\i (01:08:55) FORM mini subcolor 0 
+\i (01:08:59) FORM mini subclass PIN_NUMBER 
+\i (01:08:59) setwindow pcb
+\i (01:08:59) zoom in 1 
+\i (01:08:59) setwindow pcb
+\i (01:08:59) zoom in 1477.76 114.14
+\i (01:08:59) trapsize 1473
+\i (01:09:01) setwindow form.mini
+\i (01:09:01) FORM mini subcolor 0 
+\i (01:09:01) setwindow pcb
+\i (01:09:01) zoom out 1 
+\i (01:09:01) setwindow pcb
+\i (01:09:01) zoom out 2181.67 81.75
+\i (01:09:01) trapsize 2945
+\i (01:09:02) zoom in 1 
+\i (01:09:02) setwindow pcb
+\i (01:09:02) zoom in -162.72 81.75
+\i (01:09:02) trapsize 1473
+\i (01:09:02) zoom in 1 
+\i (01:09:02) setwindow pcb
+\i (01:09:02) zoom in -89.09 -53.73
+\i (01:09:02) trapsize 736
+\i (01:09:04) setwindow form.mini
+\i (01:09:04) FORM mini class REF DES 
+\i (01:09:04) FORM mini subcolor 0 
+\i (01:09:05) FORM mini subcolor 1 
+\i (01:09:06) FORM mini subclass ASSEMBLY_BOTTOM 
+\i (01:09:06) FORM mini subcolor 1 
+\i (01:09:07) FORM mini subclass ASSEMBLY_EMBEDDED 
+\i (01:09:08) FORM mini subcolor 0 
+\i (01:09:08) FORM mini subcolor 1 
+\i (01:09:09) FORM mini subclass ASSEMBLY_TOP 
+\i (01:09:09) FORM mini subcolor 1 
+\i (01:09:10) setwindow pcb
+\i (01:09:10) zoom in 1 
+\i (01:09:10) setwindow pcb
+\i (01:09:10) zoom in 18.42 25.79
+\i (01:09:10) trapsize 368
+\i (01:09:10) zoom in 1 
+\i (01:09:10) setwindow pcb
+\i (01:09:10) zoom in 18.42 25.80
+\i (01:09:10) trapsize 184
+\i (01:09:12) move 
+\t (01:09:12) Select element(s) to move.
+\i (01:09:12) pick grid 8.48 11.81
+\t (01:09:12) last pick:  8.50 12.00
+\t (01:09:12) last pick:  0.00 0.00
+\t (01:09:12) Pick new location for the element(s).
+\i (01:09:13) zoom out 1 
+\i (01:09:13) setwindow pcb
+\i (01:09:13) zoom out -4.77 36.84
+\i (01:09:13) trapsize 368
+\i (01:09:13) zoom out 1 
+\i (01:09:13) setwindow pcb
+\i (01:09:13) zoom out -4.78 36.84
+\i (01:09:13) trapsize 736
+\i (01:09:14) zoom in 1 
+\i (01:09:14) setwindow pcb
+\i (01:09:14) zoom in -0.36 -5.86
+\i (01:09:14) trapsize 368
+\i (01:09:14) zoom in 1 
+\i (01:09:14) setwindow pcb
+\i (01:09:14) zoom in -0.36 -5.86
+\i (01:09:14) trapsize 184
+\i (01:09:15) prepopup 1.48 23.97
+\i (01:09:15) cancel 
+\i (02:18:40) exit 
+\e (02:18:40) Do you want to save the changes you made to BASE_FOOTPRINT.dra?
+\i (02:18:41) fillin no 
+\t (02:18:42)     Journal end - Sat Dec 12 07:29:51 2026
