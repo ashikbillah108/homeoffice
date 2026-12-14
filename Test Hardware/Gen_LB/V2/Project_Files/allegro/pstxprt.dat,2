@@ -1,5 +1,5 @@
 FILE_TYPE = EXPANDEDPARTLIST;
-{ Using PSTWRITER 16.6.0 d001Dec-12-2026 at 02:14:58 }
+{ Using PSTWRITER 16.6.0 d001Dec-13-2026 at 16:32:43 }
 DIRECTIVES
  PST_VERSION='PST_HDL_CENTRIC_VERSION_0';
  ROOT_DRAWING='GEN-LB-V2_261212';
@@ -551,9 +551,9 @@ PART_NAME
  D301 'V93K_CH_PG_VG93K_F_G1D301_V93K_':;
 
 SECTION_NUMBER 1
- '@GEN-LB-V2_261212.SCHEMATIC1(SCH_1):INS20704821@V93KLB_LIB.V93K_CH.NORMAL(CHIPS)':
- C_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):ins20704821@v93klb_lib.\v93k_ch.normal\(chips)',
- P_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):page7_ins20704821@v93klb_lib.\v93k_ch.normal\(chips)',
+ '@GEN-LB-V2_261212.SCHEMATIC1(SCH_1):INS20721366@V93KLB_LIB.V93K_CH.NORMAL(CHIPS)':
+ C_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):ins20721366@v93klb_lib.\v93k_ch.normal\(chips)',
+ P_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):page7_ins20721366@v93klb_lib.\v93k_ch.normal\(chips)',
  PRIM_FILE='.\pstchip.dat',
  SECTION='';
 
@@ -561,69 +561,9 @@ PART_NAME
  D302 'V93K_CH_PG_VG93K_F_G1D302_V93K_':;
 
 SECTION_NUMBER 1
- '@GEN-LB-V2_261212.SCHEMATIC1(SCH_1):INS20704497@V93KLB_LIB.V93K_CH.NORMAL(CHIPS)':
- C_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):ins20704497@v93klb_lib.\v93k_ch.normal\(chips)',
- P_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):page7_ins20704497@v93klb_lib.\v93k_ch.normal\(chips)',
- PRIM_FILE='.\pstchip.dat',
- SECTION='';
-
-PART_NAME
- D303 'V93K_CH_PG_VG93K_F_G1D303_V93K_':;
-
-SECTION_NUMBER 1
- '@GEN-LB-V2_261212.SCHEMATIC1(SCH_1):INS20705145@V93KLB_LIB.V93K_CH.NORMAL(CHIPS)':
- C_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):ins20705145@v93klb_lib.\v93k_ch.normal\(chips)',
- P_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):page7_ins20705145@v93klb_lib.\v93k_ch.normal\(chips)',
- PRIM_FILE='.\pstchip.dat',
- SECTION='';
-
-PART_NAME
- D304 'V93K_CH_PG_VG93K_F_G1D304_V93K_':;
-
-SECTION_NUMBER 1
- '@GEN-LB-V2_261212.SCHEMATIC1(SCH_1):INS20704315@V93KLB_LIB.V93K_CH.NORMAL(CHIPS)':
- C_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):ins20704315@v93klb_lib.\v93k_ch.normal\(chips)',
- P_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):page7_ins20704315@v93klb_lib.\v93k_ch.normal\(chips)',
- PRIM_FILE='.\pstchip.dat',
- SECTION='';
-
-PART_NAME
- D305 'V93K_CH_PG_VG93K_F_G1D305_V93K_':;
-
-SECTION_NUMBER 1
- '@GEN-LB-V2_261212.SCHEMATIC1(SCH_1):INS20703981@V93KLB_LIB.V93K_CH.NORMAL(CHIPS)':
- C_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):ins20703981@v93klb_lib.\v93k_ch.normal\(chips)',
- P_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):page7_ins20703981@v93klb_lib.\v93k_ch.normal\(chips)',
- PRIM_FILE='.\pstchip.dat',
- SECTION='';
-
-PART_NAME
- D306 'V93K_CH_PG_VG93K_F_G1D306_V93K_':;
-
-SECTION_NUMBER 1
- '@GEN-LB-V2_261212.SCHEMATIC1(SCH_1):INS20703531@V93KLB_LIB.V93K_CH.NORMAL(CHIPS)':
- C_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):ins20703531@v93klb_lib.\v93k_ch.normal\(chips)',
- P_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):page7_ins20703531@v93klb_lib.\v93k_ch.normal\(chips)',
- PRIM_FILE='.\pstchip.dat',
- SECTION='';
-
-PART_NAME
- D307 'V93K_CH_PG_VG93K_F_G1D307_V93K_':;
-
-SECTION_NUMBER 1
- '@GEN-LB-V2_261212.SCHEMATIC1(SCH_1):INS20704713@V93KLB_LIB.V93K_CH.NORMAL(CHIPS)':
- C_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):ins20704713@v93klb_lib.\v93k_ch.normal\(chips)',
- P_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):page7_ins20704713@v93klb_lib.\v93k_ch.normal\(chips)',
- PRIM_FILE='.\pstchip.dat',
- SECTION='';
-
-PART_NAME
- D308 'V93K_CH_PG_VG93K_F_G1D308_V93K_':;
-
-SECTION_NUMBER 1
- '@GEN-LB-V2_261212.SCHEMATIC1(SCH_1):INS20703251@V93KLB_LIB.V93K_CH.NORMAL(CHIPS)':
- C_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):ins20703251@v93klb_lib.\v93k_ch.normal\(chips)',
- P_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):page7_ins20703251@v93klb_lib.\v93k_ch.normal\(chips)',
+ '@GEN-LB-V2_261212.SCHEMATIC1(SCH_1):INS20721727@V93KLB_LIB.V93K_CH.NORMAL(CHIPS)':
+ C_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):ins20721727@v93klb_lib.\v93k_ch.normal\(chips)',
+ P_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):page7_ins20721727@v93klb_lib.\v93k_ch.normal\(chips)',
  PRIM_FILE='.\pstchip.dat',
  SECTION='';
 
@@ -631,9 +571,9 @@ PART_NAME
  D317 'V93K_CH_PG_VG93K_F_G3D317_V93K_':;
 
 SECTION_NUMBER 1
- '@GEN-LB-V2_261212.SCHEMATIC1(SCH_1):INS20710955@V93KLB_LIB.V93K_CH.NORMAL(CHIPS)':
- C_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):ins20710955@v93klb_lib.\v93k_ch.normal\(chips)',
- P_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):page9_ins20710955@v93klb_lib.\v93k_ch.normal\(chips)',
+ '@GEN-LB-V2_261212.SCHEMATIC1(SCH_1):INS20726580@V93KLB_LIB.V93K_CH.NORMAL(CHIPS)':
+ C_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):ins20726580@v93klb_lib.\v93k_ch.normal\(chips)',
+ P_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):page9_ins20726580@v93klb_lib.\v93k_ch.normal\(chips)',
  PRIM_FILE='.\pstchip.dat',
  SECTION='';
 
@@ -641,29 +581,9 @@ PART_NAME
  D318 'V93K_CH_PG_VG93K_F_G3D318_V93K_':;
 
 SECTION_NUMBER 1
- '@GEN-LB-V2_261212.SCHEMATIC1(SCH_1):INS20710287@V93KLB_LIB.V93K_CH.NORMAL(CHIPS)':
- C_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):ins20710287@v93klb_lib.\v93k_ch.normal\(chips)',
- P_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):page9_ins20710287@v93klb_lib.\v93k_ch.normal\(chips)',
- PRIM_FILE='.\pstchip.dat',
- SECTION='';
-
-PART_NAME
- D319 'V93K_CH_PG_VG93K_F_G3D319_V93K_':;
-
-SECTION_NUMBER 1
- '@GEN-LB-V2_261212.SCHEMATIC1(SCH_1):INS20710503@V93KLB_LIB.V93K_CH.NORMAL(CHIPS)':
- C_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):ins20710503@v93klb_lib.\v93k_ch.normal\(chips)',
- P_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):page9_ins20710503@v93klb_lib.\v93k_ch.normal\(chips)',
- PRIM_FILE='.\pstchip.dat',
- SECTION='';
-
-PART_NAME
- D320 'V93K_CH_PG_VG93K_F_G3D320_V93K_':;
-
-SECTION_NUMBER 1
- '@GEN-LB-V2_261212.SCHEMATIC1(SCH_1):INS20710071@V93KLB_LIB.V93K_CH.NORMAL(CHIPS)':
- C_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):ins20710071@v93klb_lib.\v93k_ch.normal\(chips)',
- P_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):page9_ins20710071@v93klb_lib.\v93k_ch.normal\(chips)',
+ '@GEN-LB-V2_261212.SCHEMATIC1(SCH_1):INS20726933@V93KLB_LIB.V93K_CH.NORMAL(CHIPS)':
+ C_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):ins20726933@v93klb_lib.\v93k_ch.normal\(chips)',
+ P_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):page9_ins20726933@v93klb_lib.\v93k_ch.normal\(chips)',
  PRIM_FILE='.\pstchip.dat',
  SECTION='';
 
@@ -671,9 +591,9 @@ PART_NAME
  D321 'V93K_CH_PG_VG93K_F_G3D321_V93K_':;
 
 SECTION_NUMBER 1
- '@GEN-LB-V2_261212.SCHEMATIC1(SCH_1):INS20710729@V93KLB_LIB.V93K_CH.NORMAL(CHIPS)':
- C_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):ins20710729@v93klb_lib.\v93k_ch.normal\(chips)',
- P_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):page9_ins20710729@v93klb_lib.\v93k_ch.normal\(chips)',
+ '@GEN-LB-V2_261212.SCHEMATIC1(SCH_1):INS20727255@V93KLB_LIB.V93K_CH.NORMAL(CHIPS)':
+ C_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):ins20727255@v93klb_lib.\v93k_ch.normal\(chips)',
+ P_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):page9_ins20727255@v93klb_lib.\v93k_ch.normal\(chips)',
  PRIM_FILE='.\pstchip.dat',
  SECTION='';
 
@@ -681,19 +601,9 @@ PART_NAME
  D322 'V93K_CH_PG_VG93K_F_G3D322_V93K_':;
 
 SECTION_NUMBER 1
- '@GEN-LB-V2_261212.SCHEMATIC1(SCH_1):INS20709963@V93KLB_LIB.V93K_CH.NORMAL(CHIPS)':
- C_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):ins20709963@v93klb_lib.\v93k_ch.normal\(chips)',
- P_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):page9_ins20709963@v93klb_lib.\v93k_ch.normal\(chips)',
- PRIM_FILE='.\pstchip.dat',
- SECTION='';
-
-PART_NAME
- D323 'V93K_CH_PG_VG93K_F_G3D323_V93K_':;
-
-SECTION_NUMBER 1
- '@GEN-LB-V2_261212.SCHEMATIC1(SCH_1):INS20710837@V93KLB_LIB.V93K_CH.NORMAL(CHIPS)':
- C_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):ins20710837@v93klb_lib.\v93k_ch.normal\(chips)',
- P_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):page9_ins20710837@v93klb_lib.\v93k_ch.normal\(chips)',
+ '@GEN-LB-V2_261212.SCHEMATIC1(SCH_1):INS20727603@V93KLB_LIB.V93K_CH.NORMAL(CHIPS)':
+ C_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):ins20727603@v93klb_lib.\v93k_ch.normal\(chips)',
+ P_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):page9_ins20727603@v93klb_lib.\v93k_ch.normal\(chips)',
  PRIM_FILE='.\pstchip.dat',
  SECTION='';
 
@@ -798,14 +708,42 @@ SECTION_NUMBER 1
  SECTION='';
 
 PART_NAME
- M1 'V93K-TOUCHSENSOR-FY_V93K_TOUCHS':;
+ J1 'GENLB_1024_SITE_(S1+S2+S3+S4+S5':;
 
 SECTION_NUMBER 1
- '@GEN-LB-V2_261212.SCHEMATIC1(SCH_1):INS20703865@NEW.V93K-TOUCHSENSOR-FY.NORMAL(CHIPS)':
- C_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):ins20703865@\new\.\v93k-touchsensor-fy.normal\(chips)',
- P_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):page7_ins20703865@\new\.\v93k-touchsensor-fy.normal\(chips)',
+ '@GEN-LB-V2_261212.SCHEMATIC1(SCH_1):INS20748068@GEN-LB-V2.GENLB_1024A.NORMAL(CHIPS)':
+ C_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):ins20748068@\gen-lb-v2\.\genlb_1024a.normal\(chips)',
+ P_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):page1_ins20748068@\gen-lb-v2\.\genlb_1024a.normal\(chips)',
  PRIM_FILE='.\pstchip.dat',
- SECTION='';
+ SECTION='A';
+
+SECTION_NUMBER 2
+ '@GEN-LB-V2_261212.SCHEMATIC1(SCH_1):INS20748863@GEN-LB-V2.GENLB_1024B.NORMAL(CHIPS)':
+ C_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):ins20748863@\gen-lb-v2\.\genlb_1024b.normal\(chips)',
+ P_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):page1_ins20748863@\gen-lb-v2\.\genlb_1024b.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='B';
+
+SECTION_NUMBER 3
+ '@GEN-LB-V2_261212.SCHEMATIC1(SCH_1):INS20749058@GEN-LB-V2.GENLB_1024C.NORMAL(CHIPS)':
+ C_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):ins20749058@\gen-lb-v2\.\genlb_1024c.normal\(chips)',
+ P_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):page1_ins20749058@\gen-lb-v2\.\genlb_1024c.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='C';
+
+SECTION_NUMBER 4
+ '@GEN-LB-V2_261212.SCHEMATIC1(SCH_1):INS20749123@GEN-LB-V2.GENLB_1024D.NORMAL(CHIPS)':
+ C_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):ins20749123@\gen-lb-v2\.\genlb_1024d.normal\(chips)',
+ P_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):page1_ins20749123@\gen-lb-v2\.\genlb_1024d.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='D';
+
+SECTION_NUMBER 5
+ '@GEN-LB-V2_261212.SCHEMATIC1(SCH_1):INS20750191@GEN-LB-V2.GENLB_1024E.NORMAL(CHIPS)':
+ C_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):ins20750191@\gen-lb-v2\.\genlb_1024e.normal\(chips)',
+ P_PATH='@\gen-lb-v2_261212\.schematic1(sch_1):page1_ins20750191@\gen-lb-v2\.\genlb_1024e.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='E';
 
 PART_NAME
  SB1 'SHORT_DEFAULT_SHORT_SMALL_SHORT':;

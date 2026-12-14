@@ -1,21 +1,231 @@
-\t (00:00:03) allegro 16.6-2015 S060 (v16-6-112ET) Windows 32
-\t (00:00:03)     Journal start - Sat Dec 12 01:47:27 2026
-\t (00:00:03)         Host=ASHIK-HOMEOFFIC User=Ashik-HomeOffice Pid=2684 CPUs=16
-\t (00:00:03) CmdLine= C:\Cadence\SPB_16.6\tools\pcb\bin\allegro.exe
-\t (00:00:03) 
-\t (00:00:05) Opening existing design...
-\w (00:00:07) WARNING(SPMHDB-213): DRC set to "out of date". The current product selection supports a different DRC capability then what is saved in the design.
-\d (00:00:07) Design opened: D:/iTest/homeoffice/Test Hardware/KSMT/980K2-260817-1A4-A10/In Progress/980K2-260817_261210-9.brd
-\i (00:00:08) trapsize 16306
-\i (00:00:08) trapsize 15926
-\i (00:00:08) trapsize 16372
-\i (00:00:09) trapsize 16774
-\i (00:00:09) trapsize 13959
-\i (00:00:09) trapsize 16372
-\i (00:00:10) placementedit 
-\i (00:00:25) open 
-\i (00:00:36) fillin "D:\iTest\homeoffice\Test Hardware\Gen_LB\V2\Project_Files\GEN-LB-V2_20261212.brd"
-\i (00:00:36) cd "D:\iTest\homeoffice\Test Hardware\Gen_LB\V2\Project_Files"
-\t (00:00:36) Opening existing design...
-\i (00:00:36) trapsize 14796
-\t (00:00:37)     Journal end - Sat Dec 12 01:48:00 2026
+\t (00:00:23) allegro 16.6-2015 S060 (v16-6-112ET) Windows 32
+\t (00:00:23)     Journal start - Mon Dec 14 18:11:20 2026
+\t (00:00:23)         Host=D-ASHIK-ITEST User=Ashik-iTest Pid=21376 CPUs=20
+\t (00:00:23) CmdLine= C:\Cadence\SPB_16.6\tools\pcb\bin\allegro.exe
+\t (00:00:23) 
+\d (00:00:23) Design opened: D:/iTest/homeoffice/Test Hardware/KSMT/980K2-260817-1A4-A10/In Progress/980K2-260817_261210-8.brd
+\i (00:00:23) shapeedit 
+\i (00:00:24) open 
+\e (00:00:24) Do you want to save the changes you made to 980K2-260817_261210-8.brd?
+\i (00:00:25) fillin no 
+\i (00:00:27) fillin "980K2-260817_261210-9.brd"
+\t (00:00:27) Opening existing design...
+\w (00:00:28) WARNING(SPMHDB-212): This design has functionality disabled due to the current product plus options selected. The following features are disabled: Embedded Layers present.  [help]
+\i (00:00:28) fillin confirm
+\i (00:00:28) trapsize 12524
+\d (00:00:29) Design opened: D:/iTest/homeoffice/Test Hardware/KSMT/980K2-260817-1A4-A10/In Progress/980K2-260817_261210-9.brd
+\i (00:00:29) shapeedit 
+\i (00:00:32) trapsize 17983
+\i (00:00:39) trapsize 12524
+\i (00:00:43) setwindow form.vf_vis
+\i (00:00:43) FORM vf_vis colorview_list Film: L11_VI 
+\i (00:00:44) setwindow pcb
+\i (00:00:44) zoom in 1 
+\i (00:00:44) setwindow pcb
+\i (00:00:44) zoom in -1928.72 2191.74
+\i (00:00:44) trapsize 6262
+\i (00:00:44) zoom in 1 
+\i (00:00:44) setwindow pcb
+\i (00:00:44) zoom in -1928.72 2191.75
+\i (00:00:44) trapsize 3131
+\i (00:00:45) zoom in 1 
+\i (00:00:45) setwindow pcb
+\i (00:00:45) zoom in -2786.63 2561.22
+\i (00:00:45) trapsize 1566
+\i (00:00:47) zoom out 1 
+\i (00:00:47) setwindow pcb
+\i (00:00:47) zoom out -3027.72 2601.93
+\i (00:00:47) trapsize 3131
+\i (00:00:47) zoom out 1 
+\i (00:00:47) setwindow pcb
+\i (00:00:47) zoom out -2796.03 2420.33
+\i (00:00:47) trapsize 6262
+\i (00:00:49) zoom in 1 
+\i (00:00:49) setwindow pcb
+\i (00:00:49) zoom in -2332.64 2733.44
+\i (00:00:49) trapsize 3131
+\i (00:00:50) zoom out 1 
+\i (00:00:50) setwindow pcb
+\i (00:00:50) zoom out -2545.55 2983.93
+\i (00:00:50) trapsize 6262
+\i (00:00:50) zoom out 1 
+\i (00:00:50) setwindow pcb
+\i (00:00:50) zoom out -2545.56 2983.92
+\i (00:00:50) trapsize 12524
+\i (00:00:50) zoom in 1 
+\i (00:00:50) setwindow pcb
+\i (00:00:50) zoom in -2670.80 2883.74
+\i (00:00:50) trapsize 6262
+\i (00:00:50) zoom in 1 
+\i (00:00:50) setwindow pcb
+\i (00:00:50) zoom in -2670.80 2883.74
+\i (00:00:50) trapsize 3131
+\i (00:00:51) zoom in 1 
+\i (00:00:51) setwindow pcb
+\i (00:00:51) zoom in -2489.20 2877.48
+\i (00:00:51) trapsize 1566
+\i (00:00:52) zoom in 1 
+\i (00:00:52) setwindow pcb
+\i (00:00:52) zoom in -2630.09 2533.07
+\i (00:00:52) trapsize 783
+\i (00:00:52) zoom out 1 
+\i (00:00:52) setwindow pcb
+\i (00:00:52) zoom out -2616.00 2576.91
+\i (00:00:52) trapsize 1566
+\i (00:00:52) zoom out 1 
+\i (00:00:52) setwindow pcb
+\i (00:00:52) zoom out -2616.00 2576.91
+\i (00:00:52) trapsize 3131
+\i (00:00:53) zoom out 1 
+\i (00:00:53) setwindow pcb
+\i (00:00:53) zoom out -2785.08 2971.41
+\i (00:00:53) trapsize 6262
+\i (00:00:53) zoom in 1 
+\i (00:00:53) setwindow pcb
+\i (00:00:53) zoom in -2609.76 2482.98
+\i (00:00:53) trapsize 3131
+\i (00:00:53) zoom in 1 
+\i (00:00:53) setwindow pcb
+\i (00:00:53) zoom in -2584.71 2683.37
+\i (00:00:53) trapsize 1566
+\i (00:00:54) zoom out 1 
+\i (00:00:54) setwindow pcb
+\i (00:00:54) zoom out -2791.35 2905.68
+\i (00:00:54) trapsize 3131
+\i (00:00:54) zoom out 1 
+\i (00:00:54) setwindow pcb
+\i (00:00:54) zoom out -2791.36 2905.68
+\i (00:00:54) trapsize 6262
+\i (00:00:55) zoom in 1 
+\i (00:00:55) setwindow pcb
+\i (00:00:55) zoom in -1977.28 -2980.71
+\i (00:00:55) trapsize 3131
+\i (00:00:55) zoom in 1 
+\i (00:00:55) setwindow pcb
+\i (00:00:55) zoom in -1977.28 -2980.70
+\i (00:00:55) trapsize 1566
+\i (00:00:56) zoom out 1 
+\i (00:00:56) setwindow pcb
+\i (00:00:56) zoom out -1761.23 -2216.72
+\i (00:00:56) trapsize 3131
+\i (00:00:56) zoom out 1 
+\i (00:00:56) setwindow pcb
+\i (00:00:56) zoom out -1761.23 -2216.72
+\i (00:00:56) trapsize 6262
+\i (00:00:57) zoom out 1 
+\i (00:00:57) setwindow pcb
+\i (00:00:57) zoom out -1836.39 -2266.81
+\i (00:00:57) trapsize 12524
+\i (00:00:57) zoom in 1 
+\i (00:00:57) setwindow pcb
+\i (00:00:57) zoom in -2086.87 2818.03
+\i (00:00:57) trapsize 6262
+\i (00:00:57) zoom in 1 
+\i (00:00:57) setwindow pcb
+\i (00:00:57) zoom in -2086.87 2818.03
+\i (00:00:57) trapsize 3131
+\i (00:02:42) zoom out 1 
+\i (00:02:42) setwindow pcb
+\i (00:02:42) zoom out -1285.31 939.40
+\i (00:02:42) trapsize 6262
+\i (00:02:42) zoom out 1 
+\i (00:02:42) setwindow pcb
+\i (00:02:42) zoom out -1285.33 939.40
+\i (00:02:42) trapsize 12524
+\i (00:02:43) zoom in 1 
+\i (00:02:43) setwindow pcb
+\i (00:02:43) zoom in -2688.04 4922.10
+\i (00:02:43) trapsize 6262
+\i (00:02:43) zoom in 1 
+\i (00:02:43) setwindow pcb
+\i (00:02:43) zoom in -2688.03 4922.10
+\i (00:02:43) trapsize 3131
+\i (00:02:44) zoom out 1 
+\i (00:02:44) setwindow pcb
+\i (00:02:44) zoom out -2688.03 4922.10
+\i (00:02:44) trapsize 6262
+\i (00:02:44) zoom out 1 
+\i (00:02:44) setwindow pcb
+\i (00:02:44) zoom out -2688.04 4922.11
+\i (00:02:44) trapsize 12524
+\i (00:02:44) zoom out 1 
+\i (00:02:44) setwindow pcb
+\i (00:02:44) zoom out -2688.05 4922.11
+\i (00:02:44) trapsize 25048
+\i (00:02:44) zoom in 1 
+\i (00:02:44) setwindow pcb
+\i (00:02:44) zoom in 367.87 -2642.52
+\i (00:02:44) trapsize 12524
+\i (00:02:44) zoom in 1 
+\i (00:02:44) setwindow pcb
+\i (00:02:44) zoom in 367.87 -2617.47
+\i (00:02:44) trapsize 6262
+\i (00:02:45) zoom out 1 
+\i (00:02:45) setwindow pcb
+\i (00:02:45) zoom out 380.40 -2617.46
+\i (00:02:45) trapsize 12524
+\i (00:02:46) zoom in 1 
+\i (00:02:46) setwindow pcb
+\i (00:02:46) zoom in 2158.84 -7301.53
+\i (00:02:46) trapsize 6262
+\i (00:02:47) zoom in 1 
+\i (00:02:47) setwindow pcb
+\i (00:02:47) zoom in 2985.44 -5535.61
+\i (00:02:47) trapsize 3131
+\i (00:02:47) zoom in 1 
+\i (00:02:47) setwindow pcb
+\i (00:02:47) zoom in 2985.44 -5535.61
+\i (00:02:47) trapsize 1566
+\i (00:02:47) zoom in 1 
+\i (00:02:47) setwindow pcb
+\i (00:02:47) zoom in 2985.44 -5535.61
+\i (00:02:47) trapsize 783
+\i (00:02:48) zoom out 1 
+\i (00:02:48) setwindow pcb
+\i (00:02:48) zoom out 2985.44 -5535.60
+\i (00:02:48) trapsize 1566
+\i (00:02:48) zoom out 1 
+\i (00:02:48) setwindow pcb
+\i (00:02:48) zoom out 2985.43 -5535.61
+\i (00:02:48) trapsize 3131
+\i (00:02:48) zoom out 1 
+\i (00:02:48) setwindow pcb
+\i (00:02:48) zoom out 2985.43 -5535.60
+\i (00:02:48) trapsize 6262
+\i (00:02:48) zoom out 1 
+\i (00:02:48) setwindow pcb
+\i (00:02:48) zoom out 2709.89 -5660.84
+\i (00:02:48) trapsize 12524
+\i (00:02:48) zoom out 1 
+\i (00:02:48) setwindow pcb
+\i (00:02:48) zoom out 2709.89 -5660.84
+\i (00:02:48) trapsize 25048
+\i (00:02:49) zoom in 1 
+\i (00:02:49) setwindow pcb
+\i (00:02:49) zoom in -3602.34 2003.99
+\i (00:02:49) trapsize 12524
+\i (00:02:49) zoom in 1 
+\i (00:02:49) setwindow pcb
+\i (00:02:49) zoom in -3577.29 2029.04
+\i (00:02:49) trapsize 6262
+\i (00:02:54) open 
+\e (00:02:54) Do you want to save the changes you made to 980K2-260817_261210-9.brd?
+\i (00:02:55) fillin no 
+\i (00:03:10) fillin "menu_cancel"
+\i (00:03:10) shapeedit 
+\i (00:03:11) zoom out 1 
+\i (00:03:11) setwindow pcb
+\i (00:03:11) zoom out -5518.55 1252.54
+\i (00:03:11) trapsize 12524
+\i (00:03:31) xhilite 
+\i (00:03:31) xname_flush 
+\i (00:03:31) done 
+\i (00:03:31) shapeedit 
+\i (00:07:57) xhilite 
+\i (00:07:57) xname_flush 
+\i (00:07:57) done 
+\i (00:07:57) shapeedit 
+\i (00:08:03) exit 
+\e (00:08:03) Do you want to save the changes you made to 980K2-260817_261210-9.brd?
+\i (00:08:04) fillin no 
+\t (00:08:05)     Journal end - Mon Dec 14 18:19:01 2026

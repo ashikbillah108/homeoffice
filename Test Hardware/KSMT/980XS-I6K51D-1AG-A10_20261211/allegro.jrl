@@ -1,0 +1,21 @@
+\t (00:00:02) allegro 16.6-2015 S060 (v16-6-112ET) Windows 32
+\t (00:00:02)     Journal start - Mon Dec 14 18:10:58 2026
+\t (00:00:02)         Host=D-ASHIK-ITEST User=Ashik-iTest Pid=21376 CPUs=20
+\t (00:00:02) CmdLine= C:\Cadence\SPB_16.6\tools\pcb\bin\allegro.exe
+\t (00:00:02) 
+\t (00:00:02) Starting new design...
+\i (00:00:02) trapsize 641
+\i (00:00:02) trapsize 629
+\i (00:00:02) trapsize 643
+\i (00:00:02) trapsize 1069
+\i (00:00:03) shapeedit 
+\i (00:00:08) open 
+\e (00:00:08) Do you want to save the changes you made to unnamed.brd?
+\i (00:00:09) fillin no 
+\i (00:00:21) fillin "D:\iTest\homeoffice\Test Hardware\KSMT\980K2-260817-1A4-A10\In Progress\980K2-260817_261210-8.brd"
+\i (00:00:21) cd "D:\iTest\homeoffice\Test Hardware\KSMT\980K2-260817-1A4-A10\In Progress"
+\t (00:00:21) Opening existing design...
+\w (00:00:21) WARNING(SPMHDB-212): This design has functionality disabled due to the current product plus options selected. The following features are disabled: Embedded Layers present.  [help]
+\i (00:00:23) fillin confirm
+\i (00:00:23) trapsize 12524
+\t (00:00:23)     Journal end - Mon Dec 14 18:11:20 2026
