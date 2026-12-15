@@ -1,0 +1,605 @@
+; Allegro sub-drawing file
+; Created by Allegro PCB Designer (was Performance L); version= 16.6-2015 S060
+
+_clp_lay_drw = axlDesignType(nil)
+_clp_sym = nil
+_clp_pbuf  = nil
+_clp_cinfo = make_clp_coord_info()
+_clp_cinfo->f_rotation = 0.0
+_clp_cinfo->l_origin = '(0.0 0.0)
+_clp_text_orient = make_axlTextOrientation()
+_clp_pin_text = make_axlPinText()
+_clp_cinfo->t_from_units = "mils"
+_clp_cinfo->t_to_units = car(axlDBGetDesignUnits())
+_clp_cinfo->preserve_shape_net = t
+_clp_cinfo->preserve_via_net = nil
+_clp_cinfo->snapToObject = nil
+_clp_cinfo->createNCLayers = nil
+_clp_group_info = make_clp_group_info()
+_clp_cinfo->group_info = _clp_group_info
+_clp_accuracy =2
+_clpCheckAccuracy(_clp_accuracy _clp_cinfo->t_from_units	 	_clp_cinfo->t_to_units)
+(putprop _clp_cinfo (list (_clpAdjustPt -8640:-3575.54 _clp_cinfo)	
+	(_clpAdjustPt 8536.81:2299 _clp_cinfo)) 'l_extents)
+(putprop _clp_cinfo (_clpAdjustPt '(0.0 0.0) _clp_cinfo) 'l_zeropt)
+(unless (_clpSelectRotOrg _clp_cinfo)
+	(error "CANCEL"))
+_clp_clip_prop_value = _clpGetClipPropValue()
+
+printf(" 10 percent completed")
+newline()
+
+printf(" 20 percent completed")
+newline()
+
+printf(" 30 percent completed")
+newline()
+
+printf(" 40 percent completed")
+newline()
+
+printf(" 50 percent completed")
+newline()
+
+printf(" 60 percent completed")
+newline()
+
+printf(" 70 percent completed")
+newline()
+
+printf(" 80 percent completed")
+newline()
+
+printf(" 90 percent completed")
+newline()
+
+_clp_path  = (_clpPathStart (list (_clpAdjustPt -8640:-2745 _clp_cinfo))
+	(_clpMKSConvert 0.000000 _clp_cinfo->t_from_units _clp_cinfo->t_to_units))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -8640:-3172 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -8236.459999999999:-3575.54 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -6550.54:-3575.54 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -6357:-3382 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -6357:-2967 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -6567:-2757 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -7742:-2757 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -7827:-2842 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -7827:-3089 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -7853:-3115 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -8245:-3115 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -8313:-3047 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -8313:-2735 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -8348:-2700 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -8595:-2700 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -8640:-2745 _clp_cinfo))
+_clp_dbid = _clpDBCreateOpenShape(_clp_path  t "BOUNDARY/L23_SIGNAL" "S6_USER_3V3" _clp_sym)
+
+_clp_dbid = _clpDBCreateCloseShape(_clp_dbid)
+
+_clp_dbid = car(_clp_dbid)
+when(_clp_dbid _clpDBAddProp( _clp_dbid list(
+	list("CLIP_DRAWING" _clp_clip_prop_value))))
+
+_clp_path  = (_clpPathStart (list (_clpAdjustPt -8640:-1495 _clp_cinfo))
+	(_clpMKSConvert 0.000000 _clp_cinfo->t_from_units _clp_cinfo->t_to_units))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -8640:-1922 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -8236.459999999999:-2325.54 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -6550.54:-2325.54 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -6357:-2132 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -6357:-1717 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -6567:-1507 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -7742:-1507 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -7827:-1592 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -7827:-1839 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -7853:-1865 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -8245:-1865 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -8313:-1797 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -8313:-1485 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -8348:-1450 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -8595:-1450 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -8640:-1495 _clp_cinfo))
+_clp_dbid = _clpDBCreateOpenShape(_clp_path  t "BOUNDARY/L23_SIGNAL" "S5_USER_3V3" _clp_sym)
+
+_clp_dbid = _clpDBCreateCloseShape(_clp_dbid)
+
+_clp_dbid = car(_clp_dbid)
+when(_clp_dbid _clpDBAddProp( _clp_dbid list(
+	list("CLIP_DRAWING" _clp_clip_prop_value))))
+
+_clp_path  = (_clpPathStart (list (_clpAdjustPt -8640:-245 _clp_cinfo))
+	(_clpMKSConvert 0.000000 _clp_cinfo->t_from_units _clp_cinfo->t_to_units))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -8640:-672 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -8236.459999999999:-1075.54 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -6550.54:-1075.54 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -6357:-882 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -6357:-467 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -6567:-257 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -7742:-257 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -7827:-342 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -7827:-589 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -7853:-615 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -8245:-615 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -8313:-547 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -8313:-235 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -8348:-200 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -8595:-200 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -8640:-245 _clp_cinfo))
+_clp_dbid = _clpDBCreateOpenShape(_clp_path  t "BOUNDARY/L23_SIGNAL" "S2_USER_3V3" _clp_sym)
+
+_clp_dbid = _clpDBCreateCloseShape(_clp_dbid)
+
+_clp_dbid = car(_clp_dbid)
+when(_clp_dbid _clpDBAddProp( _clp_dbid list(
+	list("CLIP_DRAWING" _clp_clip_prop_value))))
+
+_clp_path  = (_clpPathStart (list (_clpAdjustPt -8640:1005 _clp_cinfo))
+	(_clpMKSConvert 0.000000 _clp_cinfo->t_from_units _clp_cinfo->t_to_units))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -8640:578 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -8236.459999999999:174.46 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -6550.54:174.46 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -6357:368 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -6357:783 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -6567:993 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -7742:993 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -7827:908 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -7827:661 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -7853:635 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -8245:635 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -8313:703 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -8313:1015 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -8348:1050 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -8595:1050 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -8640:1005 _clp_cinfo))
+_clp_dbid = _clpDBCreateOpenShape(_clp_path  t "BOUNDARY/L23_SIGNAL" "S1_USER_3V3" _clp_sym)
+
+_clp_dbid = _clpDBCreateCloseShape(_clp_dbid)
+
+_clp_dbid = car(_clp_dbid)
+when(_clp_dbid _clpDBAddProp( _clp_dbid list(
+	list("CLIP_DRAWING" _clp_clip_prop_value))))
+
+_clp_path  = (_clpPathStart (list (_clpAdjustPt -3351:-517.2000000000001 _clp_cinfo))
+	(_clpMKSConvert 0.000000 _clp_cinfo->t_from_units _clp_cinfo->t_to_units))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -3351:-1667.2 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -3213:-1805.2 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -2447:-1805.2 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -2054:-1412.2 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -2054:-439.2 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -2430:-63.2 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -2897:-63.2 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -3351:-517.2000000000001 _clp_cinfo))
+_clp_dbid = _clpDBCreateOpenShape(_clp_path  t "BOUNDARY/L23_SIGNAL" "S5_MUX_3V3" _clp_sym)
+
+_clp_dbid = _clpDBCreateCloseShape(_clp_dbid)
+
+_clp_dbid = car(_clp_dbid)
+when(_clp_dbid _clpDBAddProp( _clp_dbid list(
+	list("CLIP_DRAWING" _clp_clip_prop_value))))
+
+_clp_path  = (_clpPathStart (list (_clpAdjustPt -3351:1845 _clp_cinfo))
+	(_clpMKSConvert 0.000000 _clp_cinfo->t_from_units _clp_cinfo->t_to_units))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -3351:695 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -3213:557 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -2447:557 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -2054:950 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -2054:1923 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -2430:2299 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -2897:2299 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -3351:1845 _clp_cinfo))
+_clp_dbid = _clpDBCreateOpenShape(_clp_path  t "BOUNDARY/L23_SIGNAL" "S1_MUX_3V3" _clp_sym)
+
+_clp_dbid = _clpDBCreateCloseShape(_clp_dbid)
+
+_clp_dbid = car(_clp_dbid)
+when(_clp_dbid _clpDBAddProp( _clp_dbid list(
+	list("CLIP_DRAWING" _clp_clip_prop_value))))
+
+_clp_path  = (_clpPathStart (list (_clpAdjustPt -1776.2:-517.2000000000001 _clp_cinfo))
+	(_clpMKSConvert 0.000000 _clp_cinfo->t_from_units _clp_cinfo->t_to_units))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -1776.2:-1667.2 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -1638.2:-1805.2 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -872.2000000000001:-1805.2 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -479.2:-1412.2 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -479.2:-439.2 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -855.2000000000001:-63.2 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -1322.2:-63.2 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -1776.2:-517.2000000000001 _clp_cinfo))
+_clp_dbid = _clpDBCreateOpenShape(_clp_path  t "BOUNDARY/L23_SIGNAL" "S6_MUX_3V3" _clp_sym)
+
+_clp_dbid = _clpDBCreateCloseShape(_clp_dbid)
+
+_clp_dbid = car(_clp_dbid)
+when(_clp_dbid _clpDBAddProp( _clp_dbid list(
+	list("CLIP_DRAWING" _clp_clip_prop_value))))
+
+_clp_path  = (_clpPathStart (list (_clpAdjustPt -1776.2:1845 _clp_cinfo))
+	(_clpMKSConvert 0.000000 _clp_cinfo->t_from_units _clp_cinfo->t_to_units))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -1776.2:695 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -1638.2:557 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -872.2000000000001:557 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -479.2:950 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -479.2:1923 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -855.2000000000001:2299 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -1322.2:2299 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -1776.2:1845 _clp_cinfo))
+_clp_dbid = _clpDBCreateOpenShape(_clp_path  t "BOUNDARY/L23_SIGNAL" "S2_MUX_3V3" _clp_sym)
+
+_clp_dbid = _clpDBCreateCloseShape(_clp_dbid)
+
+_clp_dbid = car(_clp_dbid)
+when(_clp_dbid _clpDBAddProp( _clp_dbid list(
+	list("CLIP_DRAWING" _clp_clip_prop_value))))
+
+_clp_path  = (_clpPathStart (list (_clpAdjustPt -201.4:-517.2000000000001 _clp_cinfo))
+	(_clpMKSConvert 0.000000 _clp_cinfo->t_from_units _clp_cinfo->t_to_units))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -201.4:-1667.2 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -63.4:-1805.2 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 702.6:-1805.2 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 1095.6:-1412.2 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 1095.6:-439.2 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 719.6:-63.2 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 252.6:-63.2 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -201.4:-517.2000000000001 _clp_cinfo))
+_clp_dbid = _clpDBCreateOpenShape(_clp_path  t "BOUNDARY/L23_SIGNAL" "S7_MUX_3V3" _clp_sym)
+
+_clp_dbid = _clpDBCreateCloseShape(_clp_dbid)
+
+_clp_dbid = car(_clp_dbid)
+when(_clp_dbid _clpDBAddProp( _clp_dbid list(
+	list("CLIP_DRAWING" _clp_clip_prop_value))))
+
+_clp_path  = (_clpPathStart (list (_clpAdjustPt -201.4:1845 _clp_cinfo))
+	(_clpMKSConvert 0.000000 _clp_cinfo->t_from_units _clp_cinfo->t_to_units))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -201.4:695 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -63.4:557 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 702.6:557 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 1095.6:950 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 1095.6:1923 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 719.6:2299 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 252.6:2299 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt -201.4:1845 _clp_cinfo))
+_clp_dbid = _clpDBCreateOpenShape(_clp_path  t "BOUNDARY/L23_SIGNAL" "S3_MUX_3V3" _clp_sym)
+
+_clp_dbid = _clpDBCreateCloseShape(_clp_dbid)
+
+_clp_dbid = car(_clp_dbid)
+when(_clp_dbid _clpDBAddProp( _clp_dbid list(
+	list("CLIP_DRAWING" _clp_clip_prop_value))))
+
+_clp_path  = (_clpPathStart (list (_clpAdjustPt 1373.4:-517.2000000000001 _clp_cinfo))
+	(_clpMKSConvert 0.000000 _clp_cinfo->t_from_units _clp_cinfo->t_to_units))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 1373.4:-1667.2 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 1511.4:-1805.2 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 2277.4:-1805.2 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 2670.4:-1412.2 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 2670.4:-439.2 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 2294.4:-63.2 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 1827.4:-63.2 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 1373.4:-517.2000000000001 _clp_cinfo))
+_clp_dbid = _clpDBCreateOpenShape(_clp_path  t "BOUNDARY/L23_SIGNAL" "S8_MUX_3V3" _clp_sym)
+
+_clp_dbid = _clpDBCreateCloseShape(_clp_dbid)
+
+_clp_dbid = car(_clp_dbid)
+when(_clp_dbid _clpDBAddProp( _clp_dbid list(
+	list("CLIP_DRAWING" _clp_clip_prop_value))))
+
+_clp_path  = (_clpPathStart (list (_clpAdjustPt 1373.4:1845 _clp_cinfo))
+	(_clpMKSConvert 0.000000 _clp_cinfo->t_from_units _clp_cinfo->t_to_units))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 1373.4:695 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 1511.4:557 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 2277.4:557 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 2670.4:950 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 2670.4:1923 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 2294.4:2299 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 1827.4:2299 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 1373.4:1845 _clp_cinfo))
+_clp_dbid = _clpDBCreateOpenShape(_clp_path  t "BOUNDARY/L23_SIGNAL" "S4_MUX_3V3" _clp_sym)
+
+_clp_dbid = _clpDBCreateCloseShape(_clp_dbid)
+
+_clp_dbid = car(_clp_dbid)
+when(_clp_dbid _clpDBAddProp( _clp_dbid list(
+	list("CLIP_DRAWING" _clp_clip_prop_value))))
+
+_clp_path  = (_clpPathStart (list (_clpAdjustPt 6253.81:-2570 _clp_cinfo))
+	(_clpMKSConvert 0.000000 _clp_cinfo->t_from_units _clp_cinfo->t_to_units))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 6253.81:-2997 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 6657.35:-3400.54 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 8343.27:-3400.54 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 8536.81:-3207 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 8536.81:-2792 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 8326.81:-2582 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 7151.81:-2582 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 7066.81:-2667 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 7066.81:-2914 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 7040.81:-2940 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 6648.81:-2940 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 6580.81:-2872 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 6580.81:-2560 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 6545.81:-2525 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 6298.81:-2525 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 6253.81:-2570 _clp_cinfo))
+_clp_dbid = _clpDBCreateOpenShape(_clp_path  t "BOUNDARY/L23_SIGNAL" "S7_USER_3V3" _clp_sym)
+
+_clp_dbid = _clpDBCreateCloseShape(_clp_dbid)
+
+_clp_dbid = car(_clp_dbid)
+when(_clp_dbid _clpDBAddProp( _clp_dbid list(
+	list("CLIP_DRAWING" _clp_clip_prop_value))))
+
+_clp_path  = (_clpPathStart (list (_clpAdjustPt 6253.81:-1295 _clp_cinfo))
+	(_clpMKSConvert 0.000000 _clp_cinfo->t_from_units _clp_cinfo->t_to_units))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 6253.81:-1722 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 6657.35:-2125.54 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 8343.27:-2125.54 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 8536.81:-1932 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 8536.81:-1517 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 8326.81:-1307 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 7151.81:-1307 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 7066.81:-1392 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 7066.81:-1639 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 7040.81:-1665 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 6648.81:-1665 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 6580.81:-1597 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 6580.81:-1285 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 6545.81:-1250 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 6298.81:-1250 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 6253.81:-1295 _clp_cinfo))
+_clp_dbid = _clpDBCreateOpenShape(_clp_path  t "BOUNDARY/L23_SIGNAL" "S8_USER_3V3" _clp_sym)
+
+_clp_dbid = _clpDBCreateCloseShape(_clp_dbid)
+
+_clp_dbid = car(_clp_dbid)
+when(_clp_dbid _clpDBAddProp( _clp_dbid list(
+	list("CLIP_DRAWING" _clp_clip_prop_value))))
+
+_clp_path  = (_clpPathStart (list (_clpAdjustPt 6253.81:-45 _clp_cinfo))
+	(_clpMKSConvert 0.000000 _clp_cinfo->t_from_units _clp_cinfo->t_to_units))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 6253.81:-472 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 6657.35:-875.54 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 8343.27:-875.54 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 8536.81:-682 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 8536.81:-267 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 8326.81:-57 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 7151.81:-57 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 7066.81:-142 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 7066.81:-389 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 7040.81:-415 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 6648.81:-415 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 6580.81:-347 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 6580.81:-35 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 6545.81:0 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 6298.81:0 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 6253.81:-45 _clp_cinfo))
+_clp_dbid = _clpDBCreateOpenShape(_clp_path  t "BOUNDARY/L23_SIGNAL" "S3_USER_3V3" _clp_sym)
+
+_clp_dbid = _clpDBCreateCloseShape(_clp_dbid)
+
+_clp_dbid = car(_clp_dbid)
+when(_clp_dbid _clpDBAddProp( _clp_dbid list(
+	list("CLIP_DRAWING" _clp_clip_prop_value))))
+
+_clp_path  = (_clpPathStart (list (_clpAdjustPt 6253.81:1205 _clp_cinfo))
+	(_clpMKSConvert 0.000000 _clp_cinfo->t_from_units _clp_cinfo->t_to_units))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 6253.81:778 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 6657.35:374.46 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 8343.27:374.46 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 8536.81:568 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 8536.81:983 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 8326.81:1193 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 7151.81:1193 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 7066.81:1108 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 7066.81:861 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 7040.81:835 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 6648.81:835 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 6580.81:903 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 6580.81:1215 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 6545.81:1250 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 6298.81:1250 _clp_cinfo))
+_clp_path  = (_clpPathLine _clp_path (_clpMKSConvert 0.000000 _clp_cinfo->t_from_units
+	_clp_cinfo->t_to_units) (_clpAdjustPt 6253.81:1205 _clp_cinfo))
+_clp_dbid = _clpDBCreateOpenShape(_clp_path  t "BOUNDARY/L23_SIGNAL" "S4_USER_3V3" _clp_sym)
+
+_clp_dbid = _clpDBCreateCloseShape(_clp_dbid)
+
+_clp_dbid = car(_clp_dbid)
+when(_clp_dbid _clpDBAddProp( _clp_dbid list(
+	list("CLIP_DRAWING" _clp_clip_prop_value))))
+
+printf(" 100 percent completed")
+newline()
+
+if(_clpPinText then axlMsgPut(list("Text pasted without CLIP_DRAWING property." _clpAxlMsg.classWarn))
+_clpDisplayMessage())
+axlFlushDisplay()

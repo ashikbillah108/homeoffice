@@ -1,21 +1,19 @@
-\t (00:00:03) allegro 16.6-2015 S060 (v16-6-112ET) Windows 32
-\t (00:00:03)     Journal start - Mon Dec 14 17:40:32 2026
-\t (00:00:03)         Host=D-ASHIK-ITEST User=Ashik-iTest Pid=33172 CPUs=20
-\t (00:00:03) CmdLine= C:\Cadence\SPB_16.6\tools\pcb\bin\allegro.exe
-\t (00:00:03) 
-\t (00:00:04) Starting new design...
-\i (00:00:04) trapsize 641
-\i (00:00:04) trapsize 629
-\i (00:00:04) trapsize 643
-\i (00:00:04) trapsize 1069
-\i (00:00:05) shapeedit 
-\i (00:00:05) open 
-\e (00:00:05) Do you want to save the changes you made to unnamed.brd?
-\i (00:00:06) fillin no 
-\i (00:00:13) fillin "C:\Users\Ashik-iTest\Downloads\980XS-I6K51D-121426_spacing.brd"
-\i (00:00:13) cd "C:\Users\Ashik-iTest\Downloads"
-\t (00:00:13) Opening existing design...
-\w (00:00:14) WARNING(SPMHDB-212): This design has functionality disabled due to the current product plus options selected. The following features are disabled: Embedded Layers present. DRC set "out of date". [help]
-\i (00:00:28) fillin confirm
-\i (00:00:28) trapsize 671
-\t (00:00:28)     Journal end - Mon Dec 14 17:40:57 2026
+\t (00:00:04) allegro 16.6-2015 S060 (v16-6-112ET) Windows 32
+\t (00:00:04)     Journal start - Tue Dec 15 15:11:07 2026
+\t (00:00:04)         Host=D-ASHIK-ITEST User=Ashik-iTest Pid=22332 CPUs=20
+\t (00:00:04) CmdLine= C:\Cadence\SPB_16.6\tools\pcb\bin\allegro.exe
+\t (00:00:04) 
+\t (00:00:08) Opening existing design...
+\w (00:00:08) WARNING(SPMHDB-212): This design has functionality disabled due to the current product plus options selected. The following features are disabled: Embedded Layers present.  [help]
+\i (00:00:09) fillin confirm
+\d (00:00:09) Design opened: D:/iTest/homeoffice/Test Hardware/KSMT/980XS-I6K51D-1AG-A10_20261211/980XS-I6K51D-20261215-1.brd
+\i (00:00:10) trapsize 10703
+\i (00:00:10) trapsize 10511
+\i (00:00:10) trapsize 10736
+\i (00:00:10) trapsize 10736
+\i (00:00:11) placementedit 
+\i (00:00:12) open 
+\i (00:00:14) fillin "menu_cancel"
+\i (00:00:14) placementedit 
+\i (00:00:14) exit 
+\t (00:00:14)     Journal end - Tue Dec 15 15:11:16 2026

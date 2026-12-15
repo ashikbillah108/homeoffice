@@ -1,19 +1,22 @@
 \t (00:00:02) allegro 16.6-2015 S060 (v16-6-112ET) Windows 32
-\t (00:00:02)     Journal start - Tue Dec 15 11:20:46 2026
-\t (00:00:02)         Host=D-ASHIK-ITEST User=Ashik-iTest Pid=31496 CPUs=20
+\t (00:00:02)     Journal start - Tue Dec 15 14:34:23 2026
+\t (00:00:02)         Host=D-ASHIK-ITEST User=Ashik-iTest Pid=22524 CPUs=20
 \t (00:00:02) CmdLine= C:\Cadence\SPB_16.6\tools\pcb\bin\allegro.exe
 \t (00:00:02) 
 \t (00:00:05) Opening existing design...
-\d (00:00:06) Design opened: D:/iTest/homeoffice/Test Hardware/KSMT/980K2-260817-1A4-A10/In Progress/980K2-260817_20261215-1.brd
-\i (00:00:06) trapsize 1480
-\i (00:00:06) trapsize 1454
-\i (00:00:07) trapsize 1485
-\i (00:00:07) trapsize 1513
-\i (00:00:07) trapsize 1312
-\i (00:00:07) trapsize 1553
-\i (00:00:07) shapeedit 
-\i (00:00:12) open 
-\i (00:00:14) fillin "menu_cancel"
-\i (00:00:14) shapeedit 
-\i (00:00:15) exit 
-\t (00:00:15)     Journal end - Tue Dec 15 11:20:58 2026
+\w (00:00:06) WARNING(SPMHDB-212): This design has functionality disabled due to the current product plus options selected. The following features are disabled: Embedded Layers present. DRC set "out of date". [help]
+\i (00:00:07) fillin confirm
+\d (00:00:07) Design opened: D:/iTest/homeoffice/Test Hardware/KSMT/980K2-260817-1A4-A10/In Progress/980K2-260817_261215-2.brd
+\i (00:00:07) trapsize 11843
+\i (00:00:07) trapsize 11630
+\i (00:00:07) trapsize 11879
+\i (00:00:08) trapsize 11879
+\i (00:00:09) placementedit 
+\i (00:00:10) open 
+\i (00:00:18) fillin "C:\Users\Ashik-iTest\Downloads\980XS-I6K51D-20261215.brd"
+\i (00:00:18) cd "C:\Users\Ashik-iTest\Downloads"
+\t (00:00:18) Opening existing design...
+\w (00:00:19) WARNING(SPMHDB-212): This design has functionality disabled due to the current product plus options selected. The following features are disabled: Embedded Layers present.  [help]
+\i (00:00:21) fillin confirm
+\i (00:00:21) trapsize 2883
+\t (00:00:21)     Journal end - Tue Dec 15 14:34:42 2026
