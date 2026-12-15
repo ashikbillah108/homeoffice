@@ -1,21 +1,19 @@
-\t (00:00:03) allegro 16.6-2015 S060 (v16-6-112ET) Windows 32
-\t (00:00:03)     Journal start - Sat Dec 12 01:47:27 2026
-\t (00:00:03)         Host=ASHIK-HOMEOFFIC User=Ashik-HomeOffice Pid=2684 CPUs=16
-\t (00:00:03) CmdLine= C:\Cadence\SPB_16.6\tools\pcb\bin\allegro.exe
-\t (00:00:03) 
+\t (00:00:02) allegro 16.6-2015 S060 (v16-6-112ET) Windows 32
+\t (00:00:02)     Journal start - Tue Dec 15 11:20:46 2026
+\t (00:00:02)         Host=D-ASHIK-ITEST User=Ashik-iTest Pid=31496 CPUs=20
+\t (00:00:02) CmdLine= C:\Cadence\SPB_16.6\tools\pcb\bin\allegro.exe
+\t (00:00:02) 
 \t (00:00:05) Opening existing design...
-\w (00:00:07) WARNING(SPMHDB-213): DRC set to "out of date". The current product selection supports a different DRC capability then what is saved in the design.
-\d (00:00:07) Design opened: D:/iTest/homeoffice/Test Hardware/KSMT/980K2-260817-1A4-A10/In Progress/980K2-260817_261210-9.brd
-\i (00:00:08) trapsize 16306
-\i (00:00:08) trapsize 15926
-\i (00:00:08) trapsize 16372
-\i (00:00:09) trapsize 16774
-\i (00:00:09) trapsize 13959
-\i (00:00:09) trapsize 16372
-\i (00:00:10) placementedit 
-\i (00:00:25) open 
-\i (00:00:36) fillin "D:\iTest\homeoffice\Test Hardware\Gen_LB\V2\Project_Files\GEN-LB-V2_20261212.brd"
-\i (00:00:36) cd "D:\iTest\homeoffice\Test Hardware\Gen_LB\V2\Project_Files"
-\t (00:00:36) Opening existing design...
-\i (00:00:36) trapsize 14796
-\t (00:00:37)     Journal end - Sat Dec 12 01:48:00 2026
+\d (00:00:06) Design opened: D:/iTest/homeoffice/Test Hardware/KSMT/980K2-260817-1A4-A10/In Progress/980K2-260817_20261215-1.brd
+\i (00:00:06) trapsize 1480
+\i (00:00:06) trapsize 1454
+\i (00:00:07) trapsize 1485
+\i (00:00:07) trapsize 1513
+\i (00:00:07) trapsize 1312
+\i (00:00:07) trapsize 1553
+\i (00:00:07) shapeedit 
+\i (00:00:12) open 
+\i (00:00:14) fillin "menu_cancel"
+\i (00:00:14) shapeedit 
+\i (00:00:15) exit 
+\t (00:00:15)     Journal end - Tue Dec 15 11:20:58 2026
