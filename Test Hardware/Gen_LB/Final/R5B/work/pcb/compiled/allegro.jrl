@@ -1,0 +1,17 @@
+\t (00:00:00) allegro 16.6-2015 S060 (v16-6-112ET) Windows 32
+\t (00:00:00)     Journal start - Wed Dec 16 11:24:51 2026
+\t (00:00:00)         Host=ASHIK-HOMEOFFIC User=Ashik-HomeOffice Pid=9596 CPUs=16
+\t (00:00:00) CmdLine= C:\Cadence\SPB_16.6\tools\pcb\bin\allegro.exe -product Allegro_performance -nograph -s objects.scr lp68_g1d306.dra
+\t (00:00:00) 
+\t (00:00:00) Opening existing design...
+\d (00:00:00) Design opened: D:/iTest/homeoffice/Test Hardware/Gen_LB/Final/R5B/work/pcb/compiled/lp68_g1d306.dra
+\i (00:00:00) trapsize 3521
+\i (00:00:01) trapsize 3316
+\i (00:00:01) trapsize 3557
+\i (00:00:01) trapsize 2349
+\i (00:00:01) trapsize 2560
+\i (00:00:01) replay objects.scr 
+\i (00:00:01) skill 'load("objects.il")' 
+   (00:00:01) t
+\i (00:00:01) exit 
+\t (00:00:01)     Journal end - Wed Dec 16 11:24:52 2026
