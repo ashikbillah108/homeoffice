@@ -1,0 +1,20 @@
+\t (00:00:01) allegro 16.6-2015 S060 (v16-6-112ET) Windows 32
+\t (00:00:01)     Journal start - Fri Dec 18 23:34:34 2026
+\t (00:00:01)         Host=ASHIK-HOMEOFFIC User=Ashik-HomeOffice Pid=22720 CPUs=16
+\t (00:00:01) CmdLine= C:\Cadence\SPB_16.6\tools\pcb\bin\allegro.exe
+\t (00:00:01) 
+\t (00:00:04) Starting new design...
+\i (00:00:05) trapsize 1444
+\i (00:00:05) trapsize 1387
+\i (00:00:05) trapsize 1454
+\i (00:00:05) trapsize 1494
+\i (00:00:05) trapsize 1494
+\i (00:00:06) placementedit 
+\i (00:00:06) open 
+\e (00:00:06) Do you want to save the changes you made to unnamed.brd?
+\i (00:00:08) fillin no 
+\i (00:00:12) fillin "D:\iTest\homeoffice\Test Hardware\PCB_Training\01_V93K_Large_E6980-96550_RevP_v1.0.brd"
+\i (00:00:12) cd "D:\iTest\homeoffice\Test Hardware\PCB_Training"
+\t (00:00:12) Opening existing design...
+\i (00:00:12) trapsize 1845527
+\t (00:00:12)     Journal end - Fri Dec 18 23:34:44 2026

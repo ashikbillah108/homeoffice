@@ -1,0 +1,78 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    Allegro Netrev Import Logic                                      )
+(                                                                     )
+(    Drawing          : GEN-LB_20261217.brd                           )
+(    Software Version : 16.6-2015S060                                 )
+(    Date/Time        : Sat Dec 19 17:41:25 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+------ Directives ------------
+
+Ripup etch:                  No
+Ripup delete first segment:  No
+Ripup retain bondwire:       No
+Ripup symbols:               Always
+Missing symbol has error:    Yes
+DRC update:                  No
+Schematic directory:         '../allegro'
+Design Directory:            'D:/iTest/homeoffice/Test Hardware/Gen_LB/Final/line_update'
+Old design name:             'D:/iTest/homeoffice/Test Hardware/Gen_LB/Final/GEN-LB_20261217/GEN-LB_20261217.brd'
+New design name:             'D:/iTest/homeoffice/Test Hardware/Gen_LB/Final/line_update/GEN-LB_20261217.brd'
+
+CmdLine: C:\Cadence\SPB_16.6\tools\pcb\bin\netrev.exe -d -e -i ../allegro ../../GEN-LB_20261217/GEN-LB_20261217.brd ../GEN-LB_20261217.brd
+
+------ Preparing to read pst files ------
+
+Starting to read ../allegro/pstchip.dat 
+   Finished reading ../allegro/pstchip.dat (00:00:00.08)
+Starting to read ../allegro/pstxprt.dat 
+   Finished reading ../allegro/pstxprt.dat (00:00:00.00)
+Starting to read ../allegro/pstxnet.dat 
+   Finished reading ../allegro/pstxnet.dat (00:00:00.05)
+
+------ Oversights/Warnings/Errors ------
+
+
+------ Library Paths ------
+MODULEPATH =  . 
+           C:/Cadence/SPB_16.6/share/local/pcb/modules 
+
+PSMPATH =  . 
+
+PADPATH =  . 
+
+
+------ Summary Statistics ------
+
+
+netrev run on Dec 19 17:41:25 2026
+   DESIGN NAME : 'GEN-LB_20261217'
+   PACKAGING ON Aug  3 2015 18:16:55
+
+   COMPILE 'logic'
+   CHECK_PIN_NAMES OFF
+   CROSS_REFERENCE OFF
+   FEEDBACK OFF
+   INCREMENTAL OFF
+   INTERFACE_TYPE PHYSICAL
+   MAX_ERRORS 500
+   MERGE_MINIMUM 5
+   NET_NAME_CHARS '#%&()*+-./:=>?@[]^_`|'
+   NET_NAME_LENGTH 24
+   OVERSIGHTS ON
+   REPLACE_CHECK OFF
+   SINGLE_NODE_NETS ON
+   SPLIT_MINIMUM 0
+   SUPPRESS   20
+   WARNINGS ON
+
+ No error detected
+ No oversight detected
+ No warning detected
+
+cpu time      0:01:17
+elapsed time  0:00:01
+

@@ -1,0 +1,3 @@
+source $TELENV
+set psmpath = .
+set padpath = .

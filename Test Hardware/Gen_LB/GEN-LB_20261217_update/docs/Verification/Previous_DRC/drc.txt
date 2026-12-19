@@ -1,0 +1,20 @@
+DRC Error Report
+D:/iTest/homeoffice/Test Hardware/Gen_LB/placement_check/diagcheck.brd
+Thu Dec 17 22:17:47 2026
+
+DRC Error Count Summary
+DRC Error Type,DRC Error Count
+Route Keepout,1
+Pad to Pad,6
+Total DRC Errors,7
+
+Detailed DRC Errors
+Constraint Name,DRC Marker Location,Required Value,Actual Value,Constraint Source,Constraint Source Type,Element 1,Element 2
+Line to Route Keepout Spacing,(-173.23 141.73),0 MIL,0 MIL,DEFAULT,NET SPACING CONSTRAINTS,Horizontal Line Segment "Etch/L02_Dgnd",Shape "Route Keepout/All"
+SMD Pin to SMD Pin Spacing,(-10267.88 8025.00),8 MIL,OVERLAP,DEFAULT,NET SPACING CONSTRAINTS,Pin "Sb19.2 (Gpdps7_Trvb-)",Pin "Sb19.1 (Dgnd)"
+SMD Pin to SMD Pin Spacing,(-4442.12 8015.00),8 MIL,OVERLAP,DEFAULT,NET SPACING CONSTRAINTS,Pin "Sb15.1 (Dgnd)",Pin "Sb15.2 (Gpdps8_Trvb-)"
+SMD Pin to SMD Pin Spacing,(-7147.88 -8015.00),8 MIL,OVERLAP,DEFAULT,NET SPACING CONSTRAINTS,Pin "Sb16.1 (Dgnd)",Pin "Sb16.2 (Gpdps4_Trvb-)"
+SMD Pin to SMD Pin Spacing,(1342.12 8025.00),8 MIL,OVERLAP,DEFAULT,NET SPACING CONSTRAINTS,Pin "Sb13.2 (Gpdps2_Trvb-)",Pin "Sb13.1 (Dgnd)"
+SMD Pin to SMD Pin Spacing,(4467.88 -8025.00),8 MIL,OVERLAP,DEFAULT,NET SPACING CONSTRAINTS,Pin "Sb1.2 (Gpdps1_Trvb-)",Pin "Sb1.1 (Dgnd)"
+SMD Pin to SMD Pin Spacing,(-1357.88 -8015.00),8 MIL,OVERLAP,DEFAULT,NET SPACING CONSTRAINTS,Pin "Sb14.1 (Dgnd)",Pin "Sb14.2 (Gpdps3_Trvb-)"
+

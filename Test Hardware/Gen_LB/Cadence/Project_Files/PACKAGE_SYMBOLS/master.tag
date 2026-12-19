@@ -1,1 +1,0 @@
-BASE_FOOTPRINT.dra

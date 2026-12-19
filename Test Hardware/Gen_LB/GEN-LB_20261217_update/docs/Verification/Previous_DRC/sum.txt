@@ -1,0 +1,96 @@
+Summary Drawing Report
+D:/iTest/homeoffice/Test Hardware/Gen_LB/placement_check/diagcheck.brd
+Thu Dec 17 22:17:47 2026
+Drawing Statistics:
+    Drawing Extents  XL(-50000.00)  YL(-50000.00)  XU(50000.00)  YU(50000.00)
+    Dimensions in mils with 2 decimal places
+    Layers:  Total(36)  Routing(21)  Planes(15)
+    Design Thickness: 199.000000 mil
+    Package Symbols:  Total(128)  Mirrored(12)  Embedded(0)  Pins(7405)
+    Mechanical Symbols:  Total(0)  Mirrored(0)  Pins(0)
+    Format Symbols:  Total(0)
+    DRC State: UP TO DATE
+    DRC Errors: 7
+    Short DRC: 6
+    Waived DRC: 0
+    Padstack Definitions: 70
+    Dynamic shapes:  Total(0)  Out_of_date(0)
+    Functions:   Assigned(133)  Unassigned(0)  Total(133)
+
+Drilling Statistics:
+    Minimum Drill Size (in):  0.028000
+    Drills:  Total(6337)  Standard NC(6337)  Nonstandard(0)
+    Holes:  Plated(6304)  Non-Plated(33)
+    MultiDrill Padstacks:  0
+    Vias:  Thru(0)  BBVias(0)  HDI(0)
+
+Connection Statistics:
+    Connections:  W/Rats(2447)  No/Rats(0)  Total(2447)
+    Already Connected:  W/Rats(124)  No/Rats(0)  Total(124)
+    Missing Connections: W/Rats(2323)  No/Rats(0)  Total(2323)
+    Dangling Connections (See logfile):  0
+    Connection Completion:  W/Rats(5.07%)  No/Rats(0.00%)  Total(5.07%)  
+    Manh Distance (inches):  223.28
+    Etch Length (inches):  W/Rats(0.00)  No/Rats(0.00)  Total(0.00)
+    Number of Vias:  W/Rats(0)  No/Rats(0)  Total(0)
+    Vias per Connection:  W/Rats(0.00)  No/Rats(0.00)Total(0.00)
+    SMD pins with attached clines:  0
+
+Layout Statistics:
+    Components:  Placed(128)  Unplaced(0)  Total(128)
+    Component Classes:  IC(128)  IO(0)  Discrete(0)  Mechanical(0)  Other(0)
+    Nets: W/Rats(1757)  No/Rats(0)  Total(1757)
+    Pins: W/Rats(4204)  No/Rats(0)  Unused(3169)  Unplaced(0)  Total(7373)
+    Equivalent ICs (1 pin = 1/14 EIC):  526
+    RatTs:  0
+    Router Keepin (in):   (0.0000,0.0000) by (0.0000,0.0000)
+    Layout area (sq in):  0.00
+    Average ratlength (in):   0.1
+    Rat density (in/sq in):  0.000
+    Double-sided rat density (in/sq in):  0.000
+
+Layout/Pin Density Statistics
+Layer,Layout Area<BR>(sq in),Components,Pins,Layout Density<BR>(sq in/EIC),Pin Density<BR>(pins/sq in)
+External(Double-Sided),0.00,128,7405,0.000,0.000
+Embedded(0),0.00,0,0,0.000,0.000
+Design,0.00,128,7405,0.000,0.000
+
+Etch Layer Statistics:
+Layer,Clines/Carcs,Shapes(voids),Rectangles,Lines/Arcs,Text,Components(Pins)
+TOP,0,0(0),0,0,0,116(7381)
+L02_DGND,0,0(0),0,1,0,0(0)
+L03_DIG,0,0(0),0,0,0,0(0)
+L04_DGND,0,0(0),0,0,0,0(0)
+L05_DIG,0,0(0),0,0,0,0(0)
+L06_DGND,0,0(0),0,0,0,0(0)
+L07_DIG,0,0(0),0,0,0,0(0)
+L08_DGND,0,0(0),0,0,0,0(0)
+L09_DIG,0,0(0),0,0,0,0(0)
+L10_DGND,0,0(0),0,0,0,0(0)
+L11_POWER,0,0(0),0,0,0,0(0)
+L12_POWER,0,0(0),0,0,0,0(0)
+L13_DGND,0,0(0),0,0,0,0(0)
+L14_POWER,0,0(0),0,0,0,0(0)
+L15_POWER,0,0(0),0,0,0,0(0)
+L16_DGND,0,0(0),0,0,0,0(0)
+L17_CBIT,0,0(0),0,0,0,0(0)
+L18_5V,0,0(0),0,0,0,0(0)
+L19_DGND,0,0(0),0,0,0,0(0)
+L20_POWER,0,0(0),0,0,0,0(0)
+L21_DGND,0,0(0),0,0,0,0(0)
+L22_POWER,0,0(0),0,0,0,0(0)
+L23_POWER,0,0(0),0,0,0,0(0)
+L24_DGND,0,0(0),0,0,0,0(0)
+L25_POWER,0,0(0),0,0,0,0(0)
+L26_POWER,0,0(0),0,0,0,0(0)
+L27_DGND,0,0(0),0,0,0,0(0)
+L28_POWER,0,0(0),0,0,0,0(0)
+L29_DGND,0,0(0),0,0,0,0(0)
+L30_DIG,0,0(0),0,0,0,0(0)
+L31_DGND,0,0(0),0,0,0,0(0)
+L32_DIG,0,0(0),0,0,0,0(0)
+L33_DGND,0,0(0),0,0,0,0(0)
+L34_DIG,0,0(0),0,0,0,0(0)
+L35_DGND,0,0(0),0,0,0,0(0)
+BOTTOM,0,0(0),0,0,0,12(24)
+

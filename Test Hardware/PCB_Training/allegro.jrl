@@ -1,0 +1,101 @@
+\t (00:03:27) allegro 16.6-2015 S060 (v16-6-112ET) Windows 32
+\t (00:03:27)     Journal start - Fri Dec 18 23:38:00 2026
+\t (00:03:27)         Host=ASHIK-HOMEOFFIC User=Ashik-HomeOffice Pid=22720 CPUs=16
+\t (00:03:27) CmdLine= C:\Cadence\SPB_16.6\tools\pcb\bin\allegro.exe
+\t (00:03:27) 
+\d (00:03:27) Design opened: D:/iTest/homeoffice/Test Hardware/PCB_Training/01_V93K_Large_E6980-96550_RevP_v1.0.brd
+\i (00:03:27) placementedit 
+\i (00:03:28) zoom in 1 
+\i (00:03:28) setwindow pcb
+\i (00:03:28) zoom in -18.4553 203.0080
+\i (00:03:28) trapsize 922764
+\i (00:03:28) zoom in 1 
+\i (00:03:28) setwindow pcb
+\i (00:03:28) zoom in 0.0000 184.5527
+\i (00:03:28) trapsize 461382
+\i (00:03:28) zoom in 1 
+\i (00:03:28) setwindow pcb
+\i (00:03:28) zoom in 0.0000 184.5528
+\i (00:03:28) trapsize 230691
+\i (00:03:28) zoom in 1 
+\i (00:03:28) setwindow pcb
+\i (00:03:28) zoom in 0.0001 184.5528
+\i (00:03:28) trapsize 115345
+\i (00:03:28) zoom in 1 
+\i (00:03:28) setwindow pcb
+\i (00:03:28) zoom in 0.0001 184.5528
+\i (00:03:28) trapsize 57673
+\i (00:03:28) zoom in 1 
+\i (00:03:28) setwindow pcb
+\i (00:03:28) zoom in -121.1126 42.6779
+\i (00:03:28) trapsize 28836
+\i (00:03:29) zoom out 1 
+\i (00:03:29) setwindow pcb
+\i (00:03:29) zoom out -136.6842 26.5296
+\i (00:03:29) trapsize 57673
+\i (00:03:29) zoom out 1 
+\i (00:03:29) setwindow pcb
+\i (00:03:29) zoom out -136.6843 26.5295
+\i (00:03:29) trapsize 115345
+\i (00:03:29) zoom in 1 
+\i (00:03:29) setwindow pcb
+\i (00:03:29) zoom in -245.1090 -261.8341
+\i (00:03:29) trapsize 57673
+\i (00:03:30) zoom in 1 
+\i (00:03:30) setwindow pcb
+\i (00:03:30) zoom in -248.5693 -133.8006
+\i (00:03:30) trapsize 28836
+\i (00:03:30) zoom in 1 
+\i (00:03:30) setwindow pcb
+\i (00:03:30) zoom in -248.5693 -133.2239
+\i (00:03:30) trapsize 14418
+\i (00:03:31) zoom out 1 
+\i (00:03:31) setwindow pcb
+\i (00:03:31) zoom out -215.6958 -143.3166
+\i (00:03:31) trapsize 28836
+\i (00:03:31) zoom out 1 
+\i (00:03:31) setwindow pcb
+\i (00:03:31) zoom out -215.6958 -143.3165
+\i (00:03:31) trapsize 57673
+\i (00:03:31) zoom in 1 
+\i (00:03:31) setwindow pcb
+\i (00:03:31) zoom in -220.3095 -189.4548
+\i (00:03:31) trapsize 28836
+\i (00:03:32) zoom out 1 
+\i (00:03:32) setwindow pcb
+\i (00:03:32) zoom out -220.3095 -189.4547
+\i (00:03:32) trapsize 57673
+\i (00:03:34) zoom in 1 
+\i (00:03:34) setwindow pcb
+\i (00:03:34) zoom in -13.8410 217.7148
+\i (00:03:34) trapsize 28836
+\i (00:03:35) zoom in 1 
+\i (00:03:35) setwindow pcb
+\i (00:03:35) zoom in 73.2449 207.9105
+\i (00:03:35) trapsize 14418
+\i (00:03:35) zoom in 1 
+\i (00:03:35) setwindow pcb
+\i (00:03:35) zoom in 77.2820 207.9105
+\i (00:03:35) trapsize 7209
+\i (00:03:35) zoom in 1 
+\i (00:03:35) setwindow pcb
+\i (00:03:35) zoom in 77.2820 207.9105
+\i (00:03:35) trapsize 3605
+\i (00:03:40) setwindow form.mini
+\i (00:03:40) FORM mini subclass SILKSCREEN_TOP 
+\i (00:03:40) FORM mini subcolor 0 
+\i (00:03:41) FORM mini subcolor 1 
+\i (00:03:43) FORM mini subclass SILKSCREEN_BOTTOM 
+\i (00:03:44) FORM mini subcolor 0 
+\i (00:03:44) FORM mini subcolor 1 
+\i (00:03:46) setwindow pcb
+\i (00:03:46) show element 
+\i (00:03:50) setwindow form.find
+\i (00:03:50) FORM find all_off  
+\i (00:03:51) FORM find shapes YES 
+\i (00:03:53) FORM find lines YES 
+\i (08:45:30) setwindow pcb
+\i (08:45:30) exit 
+\e (08:45:30) Do you want to save the changes you made to 01_V93K_Large_E6980-96550_RevP_v1.0.brd?
+\i (08:45:31) fillin no 
+\t (08:45:32)     Journal end - Sat Dec 19 08:20:04 2026

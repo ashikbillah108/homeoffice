@@ -1,0 +1,38 @@
+(ExpressProject ""
+  (ProjectVersion "19981106")
+  (ProjectType "PCB")
+  (Folder "Design Resources"
+    (Folder "Library")
+    (File ".\02_v93k_blank_schematic_v1.0.dsn"
+      (Type "Schematic Design"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (NoModify))
+  (Folder "Outputs")
+  (Folder "Referenced Projects")
+  (PartMRUSelector)
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources" ".\02_v93k_blank_schematic_v1.0.dsn")
+      (Path "Design Resources" ".\02_v93k_blank_schematic_v1.0.dsn"
+         "SCHEMATIC1")
+      (Select "Design Resources" ".\02_v93k_blank_schematic_v1.0.dsn"
+         "SCHEMATIC1" "PAGE1"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 2 3 -1 -1 -8 -31 0 200 0 256"))
+      (Tab 0))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 52 1446 52 347")
+        (Scroll "-188 20")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "D:\ITEST\HOMEOFFICE\TEST HARDWARE\PCB_TRAINING\02_V93K_BLANK_SCHEMATIC_V1.0.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "PAGE1"))))
