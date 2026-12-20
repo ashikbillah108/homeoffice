@@ -1,0 +1,48 @@
+(ExpressProject "GEN-LB_20261217"
+  (ProjectVersion "19981106")
+  (ProjectType "PCB")
+  (Folder "Design Resources"
+    (Folder "Library"
+      (File ".\gen-lb_20261217.olb"
+        (Type "Schematic Library")))
+    (File ".\gen-lb_20261217.dsn"
+      (Type "Schematic Design"))
+    (Netlist_TAB "0")
+    (NoModify))
+  (Folder "Outputs"
+    (File ".\allegro\pstxnet.dat"
+      (Type "Report")
+      (DisplayName "pstxnet.dat"))
+    (File ".\allegro\pstxprt.dat"
+      (Type "Report")
+      (DisplayName "pstxprt.dat"))
+    (File ".\allegro\pstchip.dat"
+      (Type "Report")
+      (DisplayName "pstchip.dat")))
+  (Folder "Referenced Projects")
+  (MPSSessionName "Ashik-HomeOffice")
+  (PartMRUSelector)
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources" ".\gen-lb_20261217.dsn")
+      (Path "Design Resources" ".\gen-lb_20261217.dsn" "SCHEMATIC1")
+      (Select "Design Resources" ".\gen-lb_20261217.dsn" "SCHEMATIC1"
+         "A0001_V93K_TESTConfig"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 2 3 -1 -1 -8 -31 0 200 0 252"))
+      (Tab 0))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 0 1394 0 295")
+        (Scroll "0 510")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "D:\ITEST\HOMEOFFICE\TEST HARDWARE\GEN_LB\HUMAN\GEN-LB_20261217.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "A0001_V93K_TESTConfig"))))

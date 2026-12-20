@@ -1,0 +1,29 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    DBDOCTOR                                                         )
+(                                                                     )
+(    Drawing          : final.brd                                     )
+(    Software Version : 16.6-2015S060                                 )
+(    Date/Time        : Sat Dec 19 08:38:00 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+
+ERROR IN SHAPE (no segment)
+  class = ROUTE KEEPOUT
+  subclass = ALL 
+  WARNING(SPMHA1-62): Illegal parent identifier.
+   Error was fixed, object was deleted.
+
+ERROR IN SHAPE (no segment)
+  class = ROUTE KEEPOUT
+  subclass = ALL 
+  WARNING(SPMHA1-62): Illegal parent identifier.
+   Error was fixed, object was deleted.
+
+WARNING   WARNING(SPMHDB-42): Run batch DRC to correctly regenerate DRC errs.
+
+1 warnings, 2 errors detected, 2 errors  fixed.
+
+Saved drawing D:/iTest/homeoffice/Test Hardware/Gen_LB/Final/build19/diag.brd.

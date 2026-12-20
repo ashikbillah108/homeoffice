@@ -1,0 +1,155 @@
+(ExpressProject ""
+  (ProjectVersion "19981106")
+  (ProjectType "PCB")
+  (Folder "Design Resources"
+    (Folder "Library")
+    (File ".\gen-lb_20261220_c.dsn"
+      (Type "Schematic Design"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    ("Create Allegro Netlist" "TRUE")
+    ("Allegro Netlist Directory" "allegro")
+    ("View Allegro Netlist Files" "FALSE")
+    ("Allegro Netlist Create DCF File" "FALSE")
+    ("Update Allegro Board" "TRUE")
+    ("Allegro Netlist Input Board File"
+       "D:\iTest\homeoffice\Test Hardware\Gen_LB\Human\GEN-LB_20261220.brd")
+    ("Allegro Netlist Output Board File"
+       "D:\iTest\homeoffice\Test Hardware\Gen_LB\Human\GEN-LB_20261220-1.brd")
+    ("Allegro Netlist Remove Etch" "FALSE")
+    ("Allegro Netlist Place Changed Component" "ALWAYS_REPLACE")
+    ("Allegro Netlist Open Board in Allegro" "ALLEGRO")
+    ("Allegro Setup Backup Versions" "3")
+    ("Allegro Setup Output Warnings" "TRUE")
+    ("Allegro Setup Ignore Constraints" "FALSE")
+    ("Allegro Setup Part Type Length" "31")
+    ("Allegro Netlist Combine Property String" "PCB Footprint")
+    ("Allegro Netlist Ignore Fixed Property" "TRUE")
+    ("Allegro Netlist User Defined Property" "FALSE")
+    (Netlist_TAB "0")
+    (NoModify))
+  (Folder "Outputs"
+    (File ".\allegro\pstxnet.dat"
+      (Type "Report")
+      (DisplayName "pstxnet.dat"))
+    (File ".\allegro\pstxprt.dat"
+      (Type "Report")
+      (DisplayName "pstxprt.dat"))
+    (File ".\allegro\pstchip.dat"
+      (Type "Report")
+      (DisplayName "pstchip.dat")))
+  (Folder "Referenced Projects")
+  (ISPCBBASICLICENSE "false")
+  (PartMRUSelector)
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources" ".\gen-lb_20261220_c.dsn")
+      (Path "Design Resources" ".\gen-lb_20261220_c.dsn" "SCHEMATIC1")
+      (Path "Outputs")
+      (Select "Design Resources" ".\gen-lb_20261220_c.dsn"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 0 200 0 252"))
+      (Tab 0))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 52 1446 52 347")
+        (Scroll "-188 113")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "D:\ITEST\HOMEOFFICE\TEST HARDWARE\GEN_LB\HUMAN\GEN-LB_20261220_C.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "A0003_CRITICAL"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 78 1472 78 373")
+        (Scroll "799 1458")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "D:\ITEST\HOMEOFFICE\TEST HARDWARE\GEN_LB\HUMAN\GEN-LB_20261220_C.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "A0004_PS1600"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 2 3 -1 -1 -8 -31 104 1498 104 399")
+        (Scroll "809 1038")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "D:\ITEST\HOMEOFFICE\TEST HARDWARE\GEN_LB\HUMAN\GEN-LB_20261220_C.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "A0002_POWER"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 130 1524 130 425")
+        (Scroll "1718 303")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "D:\ITEST\HOMEOFFICE\TEST HARDWARE\GEN_LB\HUMAN\GEN-LB_20261220_C.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "T02.GROUP2.U3"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 0 1394 0 295")
+        (Scroll "1718 313")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "D:\ITEST\HOMEOFFICE\TEST HARDWARE\GEN_LB\HUMAN\GEN-LB_20261220_C.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "T08.GROUP7.U8"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 26 1420 26 321")
+        (Scroll "1718 303")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "D:\ITEST\HOMEOFFICE\TEST HARDWARE\GEN_LB\HUMAN\GEN-LB_20261220_C.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "T04.GROUP8.U4"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 52 1446 52 347")
+        (Scroll "1718 303")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "D:\ITEST\HOMEOFFICE\TEST HARDWARE\GEN_LB\HUMAN\GEN-LB_20261220_C.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "T01.GROUP1.U2"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 78 1472 78 373")
+        (Scroll "1718 303")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "D:\ITEST\HOMEOFFICE\TEST HARDWARE\GEN_LB\HUMAN\GEN-LB_20261220_C.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "T03.GROUP3.U1"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 104 1498 104 399")
+        (Scroll "1718 303")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "D:\ITEST\HOMEOFFICE\TEST HARDWARE\GEN_LB\HUMAN\GEN-LB_20261220_C.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "T05.GROUP4.U5"))))

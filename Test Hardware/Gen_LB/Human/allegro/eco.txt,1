@@ -1,0 +1,90 @@
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   1  |
+|------------------------------------------------------------------------------|
+|  D:/iTest/homeoffice/Test Hardware/Gen_LB/Human/GEN-LB_20261220-2.brd        |
+|                                                    Sun Dec 20 01:47:55 2026  |
+|------------------------------------------------------------------------------|
+| NET CHANGES                                                                  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+  PS9G_1_N     pins MOVED FROM this net (to net name listed on right)
+                                 J1.570          1200.00 -2662.5
+                                                                         D30116
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS9G_1_P     pins MOVED FROM this net (to net name listed on right)
+                                 J1.572          1100.00 -2662.5
+                                                                         D30114
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS9G_2_N     pins MOVED FROM this net (to net name listed on right)
+                                 J1.698          -500.00 -2662.5
+                                                                         D32116
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS9G_2_P     pins MOVED FROM this net (to net name listed on right)
+                                 J1.700          -600.00 -2662.5
+                                                                         D32114
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS9G_3_N     pins MOVED FROM this net (to net name listed on right)
+                                 J1.574          1000.00 -2662.5
+                                                                         D30112
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS9G_3_P     pins MOVED FROM this net (to net name listed on right)
+                                 J1.576           900.00 -2662.5
+                                                                         D30110
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS9G_4_N     pins MOVED FROM this net (to net name listed on right)
+                                 J1.754          -950.00 -2662.5
+                                                                         D32108
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS9G_4_P     pins MOVED FROM this net (to net name listed on right)
+                                 J1.756          -1050.0 -2662.5
+                                                                         D32106
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS9G_5_N     pins MOVED FROM this net (to net name listed on right)
+                                 J1.626           750.00 -2662.5
+                                                                         D30108
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS9G_5_P     pins MOVED FROM this net (to net name listed on right)
+                                 J1.628           650.00 -2662.5
+                                                                         D30106
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS9G_6_N     pins MOVED FROM this net (to net name listed on right)
+                                 J1.758          -1150.0 -2662.5
+                                                                         D32104
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS9G_6_P     pins MOVED FROM this net (to net name listed on right)
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   2  |
+|------------------------------------------------------------------------------|
+|  D:/iTest/homeoffice/Test Hardware/Gen_LB/Human/GEN-LB_20261220-2.brd        |
+|                                                    Sun Dec 20 01:47:55 2026  |
+|------------------------------------------------------------------------------|
+| NET CHANGES                                                                  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+                                 J1.760          -1250.0 -2662.5
+                                                                         D32102
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS9G_7_N     pins MOVED FROM this net (to net name listed on right)
+                                 J1.702          -700.00 -2662.5
+                                                                         D32112
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS9G_7_P     pins MOVED FROM this net (to net name listed on right)
+                                 J1.704          -800.00 -2662.5
+                                                                         D32110
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS9G_8_N     pins MOVED FROM this net (to net name listed on right)
+                                 J1.632           450.00 -2662.5
+                                                                         D30104
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS9G_8_P     pins MOVED FROM this net (to net name listed on right)
+                                 J1.634           350.00 -2662.5
+                                                                         D30102
+|------------------------------------------------------------------------------|
+|       Nets changed          :      16                                        |
+|                                                                              |
+|   Total ECO changes reported:      16                                        |
+|------------------------------------------------------------------------------|

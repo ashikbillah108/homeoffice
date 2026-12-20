@@ -1,0 +1,78 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    Allegro Netrev Import Logic                                      )
+(                                                                     )
+(    Drawing          : original.brd                                  )
+(    Software Version : 16.6-2015S060                                 )
+(    Date/Time        : Sat Dec 19 08:37:25 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+------ Directives ------------
+
+Ripup etch:                  No
+Ripup delete first segment:  No
+Ripup retain bondwire:       No
+Ripup symbols:               Always
+Missing symbol has error:    Yes
+DRC update:                  No
+Schematic directory:         '../allegro'
+Design Directory:            '.'
+Old design name:             'D:/iTest/homeoffice/Test Hardware/Gen_LB/Final/test19/original.brd'
+New design name:             'final.brd'
+
+CmdLine: C:\Cadence\SPB_16.6\tools\pcb\bin\netrev.exe -d -e -y 5 -i ../allegro ../../test19/original.brd final.brd
+
+------ Preparing to read pst files ------
+
+Starting to read ../allegro/pstchip.dat 
+   Finished reading ../allegro/pstchip.dat (00:00:00.05)
+Starting to read ../allegro/pstxprt.dat 
+   Finished reading ../allegro/pstxprt.dat (00:00:00.00)
+Starting to read ../allegro/pstxnet.dat 
+   Finished reading ../allegro/pstxnet.dat (00:00:00.04)
+
+------ Oversights/Warnings/Errors ------
+
+
+------ Library Paths ------
+MODULEPATH =  . 
+           C:/Cadence/SPB_16.6/share/local/pcb/modules 
+
+PSMPATH =  . 
+
+PADPATH =  . 
+
+
+------ Summary Statistics ------
+
+
+netrev run on Dec 19 8:37:25 2026
+   DESIGN NAME : 'GEN-LB_20261217'
+   PACKAGING ON Aug  3 2015 18:16:55
+
+   COMPILE 'logic'
+   CHECK_PIN_NAMES OFF
+   CROSS_REFERENCE OFF
+   FEEDBACK OFF
+   INCREMENTAL OFF
+   INTERFACE_TYPE PHYSICAL
+   MAX_ERRORS 500
+   MERGE_MINIMUM 5
+   NET_NAME_CHARS '#%&()*+-./:=>?@[]^_`|'
+   NET_NAME_LENGTH 24
+   OVERSIGHTS ON
+   REPLACE_CHECK OFF
+   SINGLE_NODE_NETS ON
+   SPLIT_MINIMUM 0
+   SUPPRESS   20
+   WARNINGS ON
+
+ No error detected
+ No oversight detected
+ No warning detected
+
+cpu time      0:01:32
+elapsed time  0:00:01
+

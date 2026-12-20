@@ -1,0 +1,35 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    DBDOCTOR                                                         )
+(                                                                     )
+(    Drawing          : release.brd                                   )
+(    Software Version : 16.6-2015S060                                 )
+(    Date/Time        : Thu Dec 17 22:17:44 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+
+ERROR IN SHAPE (no segment)
+  class = ROUTE KEEPOUT
+  subclass = ALL 
+  WARNING(SPMHA1-62): Illegal parent identifier.
+
+ERROR IN SHAPE (no segment)
+  class = ROUTE KEEPOUT
+  subclass = ALL 
+  WARNING(SPMHA1-62): Illegal parent identifier.
+
+ERROR IN SHAPE (no segment)
+  class = ROUTE KEEPOUT
+  subclass = ALL 
+  ERROR(SPMHA1-141): Invalid sector row. Contact cadence customer support.
+
+ERROR IN SHAPE (no segment)
+  class = ROUTE KEEPOUT
+  subclass = ALL 
+  ERROR(SPMHA1-141): Invalid sector row. Contact cadence customer support.
+
+WARNING   WARNING(SPMHDB-42): Run batch DRC to correctly regenerate DRC errs.
+
+1 warnings, 4 errors detected, 0 errors could be fixed.
