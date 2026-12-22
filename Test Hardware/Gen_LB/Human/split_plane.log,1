@@ -2,13 +2,13 @@
 (                                                                     )
 (    Split Plane Create                                               )
 (                                                                     )
-(    Drawing          : GEN-LB_20261220-2.brd                         )
+(    Drawing          : GEN-LB_20261222-1.brd                         )
 (    Software Version : 16.6-2015S060                                 )
-(    Date/Time        : Sun Dec 20 01:37:42 2026                      )
+(    Date/Time        : Tue Dec 22 10:51:26 2026                      )
 (                                                                     )
 (---------------------------------------------------------------------)
 
 
-Creating Dynamic split plane on layer "L02_DGND"
+Creating Dynamic split plane on layer "L03_DIG"
 
 Split Plane Session Completed.

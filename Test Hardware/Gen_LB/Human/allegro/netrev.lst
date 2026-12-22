@@ -2,9 +2,9 @@
 (                                                                     )
 (    Allegro Netrev Import Logic                                      )
 (                                                                     )
-(    Drawing          : GEN-LB_20261220-3.brd                         )
+(    Drawing          : GEN-LB_20261222.brd                           )
 (    Software Version : 16.6-2015S060                                 )
-(    Date/Time        : Sun Dec 20 02:32:02 2026                      )
+(    Date/Time        : Tue Dec 22 09:09:56 2026                      )
 (                                                                     )
 (---------------------------------------------------------------------)
 
@@ -19,19 +19,19 @@ Missing symbol has error:    No
 DRC update:                  Yes
 Schematic directory:         'D:\ITEST\HOMEOFFICE\TEST HARDWARE\GEN_LB\HUMAN\allegro'
 Design Directory:            'D:/iTest/homeoffice/Test Hardware/Gen_LB/Human'
-Old design name:             'D:/iTest/homeoffice/Test Hardware/Gen_LB/Human/GEN-LB_20261220-3.brd'
-New design name:             'D:/iTest/homeoffice/Test Hardware/Gen_LB/Human/GEN-LB_20261220-4.brd'
+Old design name:             'D:/iTest/homeoffice/Test Hardware/Gen_LB/Human/GEN-LB_20261222.brd'
+New design name:             'D:/iTest/homeoffice/Test Hardware/Gen_LB/Human/GEN-LB_20261222-1.brd'
 
-CmdLine: netrev.exe -y 1 -z -i D:\ITEST\HOMEOFFICE\TEST HARDWARE\GEN_LB\HUMAN\allegro D:\iTest\homeoffice\Test Hardware\Gen_LB\Human\GEN-LB_20261220-3.brd D:\iTest\homeoffice\Test Hardware\Gen_LB\Human\GEN-LB_20261220-4.brd
+CmdLine: netrev.exe -y 1 -z -i D:\ITEST\HOMEOFFICE\TEST HARDWARE\GEN_LB\HUMAN\allegro D:\iTest\homeoffice\Test Hardware\Gen_LB\Human\GEN-LB_20261222.brd D:\iTest\homeoffice\Test Hardware\Gen_LB\Human\GEN-LB_20261222-1.brd
 
 ------ Preparing to read pst files ------
 
 Starting to read D:/ITEST/HOMEOFFICE/TEST HARDWARE/GEN_LB/HUMAN/allegro/pstchip.dat 
-   Finished reading D:/ITEST/HOMEOFFICE/TEST HARDWARE/GEN_LB/HUMAN/allegro/pstchip.dat (00:00:00.05)
+   Finished reading D:/ITEST/HOMEOFFICE/TEST HARDWARE/GEN_LB/HUMAN/allegro/pstchip.dat (00:00:00.04)
 Starting to read D:/ITEST/HOMEOFFICE/TEST HARDWARE/GEN_LB/HUMAN/allegro/pstxprt.dat 
    Finished reading D:/ITEST/HOMEOFFICE/TEST HARDWARE/GEN_LB/HUMAN/allegro/pstxprt.dat (00:00:00.00)
 Starting to read D:/ITEST/HOMEOFFICE/TEST HARDWARE/GEN_LB/HUMAN/allegro/pstxnet.dat 
-   Finished reading D:/ITEST/HOMEOFFICE/TEST HARDWARE/GEN_LB/HUMAN/allegro/pstxnet.dat (00:00:00.04)
+   Finished reading D:/ITEST/HOMEOFFICE/TEST HARDWARE/GEN_LB/HUMAN/allegro/pstxnet.dat (00:00:00.03)
 
 ------ Oversights/Warnings/Errors ------
 
@@ -41,17 +41,15 @@ MODULEPATH =  .
            C:/Cadence/SPB_16.6/share/local/pcb/modules 
 
 PSMPATH =  D:/iTest/homeoffice/Test Hardware/Gen_LB/V2/Project_Files/LIB/ 
-           D:/iTest/homeoffice/Test Hardware/PCB_Training/Reference_Files/LIB/ 
 
 PADPATH =  D:/iTest/homeoffice/Test Hardware/Gen_LB/V2/Project_Files/LIB/ 
-           D:/iTest/homeoffice/Test Hardware/PCB_Training/Reference_Files/LIB/ 
 
 
 ------ Summary Statistics ------
 
 
-netrev run on Dec 20 2:32:02 2026
-   DESIGN NAME : 'GEN-LB_20261220_D'
+netrev run on Dec 22 9:09:56 2026
+   DESIGN NAME : 'GEN-LB_20261222'
    PACKAGING ON Aug  3 2015 18:16:55
 
    COMPILE 'logic'
@@ -75,6 +73,6 @@ netrev run on Dec 20 2:32:02 2026
  No oversight detected
  No warning detected
 
-cpu time      0:01:48
+cpu time      0:00:50
 elapsed time  0:00:01
 

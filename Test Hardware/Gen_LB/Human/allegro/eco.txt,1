@@ -2,89 +2,913 @@
 |                                 ECO   REPORT                                 |
 |                                                                    Page   1  |
 |------------------------------------------------------------------------------|
-|  D:/iTest/homeoffice/Test Hardware/Gen_LB/Human/GEN-LB_20261220-2.brd        |
-|                                                    Sun Dec 20 01:47:55 2026  |
+|  D:/iTest/homeoffice/Test Hardware/Gen_LB/Human/GEN-LB_20261220-4.brd        |
+|                                                    Tue Dec 22 08:47:35 2026  |
 |------------------------------------------------------------------------------|
 | NET CHANGES                                                                  |
 |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
 |   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
 |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-  PS9G_1_N     pins MOVED FROM this net (to net name listed on right)
-                                 J1.570          1200.00 -2662.5
-                                                                         D30116
+  D30102       pins MOVED FROM this net (to net name listed on right)
+                                 J1.634           350.00 -2662.5
+                                                                       PS9G_8_P
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  PS9G_1_P     pins MOVED FROM this net (to net name listed on right)
-                                 J1.572          1100.00 -2662.5
-                                                                         D30114
+  D30104       pins MOVED FROM this net (to net name listed on right)
+                                 J1.632           450.00 -2662.5
+                                                                       PS9G_8_N
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  PS9G_2_N     pins MOVED FROM this net (to net name listed on right)
-                                 J1.698          -500.00 -2662.5
-                                                                         D32116
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  PS9G_2_P     pins MOVED FROM this net (to net name listed on right)
-                                 J1.700          -600.00 -2662.5
-                                                                         D32114
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  PS9G_3_N     pins MOVED FROM this net (to net name listed on right)
-                                 J1.574          1000.00 -2662.5
-                                                                         D30112
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  PS9G_3_P     pins MOVED FROM this net (to net name listed on right)
-                                 J1.576           900.00 -2662.5
-                                                                         D30110
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  PS9G_4_N     pins MOVED FROM this net (to net name listed on right)
-                                 J1.754          -950.00 -2662.5
-                                                                         D32108
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  PS9G_4_P     pins MOVED FROM this net (to net name listed on right)
-                                 J1.756          -1050.0 -2662.5
-                                                                         D32106
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  PS9G_5_N     pins MOVED FROM this net (to net name listed on right)
-                                 J1.626           750.00 -2662.5
-                                                                         D30108
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  PS9G_5_P     pins MOVED FROM this net (to net name listed on right)
+  D30106       pins MOVED FROM this net (to net name listed on right)
                                  J1.628           650.00 -2662.5
-                                                                         D30106
+                                                                       PS9G_5_P
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  PS9G_6_N     pins MOVED FROM this net (to net name listed on right)
+  D30108       pins MOVED FROM this net (to net name listed on right)
+                                 J1.626           750.00 -2662.5
+                                                                       PS9G_5_N
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  D30110       pins MOVED FROM this net (to net name listed on right)
+                                 J1.576           900.00 -2662.5
+                                                                       PS9G_3_P
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  D30112       pins MOVED FROM this net (to net name listed on right)
+                                 J1.574          1000.00 -2662.5
+                                                                       PS9G_3_N
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  D30114       pins MOVED FROM this net (to net name listed on right)
+                                 J1.572          1100.00 -2662.5
+                                                                       PS9G_1_P
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  D30116       pins MOVED FROM this net (to net name listed on right)
+                                 J1.570          1200.00 -2662.5
+                                                                       PS9G_1_N
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  D32102       pins MOVED FROM this net (to net name listed on right)
+                                 J1.760          -1250.0 -2662.5
+                                                                       PS9G_6_P
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  D32104       pins MOVED FROM this net (to net name listed on right)
                                  J1.758          -1150.0 -2662.5
-                                                                         D32104
+                                                                       PS9G_6_N
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  PS9G_6_P     pins MOVED FROM this net (to net name listed on right)
+  D32106       pins MOVED FROM this net (to net name listed on right)
+                                 J1.756          -1050.0 -2662.5
+                                                                       PS9G_4_P
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  D32108       pins MOVED FROM this net (to net name listed on right)
 |------------------------------------------------------------------------------|
 |                                 ECO   REPORT                                 |
 |                                                                    Page   2  |
 |------------------------------------------------------------------------------|
-|  D:/iTest/homeoffice/Test Hardware/Gen_LB/Human/GEN-LB_20261220-2.brd        |
-|                                                    Sun Dec 20 01:47:55 2026  |
+|  D:/iTest/homeoffice/Test Hardware/Gen_LB/Human/GEN-LB_20261220-4.brd        |
+|                                                    Tue Dec 22 08:47:35 2026  |
 |------------------------------------------------------------------------------|
 | NET CHANGES                                                                  |
 |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
 |   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
 |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-                                 J1.760          -1250.0 -2662.5
-                                                                         D32102
+                                 J1.754          -950.00 -2662.5
+                                                                       PS9G_4_N
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  PS9G_7_N     pins MOVED FROM this net (to net name listed on right)
-                                 J1.702          -700.00 -2662.5
-                                                                         D32112
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  PS9G_7_P     pins MOVED FROM this net (to net name listed on right)
+  D32110       pins MOVED FROM this net (to net name listed on right)
                                  J1.704          -800.00 -2662.5
-                                                                         D32110
+                                                                       PS9G_7_P
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  PS9G_8_N     pins MOVED FROM this net (to net name listed on right)
-                                 J1.632           450.00 -2662.5
-                                                                         D30104
+  D32112       pins MOVED FROM this net (to net name listed on right)
+                                 J1.702          -700.00 -2662.5
+                                                                       PS9G_7_N
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  PS9G_8_P     pins MOVED FROM this net (to net name listed on right)
-                                 J1.634           350.00 -2662.5
-                                                                         D30102
+  D32114       pins MOVED FROM this net (to net name listed on right)
+                                 J1.700          -600.00 -2662.5
+                                                                       PS9G_2_P
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  D32116       pins MOVED FROM this net (to net name listed on right)
+                                 J1.698          -500.00 -2662.5
+                                                                       PS9G_2_N
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_19    net RENAMED (to net name listed on right)           PS1600_18    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_20    net RENAMED (to net name listed on right)           PS1600_19    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_21    net RENAMED (to net name listed on right)           PS1600_20    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_22    net RENAMED (to net name listed on right)           PS1600_21    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_23    net RENAMED (to net name listed on right)           PS1600_22    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_24    net RENAMED (to net name listed on right)           PS1600_23    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_25    net RENAMED (to net name listed on right)           PS1600_24    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_26    net RENAMED (to net name listed on right)           PS1600_25    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_27    net RENAMED (to net name listed on right)           PS1600_26    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_28    net RENAMED (to net name listed on right)           PS1600_27    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_29    net RENAMED (to net name listed on right)           PS1600_28    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_30    net RENAMED (to net name listed on right)           PS1600_29    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_31    net RENAMED (to net name listed on right)           PS1600_30    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   3  |
 |------------------------------------------------------------------------------|
-|       Nets changed          :      16                                        |
+|  D:/iTest/homeoffice/Test Hardware/Gen_LB/Human/GEN-LB_20261220-4.brd        |
+|                                                    Tue Dec 22 08:47:35 2026  |
+|------------------------------------------------------------------------------|
+| NET CHANGES                                                                  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+  PS1600_32    net RENAMED (to net name listed on right)           PS1600_31    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_33    net RENAMED (to net name listed on right)           PS1600_32    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_34    net RENAMED (to net name listed on right)           PS1600_33    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_37    net RENAMED (to net name listed on right)           PS1600_34    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_38    net RENAMED (to net name listed on right)           PS1600_35    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_39    net RENAMED (to net name listed on right)           PS1600_36    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_40    net RENAMED (to net name listed on right)           PS1600_37    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_41    net RENAMED (to net name listed on right)           PS1600_38    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_42    net RENAMED (to net name listed on right)           PS1600_39    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_43    net RENAMED (to net name listed on right)           PS1600_40    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_44    net RENAMED (to net name listed on right)           PS1600_41    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_45    net RENAMED (to net name listed on right)           PS1600_42    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_46    net RENAMED (to net name listed on right)           PS1600_43    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_47    net RENAMED (to net name listed on right)           PS1600_44    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_48    net RENAMED (to net name listed on right)           PS1600_45    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_49    net RENAMED (to net name listed on right)           PS1600_46    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_50    net RENAMED (to net name listed on right)           PS1600_47    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_51    net RENAMED (to net name listed on right)           PS1600_48    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_52    net RENAMED (to net name listed on right)           PS1600_49    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_53    net RENAMED (to net name listed on right)           PS1600_50    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_55    net RENAMED (to net name listed on right)           PS1600_51    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_56    net RENAMED (to net name listed on right)           PS1600_52    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_57    net RENAMED (to net name listed on right)           PS1600_53    
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   4  |
+|------------------------------------------------------------------------------|
+|  D:/iTest/homeoffice/Test Hardware/Gen_LB/Human/GEN-LB_20261220-4.brd        |
+|                                                    Tue Dec 22 08:47:35 2026  |
+|------------------------------------------------------------------------------|
+| NET CHANGES                                                                  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+  PS1600_58    net RENAMED (to net name listed on right)           PS1600_54    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_59    net RENAMED (to net name listed on right)           PS1600_55    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_60    net RENAMED (to net name listed on right)           PS1600_56    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_61    net RENAMED (to net name listed on right)           PS1600_57    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_62    net RENAMED (to net name listed on right)           PS1600_58    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_63    net RENAMED (to net name listed on right)           PS1600_59    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_64    net RENAMED (to net name listed on right)           PS1600_60    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_65    net RENAMED (to net name listed on right)           PS1600_61    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_66    net RENAMED (to net name listed on right)           PS1600_62    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_67    net RENAMED (to net name listed on right)           PS1600_63    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_68    net RENAMED (to net name listed on right)           PS1600_64    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_69    net RENAMED (to net name listed on right)           PS1600_65    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_70    net RENAMED (to net name listed on right)           PS1600_66    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_73    net RENAMED (to net name listed on right)           PS1600_67    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_75    net RENAMED (to net name listed on right)           PS1600_68    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_76    net RENAMED (to net name listed on right)           PS1600_69    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_77    net RENAMED (to net name listed on right)           PS1600_70    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_79    net RENAMED (to net name listed on right)           PS1600_71    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_80    net RENAMED (to net name listed on right)           PS1600_72    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_81    net RENAMED (to net name listed on right)           PS1600_73    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_82    net RENAMED (to net name listed on right)           PS1600_74    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_83    net RENAMED (to net name listed on right)           PS1600_75    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_84    net RENAMED (to net name listed on right)           PS1600_76    
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   5  |
+|------------------------------------------------------------------------------|
+|  D:/iTest/homeoffice/Test Hardware/Gen_LB/Human/GEN-LB_20261220-4.brd        |
+|                                                    Tue Dec 22 08:47:35 2026  |
+|------------------------------------------------------------------------------|
+| NET CHANGES                                                                  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+  PS1600_85    net RENAMED (to net name listed on right)           PS1600_77    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_86    net RENAMED (to net name listed on right)           PS1600_78    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_87    net RENAMED (to net name listed on right)           PS1600_79    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_88    net RENAMED (to net name listed on right)           PS1600_80    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_89    net RENAMED (to net name listed on right)           PS1600_81    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_90    net RENAMED (to net name listed on right)           PS1600_82    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_91    net RENAMED (to net name listed on right)           PS1600_83    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_92    net RENAMED (to net name listed on right)           PS1600_84    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_93    net RENAMED (to net name listed on right)           PS1600_85    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_94    net RENAMED (to net name listed on right)           PS1600_86    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_95    net RENAMED (to net name listed on right)           PS1600_87    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_96    net RENAMED (to net name listed on right)           PS1600_88    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_97    net RENAMED (to net name listed on right)           PS1600_89    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_98    net RENAMED (to net name listed on right)           PS1600_90    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_99    net RENAMED (to net name listed on right)           PS1600_91    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_100   net RENAMED (to net name listed on right)           PS1600_92    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_101   net RENAMED (to net name listed on right)           PS1600_93    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_102   net RENAMED (to net name listed on right)           PS1600_94    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_103   net RENAMED (to net name listed on right)           PS1600_95    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_104   net RENAMED (to net name listed on right)           PS1600_96    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_105   net RENAMED (to net name listed on right)           PS1600_97    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_106   net RENAMED (to net name listed on right)           PS1600_98    
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_107   net RENAMED (to net name listed on right)           PS1600_99    
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   6  |
+|------------------------------------------------------------------------------|
+|  D:/iTest/homeoffice/Test Hardware/Gen_LB/Human/GEN-LB_20261220-4.brd        |
+|                                                    Tue Dec 22 08:47:35 2026  |
+|------------------------------------------------------------------------------|
+| NET CHANGES                                                                  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+  PS1600_108   net RENAMED (to net name listed on right)           PS1600_100   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_109   net RENAMED (to net name listed on right)           PS1600_101   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_110   net RENAMED (to net name listed on right)           PS1600_102   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_111   net RENAMED (to net name listed on right)           PS1600_103   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_112   net RENAMED (to net name listed on right)           PS1600_104   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_113   net RENAMED (to net name listed on right)           PS1600_105   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_114   net RENAMED (to net name listed on right)           PS1600_106   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_115   net RENAMED (to net name listed on right)           PS1600_107   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_116   net RENAMED (to net name listed on right)           PS1600_108   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_117   net RENAMED (to net name listed on right)           PS1600_109   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_118   net RENAMED (to net name listed on right)           PS1600_110   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_119   net RENAMED (to net name listed on right)           PS1600_111   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_120   net RENAMED (to net name listed on right)           PS1600_112   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_121   net RENAMED (to net name listed on right)           PS1600_113   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_122   net RENAMED (to net name listed on right)           PS1600_114   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_123   net RENAMED (to net name listed on right)           PS1600_115   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_124   net RENAMED (to net name listed on right)           PS1600_116   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_125   net RENAMED (to net name listed on right)           PS1600_117   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_126   net RENAMED (to net name listed on right)           PS1600_118   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_127   net RENAMED (to net name listed on right)           PS1600_119   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_128   net RENAMED (to net name listed on right)           PS1600_120   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_129   net RENAMED (to net name listed on right)           PS1600_121   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_130   net RENAMED (to net name listed on right)           PS1600_122   
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   7  |
+|------------------------------------------------------------------------------|
+|  D:/iTest/homeoffice/Test Hardware/Gen_LB/Human/GEN-LB_20261220-4.brd        |
+|                                                    Tue Dec 22 08:47:35 2026  |
+|------------------------------------------------------------------------------|
+| NET CHANGES                                                                  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+  PS1600_131   net RENAMED (to net name listed on right)           PS1600_123   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_132   net RENAMED (to net name listed on right)           PS1600_124   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_133   net RENAMED (to net name listed on right)           PS1600_125   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_134   net RENAMED (to net name listed on right)           PS1600_126   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_135   net RENAMED (to net name listed on right)           PS1600_127   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_136   net RENAMED (to net name listed on right)           PS1600_128   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_137   net RENAMED (to net name listed on right)           PS1600_129   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_138   net RENAMED (to net name listed on right)           PS1600_130   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_139   net RENAMED (to net name listed on right)           PS1600_131   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_140   net RENAMED (to net name listed on right)           PS1600_132   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_141   net RENAMED (to net name listed on right)           PS1600_133   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_142   net RENAMED (to net name listed on right)           PS1600_134   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_143   net RENAMED (to net name listed on right)           PS1600_135   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_144   net RENAMED (to net name listed on right)           PS1600_136   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_145   net RENAMED (to net name listed on right)           PS1600_137   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_146   net RENAMED (to net name listed on right)           PS1600_138   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_147   net RENAMED (to net name listed on right)           PS1600_139   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_148   net RENAMED (to net name listed on right)           PS1600_140   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_149   net RENAMED (to net name listed on right)           PS1600_141   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_150   net RENAMED (to net name listed on right)           PS1600_142   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_151   net RENAMED (to net name listed on right)           PS1600_143   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_152   net RENAMED (to net name listed on right)           PS1600_144   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_153   net RENAMED (to net name listed on right)           PS1600_145   
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   8  |
+|------------------------------------------------------------------------------|
+|  D:/iTest/homeoffice/Test Hardware/Gen_LB/Human/GEN-LB_20261220-4.brd        |
+|                                                    Tue Dec 22 08:47:35 2026  |
+|------------------------------------------------------------------------------|
+| NET CHANGES                                                                  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+  PS1600_154   net RENAMED (to net name listed on right)           PS1600_146   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_155   net RENAMED (to net name listed on right)           PS1600_147   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_156   net RENAMED (to net name listed on right)           PS1600_148   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_157   net RENAMED (to net name listed on right)           PS1600_149   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_158   net RENAMED (to net name listed on right)           PS1600_150   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_159   net RENAMED (to net name listed on right)           PS1600_151   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_160   net RENAMED (to net name listed on right)           PS1600_152   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_161   net RENAMED (to net name listed on right)           PS1600_153   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_162   net RENAMED (to net name listed on right)           PS1600_154   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_163   net RENAMED (to net name listed on right)           PS1600_155   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_164   net RENAMED (to net name listed on right)           PS1600_156   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_165   net RENAMED (to net name listed on right)           PS1600_157   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_166   net RENAMED (to net name listed on right)           PS1600_158   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_167   net RENAMED (to net name listed on right)           PS1600_159   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_168   net RENAMED (to net name listed on right)           PS1600_160   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_169   net RENAMED (to net name listed on right)           PS1600_161   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_170   net RENAMED (to net name listed on right)           PS1600_162   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_171   net RENAMED (to net name listed on right)           PS1600_163   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_172   net RENAMED (to net name listed on right)           PS1600_164   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_173   net RENAMED (to net name listed on right)           PS1600_165   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_174   net RENAMED (to net name listed on right)           PS1600_166   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_175   net RENAMED (to net name listed on right)           PS1600_167   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_176   net RENAMED (to net name listed on right)           PS1600_168   
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   9  |
+|------------------------------------------------------------------------------|
+|  D:/iTest/homeoffice/Test Hardware/Gen_LB/Human/GEN-LB_20261220-4.brd        |
+|                                                    Tue Dec 22 08:47:35 2026  |
+|------------------------------------------------------------------------------|
+| NET CHANGES                                                                  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+  PS1600_177   net RENAMED (to net name listed on right)           PS1600_169   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_178   net RENAMED (to net name listed on right)           PS1600_170   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_179   net RENAMED (to net name listed on right)           PS1600_171   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_180   net RENAMED (to net name listed on right)           PS1600_172   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_181   net RENAMED (to net name listed on right)           PS1600_173   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_182   net RENAMED (to net name listed on right)           PS1600_174   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_183   net RENAMED (to net name listed on right)           PS1600_175   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_184   net RENAMED (to net name listed on right)           PS1600_176   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_185   net RENAMED (to net name listed on right)           PS1600_177   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_186   net RENAMED (to net name listed on right)           PS1600_178   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_187   net RENAMED (to net name listed on right)           PS1600_179   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_188   net RENAMED (to net name listed on right)           PS1600_180   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_189   net RENAMED (to net name listed on right)           PS1600_181   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_190   net RENAMED (to net name listed on right)           PS1600_182   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_191   net RENAMED (to net name listed on right)           PS1600_183   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_192   net RENAMED (to net name listed on right)           PS1600_184   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_193   net RENAMED (to net name listed on right)           PS1600_185   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_194   net RENAMED (to net name listed on right)           PS1600_186   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_195   net RENAMED (to net name listed on right)           PS1600_187   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_196   net RENAMED (to net name listed on right)           PS1600_188   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_197   net RENAMED (to net name listed on right)           PS1600_189   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_198   net RENAMED (to net name listed on right)           PS1600_190   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_199   net RENAMED (to net name listed on right)           PS1600_191   
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page  10  |
+|------------------------------------------------------------------------------|
+|  D:/iTest/homeoffice/Test Hardware/Gen_LB/Human/GEN-LB_20261220-4.brd        |
+|                                                    Tue Dec 22 08:47:35 2026  |
+|------------------------------------------------------------------------------|
+| NET CHANGES                                                                  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+  PS1600_200   net RENAMED (to net name listed on right)           PS1600_192   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_201   net RENAMED (to net name listed on right)           PS1600_193   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_202   net RENAMED (to net name listed on right)           PS1600_194   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_203   net RENAMED (to net name listed on right)           PS1600_195   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_204   net RENAMED (to net name listed on right)           PS1600_196   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_205   net RENAMED (to net name listed on right)           PS1600_197   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_206   net RENAMED (to net name listed on right)           PS1600_198   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_207   net RENAMED (to net name listed on right)           PS1600_199   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_208   net RENAMED (to net name listed on right)           PS1600_200   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_209   net RENAMED (to net name listed on right)           PS1600_201   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_210   net RENAMED (to net name listed on right)           PS1600_202   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_211   net RENAMED (to net name listed on right)           PS1600_203   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_212   net RENAMED (to net name listed on right)           PS1600_204   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_213   net RENAMED (to net name listed on right)           PS1600_205   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_214   net RENAMED (to net name listed on right)           PS1600_206   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_215   net RENAMED (to net name listed on right)           PS1600_207   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_216   net RENAMED (to net name listed on right)           PS1600_208   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_217   net RENAMED (to net name listed on right)           PS1600_209   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_218   net RENAMED (to net name listed on right)           PS1600_210   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_219   net RENAMED (to net name listed on right)           PS1600_211   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_220   net RENAMED (to net name listed on right)           PS1600_212   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_221   net RENAMED (to net name listed on right)           PS1600_213   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_222   net RENAMED (to net name listed on right)           PS1600_214   
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page  11  |
+|------------------------------------------------------------------------------|
+|  D:/iTest/homeoffice/Test Hardware/Gen_LB/Human/GEN-LB_20261220-4.brd        |
+|                                                    Tue Dec 22 08:47:35 2026  |
+|------------------------------------------------------------------------------|
+| NET CHANGES                                                                  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+  PS1600_223   net RENAMED (to net name listed on right)           PS1600_215   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_224   net RENAMED (to net name listed on right)           PS1600_216   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_225   net RENAMED (to net name listed on right)           PS1600_217   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_227   net RENAMED (to net name listed on right)           PS1600_218   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_228   net RENAMED (to net name listed on right)           PS1600_219   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_229   net RENAMED (to net name listed on right)           PS1600_220   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_230   net RENAMED (to net name listed on right)           PS1600_221   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_232   net RENAMED (to net name listed on right)           PS1600_222   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_233   net RENAMED (to net name listed on right)           PS1600_223   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_235   net RENAMED (to net name listed on right)           PS1600_224   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_236   net RENAMED (to net name listed on right)           PS1600_225   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_238   net RENAMED (to net name listed on right)           PS1600_226   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_239   net RENAMED (to net name listed on right)           PS1600_227   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_240   net RENAMED (to net name listed on right)           PS1600_228   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_242   net RENAMED (to net name listed on right)           PS1600_229   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_243   net RENAMED (to net name listed on right)           PS1600_230   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_244   net RENAMED (to net name listed on right)           PS1600_231   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_245   net RENAMED (to net name listed on right)           PS1600_232   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_246   net RENAMED (to net name listed on right)           PS1600_233   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_247   net RENAMED (to net name listed on right)           PS1600_234   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_248   net RENAMED (to net name listed on right)           PS1600_235   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_249   net RENAMED (to net name listed on right)           PS1600_236   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_250   net RENAMED (to net name listed on right)           PS1600_237   
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page  12  |
+|------------------------------------------------------------------------------|
+|  D:/iTest/homeoffice/Test Hardware/Gen_LB/Human/GEN-LB_20261220-4.brd        |
+|                                                    Tue Dec 22 08:47:35 2026  |
+|------------------------------------------------------------------------------|
+| NET CHANGES                                                                  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+  PS1600_252   net RENAMED (to net name listed on right)           PS1600_238   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_253   net RENAMED (to net name listed on right)           PS1600_239   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_255   net RENAMED (to net name listed on right)           PS1600_240   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_256   net RENAMED (to net name listed on right)           PS1600_241   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_258   net RENAMED (to net name listed on right)           PS1600_242   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_259   net RENAMED (to net name listed on right)           PS1600_243   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_261   net RENAMED (to net name listed on right)           PS1600_244   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_262   net RENAMED (to net name listed on right)           PS1600_245   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_263   net RENAMED (to net name listed on right)           PS1600_246   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_264   net RENAMED (to net name listed on right)           PS1600_247   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_266   net RENAMED (to net name listed on right)           PS1600_248   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_267   net RENAMED (to net name listed on right)           PS1600_249   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_268   net RENAMED (to net name listed on right)           PS1600_250   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_269   net RENAMED (to net name listed on right)           PS1600_251   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_271   net RENAMED (to net name listed on right)           PS1600_252   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_272   net RENAMED (to net name listed on right)           PS1600_253   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_274   net RENAMED (to net name listed on right)           PS1600_254   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_275   net RENAMED (to net name listed on right)           PS1600_255   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_277   net RENAMED (to net name listed on right)           PS1600_256   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_278   net RENAMED (to net name listed on right)           PS1600_257   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_279   net RENAMED (to net name listed on right)           PS1600_258   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_281   net RENAMED (to net name listed on right)           PS1600_259   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_282   net RENAMED (to net name listed on right)           PS1600_260   
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page  13  |
+|------------------------------------------------------------------------------|
+|  D:/iTest/homeoffice/Test Hardware/Gen_LB/Human/GEN-LB_20261220-4.brd        |
+|                                                    Tue Dec 22 08:47:35 2026  |
+|------------------------------------------------------------------------------|
+| NET CHANGES                                                                  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+  PS1600_283   net RENAMED (to net name listed on right)           PS1600_261   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_284   net RENAMED (to net name listed on right)           PS1600_262   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_285   net RENAMED (to net name listed on right)           PS1600_263   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_286   net RENAMED (to net name listed on right)           PS1600_264   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_287   net RENAMED (to net name listed on right)           PS1600_276   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_288   net RENAMED (to net name listed on right)           PS1600_275   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_289   net RENAMED (to net name listed on right)           PS1600_268   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_290   net RENAMED (to net name listed on right)           PS1600_267   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_291   net RENAMED (to net name listed on right)           PS1600_274   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_292   net RENAMED (to net name listed on right)           PS1600_273   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_293   net RENAMED (to net name listed on right)           PS1600_284   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_294   net RENAMED (to net name listed on right)           PS1600_283   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_295   net RENAMED (to net name listed on right)           PS1600_270   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_296   net RENAMED (to net name listed on right)           PS1600_269   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_297   net RENAMED (to net name listed on right)           PS1600_286   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_298   net RENAMED (to net name listed on right)           PS1600_285   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_299   net RENAMED (to net name listed on right)           PS1600_278   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_300   net RENAMED (to net name listed on right)           PS1600_277   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_301   net RENAMED (to net name listed on right)           PS1600_272   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_302   net RENAMED (to net name listed on right)           PS1600_271   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_303   net RENAMED (to net name listed on right)           PS1600_280   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_304   net RENAMED (to net name listed on right)           PS1600_279   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_305   net RENAMED (to net name listed on right)           PS1600_288   
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page  14  |
+|------------------------------------------------------------------------------|
+|  D:/iTest/homeoffice/Test Hardware/Gen_LB/Human/GEN-LB_20261220-4.brd        |
+|                                                    Tue Dec 22 08:47:35 2026  |
+|------------------------------------------------------------------------------|
+| NET CHANGES                                                                  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+  PS1600_306   net RENAMED (to net name listed on right)           PS1600_287   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_307   net RENAMED (to net name listed on right)           PS1600_282   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_308   net RENAMED (to net name listed on right)           PS1600_281   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_309   net RENAMED (to net name listed on right)           PS1600_266   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PS1600_310   net RENAMED (to net name listed on right)           PS1600_265   
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  UT2_URW00    pins MOVED FROM this net (to net name listed on right)
+                                 J1.849          -2512.5 -600.00
+                                                                        UTIL_20
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  UT2_URW01    pins MOVED FROM this net (to net name listed on right)
+                                 J1.854          -2562.5 -550.00
+                                                                         UTIL_1
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  UT2_URW02    pins MOVED FROM this net (to net name listed on right)
+                                 J1.785          -2512.5 -1450.0
+                                                                        UTIL_19
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  UT2_URW03    pins MOVED FROM this net (to net name listed on right)
+                                 J1.724          -1050.0 -2562.5
+                                                                        UTIL_18
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  UT2_URW04    pins MOVED FROM this net (to net name listed on right)
+                                 J1.875          -2612.5 -300.00
+                                                                        UTIL_21
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  UT2_URW05    pins MOVED FROM this net (to net name listed on right)
+                                 J1.705          -900.00 -2512.5
+                                                                        UTIL_17
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  UT2_UW07     pins MOVED FROM this net (to net name listed on right)
+                                 J1.641           -50.00 -2512.5
+                                                                        UTIL_16
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  UT2_UW09     pins MOVED FROM this net (to net name listed on right)
+                                 J1.596           650.00 -2562.5
+                                                                        UTIL_15
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  UT2_UW11     pins MOVED FROM this net (to net name listed on right)
+                                 J1.577           800.00 -2512.5
+                                                                        UTIL_14
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page  15  |
+|------------------------------------------------------------------------------|
+|  D:/iTest/homeoffice/Test Hardware/Gen_LB/Human/GEN-LB_20261220-4.brd        |
+|                                                    Tue Dec 22 08:47:35 2026  |
+|------------------------------------------------------------------------------|
+| NET CHANGES                                                                  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+  UT2_UW12     pins MOVED FROM this net (to net name listed on right)
+                                 J1.496          2662.50 -1450.0
+                                                                        UTIL_12
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  UT2_UW13     pins MOVED FROM this net (to net name listed on right)
+                                 J1.513          1650.00 -2512.5
+                                                                        UTIL_13
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  UT2_UW14     pins MOVED FROM this net (to net name listed on right)
+                                 J1.465          2512.50 -1100.0
+                                                                        UTIL_11
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  UT2_UW15     pins MOVED FROM this net (to net name listed on right)
+                                 J1.393          2512.50 -150.00
+                                                                        UTIL_10
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  UT3_URW01    pins MOVED FROM this net (to net name listed on right)
+                                 J1.363          2612.50  300.00
+                                                                         UTIL_9
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  UT3_URW03    pins MOVED FROM this net (to net name listed on right)
+                                 J1.304          2662.50 1100.00
+                                                                         UTIL_3
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  UT3_URW05    pins MOVED FROM this net (to net name listed on right)
+                                 J1.273          2512.50 1450.00
+                                                                         UTIL_7
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  UT3_UW07     pins MOVED FROM this net (to net name listed on right)
+                                 J1.337          2512.50  600.00
+                                                                         UTIL_8
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  UT3_UW09     pins MOVED FROM this net (to net name listed on right)
+                                 J1.203          1400.00 2512.50
+                                                                         UTIL_6
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  UT3_UW10     pins MOVED FROM this net (to net name listed on right)
+                                 J1.944          -2662.5  600.00
+                                                                         UTIL_2
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  UT3_UW11     pins MOVED FROM this net (to net name listed on right)
+                                 J1.195          1000.00 2512.50
+                                                                         UTIL_5
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  UT3_UW12     pins MOVED FROM this net (to net name listed on right)
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page  16  |
+|------------------------------------------------------------------------------|
+|  D:/iTest/homeoffice/Test Hardware/Gen_LB/Human/GEN-LB_20261220-4.brd        |
+|                                                    Tue Dec 22 08:47:35 2026  |
+|------------------------------------------------------------------------------|
+| NET CHANGES                                                                  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+                                 J1.1014         -2562.5 1550.00
+                                                                        UTIL_23
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  UT3_UW13     pins MOVED FROM this net (to net name listed on right)
+                                 J1.129            50.00 2512.50
+                                                                         UTIL_4
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  UT3_UW14     pins MOVED FROM this net (to net name listed on right)
+                                 J1.993          -2512.5 1300.00
+                                                                        UTIL_24
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  UT3_UW15     pins MOVED FROM this net (to net name listed on right)
+                                 J1.905          -2512.5  150.00
+                                                                        UTIL_22
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page  17  |
+|------------------------------------------------------------------------------|
+|  D:/iTest/homeoffice/Test Hardware/Gen_LB/Human/GEN-LB_20261220-4.brd        |
+|                                                    Tue Dec 22 08:47:35 2026  |
+|------------------------------------------------------------------------------|
+| COMPONENT DEFINITION added to design                                         |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|    device type                                                               |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ GENLB_1024_SITE_(S1+S2+S3+S4+S5
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page  18  |
+|------------------------------------------------------------------------------|
+|  D:/iTest/homeoffice/Test Hardware/Gen_LB/Human/GEN-LB_20261220-4.brd        |
+|                                                    Tue Dec 22 08:47:35 2026  |
+|------------------------------------------------------------------------------|
+| COMPONENTS CHANGED from one device type to another in design                 |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|    ref des        | new device type     |   x   |   y   |  old  device type  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ J1                  GENLB_1024_SITE_(S1+S2+S3+S4+S5    0.00    0.00 GENLB_1024_SITE_(S1+S2+S3+S4+S5
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page  19  |
+|------------------------------------------------------------------------------|
+|  D:/iTest/homeoffice/Test Hardware/Gen_LB/Human/GEN-LB_20261220-4.brd        |
+|                                                    Tue Dec 22 08:47:35 2026  |
+|------------------------------------------------------------------------------|
+| SLOT PROPERTIES added to design                                              |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   slot_id    |   x   |   y   |   property   |             value              |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ J1.169            0.00    0.00 PRIM_FILE      .\pstchip.dat
+ J1.198            0.00    0.00 PRIM_FILE      .\pstchip.dat
+ J1.248            0.00    0.00 PRIM_FILE      .\pstchip.dat
+ J1.363            0.00    0.00 PRIM_FILE      .\pstchip.dat
+ J1.366            0.00    0.00 PRIM_FILE      .\pstchip.dat
+ J1.913            0.00    0.00 PRIM_FILE      .\pstchip.dat
+|------------------------------------------------------------------------------|
+|       Nets changed          :     311                                        |
+|       Comp definitions added:       1                                        |
+|       Components changed    :       1                                        |
+|       Slot property added   :       6                                        |
 |                                                                              |
-|   Total ECO changes reported:      16                                        |
+|   Total ECO changes reported:     319                                        |
 |------------------------------------------------------------------------------|
